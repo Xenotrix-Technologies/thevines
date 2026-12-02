@@ -19,7 +19,7 @@ export const FAQS: FaqItem[] = [
   {
     id: "faq-4",
     question: "Is there 24-hour security and power backup?",
-    answer: "Yes, our property maintains round-the-clock security monitoring and an automatic generator power backup system for lighting and cooling during local power outages.",
+    answer: "Yes, our property maintains round-the-clock security monitoring and an automatic inverter battery backup system for lighting and fans during local power outages.",
   },
   {
     id: "faq-5",

@@ -150,7 +150,7 @@ export default function ContactForm() {
                   setFormData((prev) => ({ ...prev, name: e.target.value }));
                   if (errors.name) setErrors((prev) => ({ ...prev, name: "" }));
                 }}
-                placeholder="Muhammed Ansil"
+                placeholder="Your Name"
                 className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-white focus:outline-none focus:border-neutral-900 ${
                   errors.name ? "border-red-400 bg-red-50/20" : "border-neutral-200"
                 }`}
