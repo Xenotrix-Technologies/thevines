@@ -358,6 +358,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
   // Surroundings
   {
+    id: "sur-1",
+    title: "Thiruvilwamala Sree Vilwadrinatha Temple",
+    category: "Surroundings",
+    image: "/images/sree-vilwadrinatha-temple.jpg",
+    alt: "Thiruvilwamala Sree Vilwadrinatha Temple",
+    description: "Ancient hilltop shrine on Vilwadri Hill dedicated to Lord Rama and Lakshmana, famed for its twin sanctums and sacred Punarjani Cave.",
+  },
+  {
     id: "sur-2",
     title: "Kuthampully Handloom Village",
     category: "Surroundings",
@@ -469,11 +477,11 @@ export const REVIEWS: ReviewItem[] = [
 
 export const NEARBY_ATTRACTIONS: AttractionItem[] = [
   {
-    id: "punarjani-gardens",
-    name: "Punarjani Gardens",
-    distanceOrType: "Right Opposite (1 min walk)",
-    description: "Located directly opposite the hotel's 2nd gate. A lush recreational spot for quiet walks and natural relaxation.",
-    image: "/images/rooms/01JQDD9YE366SE95M9DB6RJBZH.jpeg",
+    id: "vilwadrinatha-temple",
+    name: "Thiruvilwamala Sree Vilwadrinatha Temple",
+    distanceOrType: "3.2 km (7 min drive)",
+    description: "Ancient hilltop shrine on Vilwadri Hill dedicated to Lord Rama and Lakshmana, famed for its twin sanctums, Parasurama legend, and the sacred Punarjani Cave.",
+    image: "/images/sree-vilwadrinatha-temple.jpg",
   },
   {
     id: "ivormadom-temple",
