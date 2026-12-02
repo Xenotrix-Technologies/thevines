@@ -12,10 +12,22 @@ export interface BookingEnquiryData {
 }
 
 /**
+ * Formats an ISO date string (YYYY-MM-DD) as DD-MM-YYYY.
+ */
+function formatDateDDMMYYYY(dateStr: string): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr.trim());
+  if (!match) return dateStr;
+  const [, year, month, day] = match;
+  return `${day}-${month}-${year}`;
+}
+
+/**
  * Builds the verified WhatsApp booking enquiry message matching the project specification.
  */
 export function buildBookingWhatsAppMessage(data: BookingEnquiryData): string {
   const requirements = data.additionalRequirements?.trim() || "None";
+  const checkInFormatted = formatDateDDMMYYYY(data.checkIn);
+  const checkOutFormatted = formatDateDDMMYYYY(data.checkOut);
 
   return `Hello THE VINES ROOMS,
 
@@ -23,8 +35,8 @@ I would like to enquire about a room booking.
 
 Guest Name: ${data.guestName.trim()}
 Room Type: ${data.roomType}
-Check-in: ${data.checkIn}
-Check-out: ${data.checkOut}
+Check-in: ${checkInFormatted}
+Check-out: ${checkOutFormatted}
 Guests: ${data.guests}
 Rooms: ${data.rooms}
 Additional Requirements: ${requirements}
