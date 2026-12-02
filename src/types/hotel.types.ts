@@ -30,6 +30,7 @@ export interface HotelHighlight {
   title: string;
   description: string;
   icon: string;
+  image: string;
 }
 
 export interface HotelContact {

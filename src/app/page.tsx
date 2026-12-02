@@ -229,22 +229,33 @@ export default function HomePage() {
             {HOTEL_CONFIG.highlights.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-white p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-xs hover:shadow-md hover-lift transition-all duration-300 flex flex-col justify-between"
+                className="group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between"
               >
-                <div>
-                  <div className="w-12 h-12 flex items-center justify-center bg-neutral-100 text-neutral-900 mb-5 border border-neutral-200 rounded-[12px]">
+                {/* Background Image */}
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+                {/* Dark Gradient Overlay for Readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/90 via-neutral-950/70 to-neutral-950/55 group-hover:via-neutral-950/65 transition-colors duration-300" />
+
+                <div className="relative z-10">
+                  <div className="w-12 h-12 flex items-center justify-center bg-white/15 backdrop-blur-md text-white mb-5 border border-white/25 rounded-[12px]">
                     {getHighlightIcon(item.icon)}
                   </div>
-                  <h3 className="text-base font-serif font-medium text-neutral-950 tracking-wide">
+                  <h3 className="text-base font-serif font-medium text-white tracking-wide">
                     {item.title}
                   </h3>
-                  <p className="mt-2.5 text-xs text-neutral-600 leading-relaxed">
+                  <p className="mt-2.5 text-xs text-neutral-200 leading-relaxed">
                     {item.description}
                   </p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-neutral-100 flex items-center gap-1.5 text-[11px] text-neutral-400 font-mono">
+                <div className="relative z-10 mt-6 pt-4 border-t border-white/15 flex items-center gap-1.5 text-[11px] text-neutral-300 font-mono">
                   <span>0{idx + 1}</span>
-                  <span className="w-4 h-[1px] bg-neutral-200" />
+                  <span className="w-4 h-[1px] bg-white/30" />
                   <span className="uppercase text-[9px]">Verified</span>
                 </div>
               </div>
