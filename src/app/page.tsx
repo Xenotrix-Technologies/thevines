@@ -239,21 +239,21 @@ export default function HomePage() {
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
-                {/* Dark Gradient Overlay for Readability */}
-                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/90 via-neutral-950/70 to-neutral-950/55 group-hover:via-neutral-950/65 transition-colors duration-300" />
+                {/* Light Gradient Overlay for Readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/30 to-black/15 group-hover:via-black/25 transition-colors duration-300" />
 
                 <div className="relative z-10">
-                  <div className="w-12 h-12 flex items-center justify-center bg-white/15 backdrop-blur-md text-white mb-5 border border-white/25 rounded-[12px]">
+                  <div className="w-12 h-12 flex items-center justify-center bg-black/25 backdrop-blur-md text-white mb-5 border border-white/30 rounded-[12px]">
                     {getHighlightIcon(item.icon)}
                   </div>
-                  <h3 className="text-base font-serif font-medium text-white tracking-wide">
+                  <h3 className="text-base font-serif font-medium text-white tracking-wide drop-shadow-sm">
                     {item.title}
                   </h3>
-                  <p className="mt-2.5 text-xs text-neutral-200 leading-relaxed">
+                  <p className="mt-2.5 text-xs text-white/90 leading-relaxed drop-shadow-sm">
                     {item.description}
                   </p>
                 </div>
-                <div className="relative z-10 mt-6 pt-4 border-t border-white/15 flex items-center gap-1.5 text-[11px] text-neutral-300 font-mono">
+                <div className="relative z-10 mt-6 pt-4 border-t border-white/20 flex items-center gap-1.5 text-[11px] text-white/80 font-mono drop-shadow-sm">
                   <span>0{idx + 1}</span>
                   <span className="w-4 h-[1px] bg-white/30" />
                   <span className="uppercase text-[9px]">Verified</span>
