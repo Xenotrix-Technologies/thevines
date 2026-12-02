@@ -582,14 +582,4 @@ export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFac
     description: "Outpatient consultations with specialists, diagnostic laboratory services, mother & child care, day care, and on-site pharmacy.",
     mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=PK+Das+Hospital+Clinic+Thiruvilwamala+Kerala",
   },
-  {
-    id: "pk-das-clinic-thiruvilwamala",
-    name: "PK Das Multi-Specialty Clinic",
-    category: "Clinic",
-    distanceOrType: "1.2 km (3 min drive)",
-    address: "Near Bus Stand, Thiruvilwamala, Thrissur, Kerala 680588",
-    phone: "+91 4884 282141",
-    description: "Outpatient consultations with specialists, diagnostic laboratory services, mother & child care, day care, and on-site pharmacy.",
-    mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=PK+Das+Hospital+Clinic+Thiruvilwamala+Kerala",
-  },
 ];
