@@ -562,4 +562,14 @@ export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFac
     description: "Community Health Centre (CHC) in Thiruvilwamala providing primary, outpatient, and emergency medical care.",
     mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=Government+Hospital+CHC+Thiruvilwamala+Kerala",
   },
+  {
+    id: "chc-pazhayannur",
+    name: "CHC Pazhayannur (Block FHC Pazhayannur)",
+    category: "Hospital",
+    distanceOrType: "6.0 km (11 min drive)",
+    address: "Pazhayannur Road, Pazhayannur P.O., Thrissur, Kerala 680587",
+    phone: "+91 4884 225430",
+    description: "Block Family Health Centre & Community Health Centre in Pazhayannur offering round-the-clock primary healthcare and outpatient services.",
+    mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=CHC+Pazhayannur+Block+FHC+Pazhayannur+Thrissur+Kerala",
+  },
 ];
