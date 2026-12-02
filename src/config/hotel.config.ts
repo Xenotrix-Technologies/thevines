@@ -88,6 +88,18 @@ export const HOTEL_CONFIG: HotelConfiguration = {
       icon: "Compass",
       image: "/images/highlights/travel-support.jpg",
     },
+    {
+      title: "Waiting Lounge",
+      description: "Comfortable, calm guest waiting lounge for early arrivals, check-out relaxation, and visitors.",
+      icon: "Armchair",
+      image: "/images/highlights/waiting-lounge.jpg",
+    },
+    {
+      title: "Luggage Store Room",
+      description: "Dedicated, secure luggage storage room for early check-in or post check-out convenience.",
+      icon: "Briefcase",
+      image: "/images/highlights/luggage-store.jpg",
+    },
   ],
 
   stats: [

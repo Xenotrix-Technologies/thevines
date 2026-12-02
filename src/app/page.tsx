@@ -25,6 +25,8 @@ import {
   Car,
   UtensilsCrossed,
   Compass,
+  Armchair,
+  Briefcase,
   ArrowRight,
   MapPin,
   Star,
@@ -54,6 +56,10 @@ const getHighlightIcon = (iconName: string) => {
       return <UtensilsCrossed className="w-6 h-6" />;
     case "Compass":
       return <Compass className="w-6 h-6" />;
+    case "Armchair":
+      return <Armchair className="w-6 h-6" />;
+    case "Briefcase":
+      return <Briefcase className="w-6 h-6" />;
     default:
       return <Sparkles className="w-6 h-6" />;
   }
@@ -227,40 +233,51 @@ export default function HomePage() {
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {HOTEL_CONFIG.highlights.map((item, idx) => (
-              <div
-                key={idx}
-                className="group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between"
-              >
-                {/* Background Image */}
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-                {/* Light Gradient Overlay for Readability */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/30 to-black/15 group-hover:via-black/25 transition-colors duration-300" />
+            {HOTEL_CONFIG.highlights.map((item, idx) => {
+              const isPairedLastRow =
+                HOTEL_CONFIG.highlights.length % 4 === 2 &&
+                idx >= HOTEL_CONFIG.highlights.length - 2;
+              return (
+                <div
+                  key={idx}
+                  className={`group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between ${
+                    isPairedLastRow ? "lg:col-span-2" : ""
+                  }`}
+                >
+                  {/* Background Image */}
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    sizes={
+                      isPairedLastRow
+                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
+                        : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    }
+                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                  {/* Light Gradient Overlay for Readability */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/30 to-black/15 group-hover:via-black/25 transition-colors duration-300" />
 
-                <div className="relative z-10">
-                  <div className="w-12 h-12 flex items-center justify-center bg-black/25 backdrop-blur-md text-white mb-5 border border-white/30 rounded-[12px]">
-                    {getHighlightIcon(item.icon)}
+                  <div className="relative z-10">
+                    <div className="w-12 h-12 flex items-center justify-center bg-black/25 backdrop-blur-md text-white mb-5 border border-white/30 rounded-[12px]">
+                      {getHighlightIcon(item.icon)}
+                    </div>
+                    <h3 className="text-base font-serif font-medium text-white tracking-wide drop-shadow-sm">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2.5 text-xs text-white/90 leading-relaxed drop-shadow-sm">
+                      {item.description}
+                    </p>
                   </div>
-                  <h3 className="text-base font-serif font-medium text-white tracking-wide drop-shadow-sm">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2.5 text-xs text-white/90 leading-relaxed drop-shadow-sm">
-                    {item.description}
-                  </p>
+                  <div className="relative z-10 mt-6 pt-4 border-t border-white/20 flex items-center gap-1.5 text-[11px] text-white/80 font-mono drop-shadow-sm">
+                    <span>{String(idx + 1).padStart(2, "0")}</span>
+                    <span className="w-4 h-[1px] bg-white/30" />
+                    <span className="uppercase text-[9px]">Verified</span>
+                  </div>
                 </div>
-                <div className="relative z-10 mt-6 pt-4 border-t border-white/20 flex items-center gap-1.5 text-[11px] text-white/80 font-mono drop-shadow-sm">
-                  <span>0{idx + 1}</span>
-                  <span className="w-4 h-[1px] bg-white/30" />
-                  <span className="uppercase text-[9px]">Verified</span>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
