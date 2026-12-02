@@ -413,6 +413,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: "Wild peafowls and nature trails at Chulanur Peafowl Sanctuary Mayiladumpara",
     description: "Kerala's only dedicated peafowl sanctuary in Mayiladumpara, famed for free-roaming Indian peafowls, canopy watchtowers, and serene deciduous forest trails.",
   },
+  {
+    id: "sur-8",
+    title: "Sree Mangottukavu Bhagavathi Temple",
+    category: "Surroundings",
+    image: "/images/sree-mangottukavu-temple.jpg",
+    alt: "Sree Mangottukavu Bhagavathi Temple in Athipotta, Palakkad",
+    description: "Renowned Bhagavathi temple in Athipotta near Alathur, celebrated for its traditional Kerala temple architecture and annual Vela festival.",
+  },
 ];
 
 export const REVIEWS: ReviewItem[] = [
@@ -524,5 +532,12 @@ export const NEARBY_ATTRACTIONS: AttractionItem[] = [
     distanceOrType: "13 km (22 min drive)",
     description: "Iconic 1902 traditional Kerala Nalukettu aristocratic illam in Manissery, celebrated as the historic backdrop for legendary Malayalam films.",
     image: "/images/varikkasseri-mana.jpg",
+  },
+  {
+    id: "mangottukavu-temple",
+    name: "Sree Mangottukavu Bhagavathi Temple",
+    distanceOrType: "22 km (35 min drive)",
+    description: "Renowned Bhagavathi temple in Athipotta near Alathur, visited by devotees for special Tuesday, Friday, and Sunday poojas and its traditional Vela festival.",
+    image: "/images/sree-mangottukavu-temple.jpg",
   },
 ];
