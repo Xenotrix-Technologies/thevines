@@ -551,4 +551,15 @@ export const NEARBY_ATTRACTIONS: AttractionItem[] = [
 ];
 
 // Nearest Hospitals & Clinics (add entries here)
-export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFacilityItem[] = [];
+export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFacilityItem[] = [
+  {
+    id: "thiruvilwamala-govt-hospital",
+    name: "Thiruvilwamala Government Hospital (CHC)",
+    category: "Hospital",
+    distanceOrType: "1.5 km (4 min drive)",
+    address: "Pazhayannur - Lakkidi Road, Thiruvilwamala, Thrissur, Kerala 680588",
+    phone: "+91 4884 250828",
+    description: "Community Health Centre (CHC) in Thiruvilwamala providing primary, outpatient, and emergency medical care.",
+    mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=Government+Hospital+CHC+Thiruvilwamala+Kerala",
+  },
+];

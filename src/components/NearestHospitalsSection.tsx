@@ -17,7 +17,15 @@ export default function NearestHospitalsSection() {
         />
 
         {NEAREST_HOSPITALS_CLINICS.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            className={`grid gap-6 ${
+              NEAREST_HOSPITALS_CLINICS.length === 1
+                ? "grid-cols-1 max-w-lg mx-auto"
+                : NEAREST_HOSPITALS_CLINICS.length === 2
+                ? "grid-cols-1 sm:grid-cols-2 max-w-4xl mx-auto"
+                : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
+            }`}
+          >
             {NEAREST_HOSPITALS_CLINICS.map((facility) => {
               const Icon = facility.category === "Clinic" ? Stethoscope : Hospital;
               return (
