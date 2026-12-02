@@ -95,6 +95,7 @@ export interface AttractionItem {
   distanceOrType: string;
   description: string;
   image: string;
+  mapsUrl: string;
 }
 
 export interface FaqItem {

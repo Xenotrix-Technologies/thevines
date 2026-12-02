@@ -374,9 +374,13 @@ export default function HomePage() {
               {NEARBY_ATTRACTIONS.map((att, index) => {
                 const isFeatured = index === 0 && NEARBY_ATTRACTIONS.length % 2 !== 0;
                 return (
-                  <div
+                  <a
                     key={att.id}
-                    className={`p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between ${
+                    href={att.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Get Google Maps directions to ${att.name}`}
+                    className={`group p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${
                       isFeatured ? "sm:col-span-2" : ""
                     }`}
                   >
@@ -391,14 +395,20 @@ export default function HomePage() {
                           alt={att.name}
                           fill
                           sizes={isFeatured ? "(max-width: 768px) 100vw, 40vw" : "(max-width: 768px) 100vw, 30vw"}
-                          className="object-cover"
+                          className="object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                       </div>
                       <div className={isFeatured ? "sm:flex-1" : ""}>
-                        <span className="text-[10px] uppercase tracking-wider text-neutral-500 font-semibold block">
-                          {att.distanceOrType}
-                        </span>
-                        <h3 className="text-sm font-serif font-medium text-neutral-900 mt-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-[10px] uppercase tracking-wider text-neutral-500 font-semibold block">
+                            {att.distanceOrType}
+                          </span>
+                          <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-neutral-500 group-hover:text-neutral-900 font-medium transition-colors">
+                            <span>Directions</span>
+                            <ExternalLink className="w-3 h-3" />
+                          </span>
+                        </div>
+                        <h3 className="text-sm font-serif font-medium text-neutral-900 mt-1 group-hover:underline underline-offset-4">
                           {att.name}
                         </h3>
                         <p className="text-xs text-neutral-600 mt-1.5 leading-relaxed">
@@ -406,7 +416,7 @@ export default function HomePage() {
                         </p>
                       </div>
                     </div>
-                  </div>
+                  </a>
                 );
               })}
             </div>
