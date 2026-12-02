@@ -3,6 +3,7 @@
 import React from "react";
 import SectionHeading from "@/components/SectionHeading";
 import ContactForm from "@/components/ContactForm";
+import NearestHospitalsSection from "@/components/NearestHospitalsSection";
 import { HOTEL_CONFIG } from "@/data/hotelData";
 import {
   MapPin,
@@ -184,6 +185,11 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Nearest Hospitals & Clinics */}
+      <div className="mt-16">
+        <NearestHospitalsSection />
       </div>
     </div>
   );

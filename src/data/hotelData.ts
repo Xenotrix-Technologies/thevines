@@ -549,3 +549,6 @@ export const NEARBY_ATTRACTIONS: AttractionItem[] = [
     mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=Sree+Mangottukavu+Bhagavathi+Temple+Athipotta+Palakkad+Kerala",
   },
 ];
+
+// Nearest Hospitals & Clinics (add entries here)
+export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFacilityItem[] = [];

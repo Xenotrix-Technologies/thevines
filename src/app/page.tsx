@@ -14,6 +14,7 @@ import { useBooking } from "@/components/BookingContext";
 import SectionHeading from "@/components/SectionHeading";
 import RoomCard from "@/components/RoomCard";
 import FaqSection from "@/components/home/FaqSection";
+import NearestHospitalsSection from "@/components/NearestHospitalsSection";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import {
   Snowflake,
@@ -489,6 +490,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ============================================================ */}
+      {/* 6B. NEAREST HOSPITALS & CLINICS                              */}
+      {/* ============================================================ */}
+      <NearestHospitalsSection />
 
       {/* ============================================================ */}
       {/* 7. GUEST EXPERIENCE / TESTIMONIALS                           */}

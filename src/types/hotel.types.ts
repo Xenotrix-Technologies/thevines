@@ -99,6 +99,17 @@ export interface AttractionItem {
   mapsUrl: string;
 }
 
+export interface MedicalFacilityItem {
+  id: string;
+  name: string;
+  category: "Hospital" | "Clinic" | "Pharmacy";
+  distanceOrType: string;
+  address?: string;
+  phone?: string;
+  description?: string;
+  mapsUrl?: string;
+}
+
 export interface FaqItem {
   id: string;
   question: string;
