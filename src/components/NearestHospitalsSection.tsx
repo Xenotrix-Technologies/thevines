@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import { NEAREST_HOSPITALS_CLINICS, HOTEL_CONFIG } from "@/data/hotelData";
 import SectionHeading from "@/components/SectionHeading";
@@ -28,10 +30,21 @@ export default function NearestHospitalsSection() {
           >
             {NEAREST_HOSPITALS_CLINICS.map((facility) => {
               const Icon = facility.category === "Clinic" ? Stethoscope : Hospital;
+              const CardWrapper = facility.mapsUrl ? "a" : "div";
+              const linkProps = facility.mapsUrl
+                ? {
+                    href: facility.mapsUrl,
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                    "aria-label": `Get Google Maps directions to ${facility.name}`,
+                  }
+                : {};
+
               return (
-                <div
+                <CardWrapper
                   key={facility.id}
-                  className="bg-white p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between"
+                  {...linkProps}
+                  className="group bg-white p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-4">
@@ -44,7 +57,7 @@ export default function NearestHospitalsSection() {
                       </span>
                     </div>
 
-                    <h3 className="text-base font-serif font-medium text-neutral-950">
+                    <h3 className="text-base font-serif font-medium text-neutral-950 group-hover:underline underline-offset-4">
                       {facility.name}
                     </h3>
 
@@ -64,30 +77,30 @@ export default function NearestHospitalsSection() {
 
                   <div className="mt-5 pt-4 border-t border-neutral-100 flex flex-wrap items-center justify-between gap-3">
                     {facility.phone ? (
-                      <a
-                        href={`tel:${facility.phone.replace(/\s+/g, "")}`}
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          e.stopPropagation();
+                          window.location.href = `tel:${facility.phone!.replace(/\s+/g, "")}`;
+                        }}
                         className="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-800 hover:text-neutral-950 hover:underline underline-offset-4"
                       >
                         <Phone className="w-3.5 h-3.5 text-neutral-500" />
                         <span>{facility.phone}</span>
-                      </a>
+                      </button>
                     ) : (
                       <span className="text-[11px] text-neutral-400">Nearby Care</span>
                     )}
 
                     {facility.mapsUrl && (
-                      <a
-                        href={facility.mapsUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] uppercase tracking-wider font-medium text-neutral-700 hover:text-neutral-950 underline underline-offset-4"
-                      >
+                      <span className="inline-flex items-center gap-1 text-[11px] uppercase tracking-wider font-medium text-neutral-700 group-hover:text-neutral-950 underline underline-offset-4">
                         <span>Directions</span>
                         <ExternalLink className="w-3 h-3" />
-                      </a>
+                      </span>
                     )}
                   </div>
-                </div>
+                </CardWrapper>
               );
             })}
           </div>

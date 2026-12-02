@@ -572,14 +572,4 @@ export const NEAREST_HOSPITALS_CLINICS: import("@/types/hotel.types").MedicalFac
     description: "Block Family Health Centre & Community Health Centre in Pazhayannur offering round-the-clock primary healthcare and outpatient services.",
     mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=CHC+Pazhayannur+Block+FHC+Pazhayannur+Thrissur+Kerala",
   },
-  {
-    id: "pk-das-clinic-thiruvilwamala",
-    name: "PK Das Multi-Specialty Clinic",
-    category: "Hospital",
-    distanceOrType: "2.4 km (6 min drive)",
-    address: "Near Bus Stand, Thiruvilwamala, Thrissur, Kerala 680588",
-    phone: "+91 4884 282141",
-    description: "Outpatient consultations with specialists, diagnostic laboratory services, mother & child care, day care, and on-site pharmacy.",
-    mapsUrl: "https://www.google.com/maps/dir/?api=1&destination=PK+Das+Hospital+Clinic+Thiruvilwamala+Kerala",
-  },
 ];
