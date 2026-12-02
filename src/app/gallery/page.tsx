@@ -9,20 +9,17 @@ import { useBooking } from "@/components/BookingContext";
 import { Maximize2, ArrowRight } from "lucide-react";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 
-type CategoryFilter = "All" | "Property" | "Rooms" | "Facilities" | "Surroundings";
+type CategoryFilter = "Property" | "Rooms" | "Facilities" | "Surroundings";
 
-const CATEGORIES: CategoryFilter[] = ["All", "Property", "Rooms", "Facilities", "Surroundings"];
+const CATEGORIES: CategoryFilter[] = ["Property", "Rooms", "Facilities", "Surroundings"];
 
 export default function GalleryPage() {
   const { openBooking } = useBooking();
-  const [activeCategory, setActiveCategory] = useState<CategoryFilter>("All");
+  const [activeCategory, setActiveCategory] = useState<CategoryFilter>("Property");
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  const filteredItems =
-    activeCategory === "All"
-      ? GALLERY_ITEMS
-      : GALLERY_ITEMS.filter((item) => item.category === activeCategory);
+  const filteredItems = GALLERY_ITEMS.filter((item) => item.category === activeCategory);
 
   const openLightboxAtIndex = (index: number) => {
     setCurrentIndex(index);
@@ -42,10 +39,7 @@ export default function GalleryPage() {
         {/* Filter Tabs */}
         <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
           {CATEGORIES.map((cat) => {
-            const count =
-              cat === "All"
-                ? GALLERY_ITEMS.length
-                : GALLERY_ITEMS.filter((i) => i.category === cat).length;
+            const count = GALLERY_ITEMS.filter((i) => i.category === cat).length;
             const isActive = activeCategory === cat;
 
             return (
