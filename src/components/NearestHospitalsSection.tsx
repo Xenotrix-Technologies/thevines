@@ -9,7 +9,7 @@ export default function NearestHospitalsSection() {
   return (
     <section
       id="hospitals-clinics"
-      className="py-20 sm:py-24 bg-neutral-50 border-b border-neutral-200"
+      className="py-20 sm:py-24 bg-[#b7edc8] border-b border-[#9cd8af]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -48,7 +48,7 @@ export default function NearestHospitalsSection() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-4">
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-neutral-100 border border-neutral-200 rounded-md text-[10px] uppercase tracking-widest font-semibold text-neutral-800">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#b7edc8] border border-[#9cd8af] rounded-md text-[10px] uppercase tracking-widest font-semibold text-neutral-900">
                         <Icon className="w-3.5 h-3.5 text-neutral-700" />
                         <span>{facility.category}</span>
                       </span>

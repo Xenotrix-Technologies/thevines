@@ -166,7 +166,7 @@ export default function RoomsPage() {
         {/* ============================================================ */}
         {/* HOTEL STAY POLICIES                                          */}
         {/* ============================================================ */}
-        <div className="p-8 bg-neutral-50 border border-neutral-200">
+        <div className="p-8 bg-[#b7edc8] border border-[#9cd8af]">
           <h3 className="text-xl font-serif text-neutral-950 mb-4">
             Guest Stay Guidelines & Policies
           </h3>

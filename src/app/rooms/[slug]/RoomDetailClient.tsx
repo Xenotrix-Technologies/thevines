@@ -148,7 +148,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
           </div>
 
           {/* Details & Actions Sidebar */}
-          <div className="lg:col-span-5 bg-neutral-50 border border-neutral-200 p-6 sm:p-8 space-y-6">
+          <div className="lg:col-span-5 bg-[#b7edc8] border border-[#9cd8af] p-6 sm:p-8 space-y-6">
             <div>
               <div className="flex items-center justify-between text-xs text-neutral-500 uppercase tracking-widest pb-3 border-b border-neutral-200">
                 <span>{room.bedType}</span>
@@ -211,7 +211,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
             {room.amenities.map((amenity, i) => (
               <div
                 key={i}
-                className="flex items-center gap-3 p-4 bg-neutral-50 border border-neutral-100 text-sm text-neutral-800"
+                className="flex items-center gap-3 p-4 bg-[#b7edc8]/60 border border-[#9cd8af] text-sm text-neutral-900"
               >
                 <span className="text-neutral-600">{renderAmenityIcon(amenity.icon)}</span>
                 <span className="font-medium">{amenity.name}</span>
@@ -221,7 +221,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
         </div>
 
         {/* Stay Guidelines */}
-        <div className="mt-12 p-8 bg-neutral-50 border border-neutral-200">
+        <div className="mt-12 p-8 bg-[#b7edc8] border border-[#9cd8af]">
           <h3 className="text-lg font-serif text-neutral-950 mb-4">Stay Guidelines & Timings</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-neutral-600 leading-relaxed">
             <div>
