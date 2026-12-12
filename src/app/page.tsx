@@ -224,7 +224,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 3. HOTEL HIGHLIGHTS / FACILITIES                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#b7edc8] border-b border-[#9cd8af]">
+      <section className="py-20 sm:py-28 bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Hospitality Amenities"
@@ -317,7 +317,7 @@ export default function HomePage() {
           </div>
 
           {/* Policy notes banner */}
-          <div className="mt-12 p-6 bg-[#b7edc8] border border-[#9cd8af] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-800">
+          <div className="mt-12 p-6 bg-neutral-50 border border-neutral-200 rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-600">
             <div className="flex items-center gap-4">
               <Clock className="w-5 h-5 text-neutral-900 flex-shrink-0" />
               <span>
@@ -409,7 +409,7 @@ export default function HomePage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Get Google Maps directions to ${att.name}`}
-                    className={`group p-5 bg-[#b7edc8] border border-[#9cd8af] rounded-[19px] overflow-hidden hover:border-neutral-700 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${
+                    className={`group p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${
                       isFeatured ? "sm:col-span-2" : ""
                     }`}
                   >
@@ -429,18 +429,18 @@ export default function HomePage() {
                       </div>
                       <div className={isFeatured ? "sm:flex-1" : ""}>
                         <div className="flex items-center justify-between gap-2">
-                          <span className="text-[10px] uppercase tracking-wider text-neutral-700 font-semibold block">
+                          <span className="text-[10px] uppercase tracking-wider text-neutral-500 font-semibold block">
                             {att.distanceOrType}
                           </span>
-                          <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-neutral-700 group-hover:text-neutral-950 font-medium transition-colors">
+                          <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-neutral-500 group-hover:text-neutral-900 font-medium transition-colors">
                             <span>Directions</span>
                             <ExternalLink className="w-3 h-3" />
                           </span>
                         </div>
-                        <h3 className="text-base sm:text-sm font-serif font-medium text-neutral-950 mt-1 group-hover:underline underline-offset-4">
+                        <h3 className="text-base sm:text-sm font-serif font-medium text-neutral-900 mt-1 group-hover:underline underline-offset-4">
                           {att.name}
                         </h3>
-                        <p className="text-sm text-neutral-800 mt-1.5 leading-relaxed">
+                        <p className="text-sm text-neutral-600 mt-1.5 leading-relaxed">
                           {att.description}
                         </p>
                       </div>
@@ -516,7 +516,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 7. GUEST EXPERIENCE / TESTIMONIALS                           */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#b7edc8] border-b border-[#9cd8af]">
+      <section className="py-20 sm:py-28 bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Verified Guest Feedback"

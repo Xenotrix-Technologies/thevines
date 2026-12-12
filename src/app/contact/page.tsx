@@ -19,7 +19,7 @@ import { getGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function ContactPage() {
   return (
-    <div className="pt-24 pb-20 bg-[#b7edc8] min-h-screen">
+    <div className="pt-24 pb-20 bg-neutral-50 min-h-screen">
       {/* Page Header */}
       <div className="bg-white border-b border-neutral-200 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

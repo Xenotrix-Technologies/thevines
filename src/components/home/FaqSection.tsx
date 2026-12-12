@@ -35,7 +35,7 @@ export default function FaqSection() {
                 className={`border rounded-[19px] overflow-hidden transition-all duration-200 ${
                   isOpen
                     ? "border-neutral-400 bg-white shadow-xs"
-                    : "border-[#9cd8af] bg-[#b7edc8]/50 hover:border-neutral-500"
+                    : "border-neutral-200 bg-neutral-50/50 hover:border-neutral-300"
                 }`}
               >
                 <button
@@ -71,12 +71,12 @@ export default function FaqSection() {
         </div>
 
         {/* WhatsApp Help Note */}
-        <div className="mt-10 p-6 bg-[#b7edc8] border border-[#9cd8af] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div className="mt-10 p-6 bg-neutral-50 border border-neutral-200 rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
-            <h4 className="text-base sm:text-sm font-serif font-medium text-neutral-950">
+            <h4 className="text-base sm:text-sm font-serif font-medium text-neutral-900">
               Have a special request or unlisted question?
             </h4>
-            <p className="text-sm text-neutral-800 mt-1">
+            <p className="text-sm text-neutral-500 mt-1">
               Our 24-hour hospitality team is available on WhatsApp to assist right away.
             </p>
           </div>

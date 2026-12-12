@@ -49,7 +49,7 @@ export default function GalleryPage() {
                 className={`px-5 py-2.5 text-xs uppercase tracking-widest transition-all ${
                   isActive
                     ? "bg-[#383838] text-white font-semibold shadow-xs"
-                    : "bg-[#b7edc8]/50 text-neutral-800 hover:text-neutral-950 hover:bg-[#b7edc8] border border-[#9cd8af]"
+                    : "bg-neutral-50 text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 border border-neutral-200"
                 }`}
               >
                 <span>{cat}</span>
@@ -109,7 +109,7 @@ export default function GalleryPage() {
         </div>
 
         {/* Bottom Booking Banner */}
-        <div className="mt-16 p-8 bg-[#b7edc8] border border-[#9cd8af] flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-16 p-8 bg-neutral-50 border border-neutral-200 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <span className="text-[10px] uppercase tracking-widest text-neutral-500 font-semibold block">
               Experience It In Person

@@ -100,13 +100,13 @@ export default function AboutPage() {
             </p>
 
             <div className="pt-4 border-t border-neutral-100 grid grid-cols-2 gap-4 text-xs">
-              <div className="p-3.5 bg-[#b7edc8] border border-[#9cd8af]">
-                <span className="font-serif text-lg font-medium text-neutral-950 block">7 Rooms</span>
-                <span className="text-[11px] text-neutral-800">Intimate & manageable scale</span>
+              <div className="p-3.5 bg-neutral-50 border border-neutral-100">
+                <span className="font-serif text-lg font-medium text-neutral-900 block">7 Rooms</span>
+                <span className="text-[11px] text-neutral-500">Intimate & manageable scale</span>
               </div>
-              <div className="p-3.5 bg-[#b7edc8] border border-[#9cd8af]">
-                <span className="font-serif text-lg font-medium text-neutral-950 block">24/7 Security</span>
-                <span className="text-[11px] text-neutral-800">Monitored peaceful premises</span>
+              <div className="p-3.5 bg-neutral-50 border border-neutral-100">
+                <span className="font-serif text-lg font-medium text-neutral-900 block">24/7 Security</span>
+                <span className="text-[11px] text-neutral-500">Monitored peaceful premises</span>
               </div>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function AboutPage() {
       {/* ============================================================ */}
       {/* PHILOSOPHY & VALUES                                          */}
       {/* ============================================================ */}
-      <div className="py-20 bg-[#b7edc8] border-y border-[#9cd8af]">
+      <div className="py-20 bg-neutral-50 border-y border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Hospitality Philosophy"
