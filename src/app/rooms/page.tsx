@@ -170,7 +170,7 @@ export default function RoomsPage() {
           <h3 className="text-xl font-serif text-neutral-950 mb-4">
             Guest Stay Guidelines & Policies
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-neutral-600 leading-relaxed">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-neutral-600 leading-relaxed">
             <div className="space-y-2">
               <span className="font-semibold text-neutral-900 uppercase tracking-wider block">
                 Timings

@@ -13,7 +13,7 @@ export default function NotFound() {
           Lost in Thiruvilwamala?
         </h1>
 
-        <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+        <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
           The page you are looking for doesn&apos;t exist or may have been relocated.
           Let&apos;s guide you back to our comfortable retreat.
         </p>

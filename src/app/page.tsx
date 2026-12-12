@@ -105,7 +105,7 @@ export default function HomePage() {
           </h1>
 
           {/* Property Intro */}
-          <p className="mt-6 text-sm sm:text-base md:text-lg text-neutral-300 max-w-2xl font-light leading-relaxed">
+          <p className="mt-6 text-base sm:text-lg text-neutral-300 max-w-2xl font-light leading-relaxed">
             Welcome to <strong>THE VINES ROOMS</strong>, a peaceful and comfortable hospitality retreat nestled in
             Thiruvilwamala, Kerala. Designed for short visits, pilgrim journeys, and extended relaxation with
             air-conditioned rooms and authentic care.
@@ -190,12 +190,12 @@ export default function HomePage() {
                 A Peaceful Kerala Retreat Near Punarjani Gardens
               </h2>
 
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
                 Set in the scenic historic town of Thiruvilwamala, Kerala, <strong>THE VINES ROOMS</strong> offers a
                 peaceful, homely atmosphere right opposite the 2nd Gate of Punarjani Gardens.
               </p>
 
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
                 Whether you are visiting for spiritual darshan at the revered Pambady Ivormadom Krishna Temple, exploring the
                 famous Kuthampully Handloom Village, attending a family gathering, or enjoying a quiet getaway, our
                 property is equipped with air conditioning, high-speed Wi-Fi, 24-hour security, and attentive service
@@ -266,7 +266,7 @@ export default function HomePage() {
                     <h3 className="text-base font-serif font-medium text-white tracking-wide drop-shadow-sm">
                       {item.title}
                     </h3>
-                    <p className="mt-2.5 text-xs text-white/90 leading-relaxed drop-shadow-sm">
+                    <p className="mt-2.5 text-sm text-white/90 leading-relaxed drop-shadow-sm">
                       {item.description}
                     </p>
                   </div>
@@ -295,7 +295,7 @@ export default function HomePage() {
               <h2 className="text-3xl sm:text-4xl font-serif text-neutral-950 tracking-tight">
                 Featured Room Categories
               </h2>
-              <p className="mt-2 text-xs sm:text-sm text-neutral-600 max-w-xl">
+              <p className="mt-2 text-sm sm:text-base text-neutral-600 max-w-xl">
                 Choose between our well-appointed room categories, tailored for couples, solo travelers, and larger
                 families.
               </p>
@@ -437,10 +437,10 @@ export default function HomePage() {
                             <ExternalLink className="w-3 h-3" />
                           </span>
                         </div>
-                        <h3 className="text-sm font-serif font-medium text-neutral-900 mt-1 group-hover:underline underline-offset-4">
+                        <h3 className="text-base sm:text-sm font-serif font-medium text-neutral-900 mt-1 group-hover:underline underline-offset-4">
                           {att.name}
                         </h3>
-                        <p className="text-xs text-neutral-600 mt-1.5 leading-relaxed">
+                        <p className="text-sm text-neutral-600 mt-1.5 leading-relaxed">
                           {att.description}
                         </p>
                       </div>
@@ -457,7 +457,7 @@ export default function HomePage() {
                   Property Address
                 </span>
                 <h3 className="text-xl font-serif text-white mt-1">THE VINES ROOMS</h3>
-                <p className="text-xs text-neutral-200 mt-2 leading-relaxed">
+                <p className="text-sm text-neutral-200 mt-2 leading-relaxed">
                   {HOTEL_CONFIG.contact.address}
                 </p>
               </div>
@@ -538,7 +538,7 @@ export default function HomePage() {
                     ))}
                   </div>
 
-                  <p className="text-xs sm:text-sm text-neutral-700 italic leading-relaxed">
+                  <p className="text-sm sm:text-base text-neutral-700 italic leading-relaxed">
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
@@ -578,7 +578,7 @@ export default function HomePage() {
             Your Comfortable Stay Starts Here.
           </h2>
 
-          <p className="mt-4 text-xs sm:text-base text-neutral-200 max-w-xl mx-auto font-light leading-relaxed">
+          <p className="mt-4 text-sm sm:text-base text-neutral-200 max-w-xl mx-auto font-light leading-relaxed">
             Reach out through WhatsApp to check instant room availability, discuss custom check-in requirements, or
             secure your dates at The Vines Rooms.
           </p>

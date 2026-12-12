@@ -67,11 +67,11 @@ export default function Footer() {
                 </span>
               </div>
             </Link>
-            <p className="text-xs text-neutral-400 leading-relaxed">
+            <p className="text-sm text-neutral-400 leading-relaxed">
               A serene and private accommodation in Thiruvilwamala, Kerala. Designed to provide a comfortable,
               homely experience with air-conditioned rooms, modern amenities, and genuine Kerala hospitality.
             </p>
-            <div className="pt-2 text-xs text-neutral-400 space-y-1">
+            <div className="pt-2 text-sm sm:text-xs text-neutral-400 space-y-1">
               <div className="flex items-center gap-2">
                 <Clock className="w-3.5 h-3.5 text-neutral-500" />
                 <span>Check-in: <strong>{HOTEL_CONFIG.policies.checkIn}</strong></span>

@@ -117,7 +117,7 @@ export default function GalleryPage() {
             <h3 className="text-xl sm:text-2xl font-serif text-neutral-950 mt-1">
               Like What You See? Reserve Your Room Today.
             </h3>
-            <p className="text-xs text-neutral-600 mt-1">
+            <p className="text-sm text-neutral-600 mt-1">
               WhatsApp our desk for current seasonal tariffs, group stays, and immediate booking enquiries.
             </p>
           </div>

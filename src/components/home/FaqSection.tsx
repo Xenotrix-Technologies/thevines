@@ -61,7 +61,7 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-6 pt-1 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 bg-white animate-in fade-in duration-200">
+                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base text-neutral-600 leading-relaxed border-t border-neutral-100 bg-white animate-in fade-in duration-200">
                     <p>{faq.answer}</p>
                   </div>
                 )}
@@ -73,10 +73,10 @@ export default function FaqSection() {
         {/* WhatsApp Help Note */}
         <div className="mt-10 p-6 bg-neutral-50 border border-neutral-200 rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
-            <h4 className="text-sm font-serif font-medium text-neutral-900">
+            <h4 className="text-base sm:text-sm font-serif font-medium text-neutral-900">
               Have a special request or unlisted question?
             </h4>
-            <p className="text-xs text-neutral-500 mt-0.5">
+            <p className="text-sm text-neutral-500 mt-1">
               Our 24-hour hospitality team is available on WhatsApp to assist right away.
             </p>
           </div>

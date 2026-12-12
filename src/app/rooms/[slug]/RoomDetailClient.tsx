@@ -156,9 +156,9 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
               </div>
 
               <h1 className="text-2xl sm:text-3xl font-serif text-neutral-950 mt-4">{room.name}</h1>
-              <p className="text-xs text-neutral-500 tracking-wide mt-1">{room.tagline}</p>
+              <p className="text-sm text-neutral-500 tracking-wide mt-1">{room.tagline}</p>
 
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed mt-4">
+              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mt-4">
                 {room.description}
               </p>
             </div>
@@ -168,7 +168,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
               <span className="text-[11px] font-semibold uppercase tracking-wider text-neutral-900 block mb-2.5">
                 Key Inclusions
               </span>
-              <ul className="space-y-1.5 text-xs text-neutral-700">
+              <ul className="space-y-1.5 text-sm text-neutral-700">
                 {room.highlights.map((h, i) => (
                   <li key={i} className="flex items-center gap-2">
                     <Check className="w-3.5 h-3.5 text-neutral-900 flex-shrink-0" />
@@ -211,7 +211,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
             {room.amenities.map((amenity, i) => (
               <div
                 key={i}
-                className="flex items-center gap-3 p-4 bg-neutral-50 border border-neutral-100 text-xs text-neutral-800"
+                className="flex items-center gap-3 p-4 bg-neutral-50 border border-neutral-100 text-sm text-neutral-800"
               >
                 <span className="text-neutral-600">{renderAmenityIcon(amenity.icon)}</span>
                 <span className="font-medium">{amenity.name}</span>
@@ -223,7 +223,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
         {/* Stay Guidelines */}
         <div className="mt-12 p-8 bg-neutral-50 border border-neutral-200">
           <h3 className="text-lg font-serif text-neutral-950 mb-4">Stay Guidelines & Timings</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs text-neutral-600">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-neutral-600 leading-relaxed">
             <div>
               <strong className="text-neutral-900 block mb-1">Check-in: 12:00 PM</strong>
               Standard check-in starts at 12 noon. Early check-in can be requested via WhatsApp.

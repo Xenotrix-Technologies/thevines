@@ -80,20 +80,20 @@ export default function AboutPage() {
               </h2>
             </div>
 
-            <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
               <strong>THE VINES ROOMS</strong> was established with a singular objective: to provide visitors to
               Thiruvilwamala with a dependable, spotless, and peaceful lodging option where privacy and comfort are
               uncompromised.
             </p>
 
-            <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
               Positioned conveniently opposite the second gate of Punarjani Gardens along the Pazhayannur Highway,
               our boutique property hosts 7 thoughtfully appointed guest rooms. From spacious family suites to
               breezy balcony rooms and standard double options, each space is maintained with rigorous cleanliness
               standards.
             </p>
 
-            <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
               We cater to pilgrims seeking early morning darshan at historic temples, travelers discovering the
               artisan heritage of Kuthampully handloom weavers, and guests celebrating family milestones in the
               Thiruvilwamala and Pazhayannur region.
@@ -130,7 +130,7 @@ export default function AboutPage() {
                 <ShieldCheck className="w-6 h-6" />
               </div>
               <h3 className="text-lg font-serif text-neutral-900">Uncompromised Privacy & Safety</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">
+              <p className="text-sm text-neutral-600 leading-relaxed">
                 We respect our guests&apos; personal space. With 24-hour premises security, private attached bathrooms,
                 and a calm courtyard, you can rest with total peace of mind.
               </p>
@@ -141,7 +141,7 @@ export default function AboutPage() {
                 <Sparkles className="w-6 h-6" />
               </div>
               <h3 className="text-lg font-serif text-neutral-900">Spotless Hygiene & Linens</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">
+              <p className="text-sm text-neutral-600 leading-relaxed">
                 Every room undergoes diligent daily housekeeping. From sanitized bedding to sparkling fixtures and
                 complimentary toiletries, cleanliness is our highest priority.
               </p>
@@ -152,7 +152,7 @@ export default function AboutPage() {
                 <HeartHandshake className="w-6 h-6" />
               </div>
               <h3 className="text-lg font-serif text-neutral-900">Attentive, Homely Care</h3>
-              <p className="text-xs text-neutral-600 leading-relaxed">
+              <p className="text-sm text-neutral-600 leading-relaxed">
                 As highlighted by our verified guest reviews, our staff treats every visitor with genuine Kerala
                 warmth, assisting with local guidance, meal arrangements, and travel needs.
               </p>
@@ -173,13 +173,13 @@ export default function AboutPage() {
             <h2 className="text-3xl font-serif text-neutral-950">
               Modern Amenities in a Peaceful Setting
             </h2>
-            <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
               We ensure our guests stay refreshed and connected without friction. All rooms are equipped with
               individual split air conditioners, high-speed Wi-Fi, LED TVs, and dependable power backup.
             </p>
 
             <div className="space-y-3 pt-2">
-              <div className="flex items-start gap-3 text-xs text-neutral-700">
+              <div className="flex items-start gap-3 text-sm text-neutral-700">
                 <div className="w-6 h-6 flex items-center justify-center bg-neutral-100 rounded-full flex-shrink-0 mt-0.5">
                   <UtensilsCrossed className="w-3.5 h-3.5 text-neutral-800" />
                 </div>
@@ -189,7 +189,7 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 text-xs text-neutral-700">
+              <div className="flex items-start gap-3 text-sm text-neutral-700">
                 <div className="w-6 h-6 flex items-center justify-center bg-neutral-100 rounded-full flex-shrink-0 mt-0.5">
                   <Clock className="w-3.5 h-3.5 text-neutral-800" />
                 </div>
@@ -199,7 +199,7 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 text-xs text-neutral-700">
+              <div className="flex items-start gap-3 text-sm text-neutral-700">
                 <div className="w-6 h-6 flex items-center justify-center bg-neutral-100 rounded-full flex-shrink-0 mt-0.5">
                   <MapPin className="w-3.5 h-3.5 text-neutral-800" />
                 </div>

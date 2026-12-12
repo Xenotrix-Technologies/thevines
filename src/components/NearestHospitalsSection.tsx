@@ -62,14 +62,14 @@ export default function NearestHospitalsSection() {
                     </h3>
 
                     {facility.description && (
-                      <p className="text-xs text-neutral-600 mt-2 leading-relaxed">
+                      <p className="text-sm text-neutral-600 mt-2 leading-relaxed">
                         {facility.description}
                       </p>
                     )}
 
                     {facility.address && (
-                      <p className="text-xs text-neutral-500 mt-3 flex items-start gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-neutral-400 shrink-0 mt-0.5" />
+                      <p className="text-sm text-neutral-500 mt-3 flex items-start gap-1.5">
+                        <MapPin className="w-4 h-4 text-neutral-400 shrink-0 mt-0.5" />
                         <span>{facility.address}</span>
                       </p>
                     )}

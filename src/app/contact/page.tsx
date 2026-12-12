@@ -42,14 +42,14 @@ export default function ContactPage() {
                   Property Location
                 </span>
                 <h3 className="text-xl font-serif text-neutral-900 mt-1">THE VINES ROOMS</h3>
-                <div className="flex items-start gap-3 mt-3 text-xs text-neutral-600 leading-relaxed">
+                <div className="flex items-start gap-3 mt-3 text-sm text-neutral-600 leading-relaxed">
                   <MapPin className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
                   <span>{HOTEL_CONFIG.contact.address}</span>
                 </div>
               </div>
 
               {/* Direct Communication Channels */}
-              <div className="pt-4 border-t border-neutral-100 space-y-3.5 text-xs text-neutral-700">
+              <div className="pt-4 border-t border-neutral-100 space-y-3.5 text-sm text-neutral-700">
                 <div className="flex items-center gap-3">
                   <Phone className="w-4 h-4 text-neutral-900 flex-shrink-0" />
                   <div>
@@ -168,7 +168,7 @@ export default function ContactPage() {
                 <NavigationIcon className="w-4 h-4 text-neutral-900" />
                 <h4 className="font-serif text-base font-medium">Getting to The Vines Rooms</h4>
               </div>
-              <ul className="text-xs text-neutral-600 space-y-2 leading-relaxed">
+              <ul className="text-sm text-neutral-600 space-y-2.5 leading-relaxed">
                 <li>
                   • <strong>By Road:</strong> Situated along the Pazhayannur - Thiruvilwamala Highway, directly facing
                   the 2nd Entrance Gate of Punarjani Gardens. Ample on-site car and bus parking available.

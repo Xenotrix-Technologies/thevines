@@ -139,11 +139,11 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
               <h3 className="text-2xl sm:text-3xl font-serif text-neutral-950 mt-4">
                 {room.name}
               </h3>
-              <p className="text-xs text-neutral-500 tracking-wide mt-1">
+              <p className="text-sm text-neutral-500 tracking-wide mt-1">
                 {room.tagline}
               </p>
 
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed mt-4">
+              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mt-4">
                 {room.description}
               </p>
 
@@ -152,7 +152,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-neutral-900 block mb-2">
                   Key Inclusions
                 </span>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-neutral-700">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-neutral-700">
                   {room.highlights.map((h, i) => (
                     <li key={i} className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-neutral-900" />
@@ -241,7 +241,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
       {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between">
         <div>
-          <p className="text-xs text-neutral-600 line-clamp-2 leading-relaxed mb-4">
+          <p className="text-sm text-neutral-600 line-clamp-2 leading-relaxed mb-4">
             {room.description}
           </p>
 
