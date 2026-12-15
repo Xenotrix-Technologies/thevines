@@ -27,7 +27,7 @@ export default function GalleryPage() {
   };
 
   return (
-    <div className="pt-24 pb-20 bg-[#d9d9d9] min-h-screen">
+    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
       {/* Gallery Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-neutral-200">
         <SectionHeading
@@ -46,11 +46,10 @@ export default function GalleryPage() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-5 py-2.5 text-xs uppercase tracking-widest transition-all ${
-                  isActive
-                    ? "bg-[#383838] text-white font-semibold shadow-xs"
-                    : "bg-neutral-50 text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 border border-neutral-200"
-                }`}
+                className={`px-5 py-2.5 text-xs uppercase tracking-widest transition-all ${isActive
+                  ? "bg-[#383838] text-white font-semibold shadow-xs"
+                  : "bg-neutral-50 text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 border border-neutral-200"
+                  }`}
               >
                 <span>{cat}</span>
                 <span className="ml-1.5 opacity-60 text-[10px]">({count})</span>

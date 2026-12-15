@@ -20,31 +20,30 @@ export default function NearestHospitalsSection() {
 
         {NEAREST_HOSPITALS_CLINICS.length > 0 ? (
           <div
-            className={`grid gap-6 ${
-              NEAREST_HOSPITALS_CLINICS.length === 1
-                ? "grid-cols-1 max-w-lg mx-auto"
-                : NEAREST_HOSPITALS_CLINICS.length === 2
+            className={`grid gap-6 ${NEAREST_HOSPITALS_CLINICS.length === 1
+              ? "grid-cols-1 max-w-lg mx-auto"
+              : NEAREST_HOSPITALS_CLINICS.length === 2
                 ? "grid-cols-1 sm:grid-cols-2 max-w-4xl mx-auto"
                 : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
-            }`}
+              }`}
           >
             {NEAREST_HOSPITALS_CLINICS.map((facility) => {
               const Icon = facility.category === "Clinic" ? Stethoscope : Hospital;
               const CardWrapper = facility.mapsUrl ? "a" : "div";
               const linkProps = facility.mapsUrl
                 ? {
-                    href: facility.mapsUrl,
-                    target: "_blank",
-                    rel: "noopener noreferrer",
-                    "aria-label": `Get Google Maps directions to ${facility.name}`,
-                  }
+                  href: facility.mapsUrl,
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                  "aria-label": `Get Google Maps directions to ${facility.name}`,
+                }
                 : {};
 
               return (
                 <CardWrapper
                   key={facility.id}
                   {...linkProps}
-                  className="group bg-[#d9d9d9] p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer"
+                  className="group bg-[#F0FFF0] p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-4">
@@ -105,7 +104,7 @@ export default function NearestHospitalsSection() {
             })}
           </div>
         ) : (
-          <div className="max-w-2xl mx-auto bg-[#d9d9d9] p-8 border border-dashed border-neutral-300 rounded-[19px] text-center space-y-3">
+          <div className="max-w-2xl mx-auto bg-[#F0FFF0] p-8 border border-dashed border-neutral-300 rounded-[19px] text-center space-y-3">
             <div className="w-11 h-11 mx-auto flex items-center justify-center bg-neutral-100 border border-neutral-200 rounded-[12px] text-neutral-700">
               <Hospital className="w-5 h-5" />
             </div>

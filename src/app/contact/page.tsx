@@ -21,7 +21,7 @@ export default function ContactPage() {
   return (
     <div className="pt-24 pb-20 bg-neutral-50 min-h-screen">
       {/* Page Header */}
-      <div className="bg-[#d9d9d9] border-b border-neutral-200 py-12">
+      <div className="bg-[#F0FFF0] border-b border-neutral-200 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Get in Touch"
@@ -36,7 +36,7 @@ export default function ContactPage() {
           {/* Contact Information & Map (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Quick Contact Card */}
-            <div className="bg-[#d9d9d9] border border-neutral-200 p-6 sm:p-8 shadow-xs space-y-6">
+            <div className="bg-[#F0FFF0] border border-neutral-200 p-6 sm:p-8 shadow-xs space-y-6">
               <div>
                 <span className="text-[10px] uppercase tracking-widest text-neutral-400 font-medium block">
                   Property Location
@@ -131,7 +131,7 @@ export default function ContactPage() {
             </div>
 
             {/* Embedded Google Map */}
-            <div className="bg-[#d9d9d9] border border-neutral-200 p-2 shadow-xs">
+            <div className="bg-[#F0FFF0] border border-neutral-200 p-2 shadow-xs">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <iframe
                   title="The Vines Rooms Google Map"
@@ -163,7 +163,7 @@ export default function ContactPage() {
             <ContactForm />
 
             {/* Travel Directions Note */}
-            <div className="mt-8 p-6 bg-[#d9d9d9] border border-neutral-200">
+            <div className="mt-8 p-6 bg-[#F0FFF0] border border-neutral-200">
               <div className="flex items-center gap-2.5 mb-3 text-neutral-900">
                 <NavigationIcon className="w-4 h-4 text-neutral-900" />
                 <h4 className="font-serif text-base font-medium">Getting to The Vines Rooms</h4>

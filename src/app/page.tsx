@@ -115,7 +115,7 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
             <Link
               href="/rooms"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#d9d9d9] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-lg hover:shadow-xl"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-lg hover:shadow-xl"
             >
               <span>Explore Rooms</span>
               <ArrowRight className="w-4 h-4" />
@@ -153,7 +153,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 2. ABOUT PREVIEW                                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#d9d9d9] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Visuals Layout (6 cols) */}
@@ -240,9 +240,8 @@ export default function HomePage() {
               return (
                 <div
                   key={idx}
-                  className={`group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between ${
-                    isPairedLastRow ? "lg:col-span-2" : ""
-                  }`}
+                  className={`group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between ${isPairedLastRow ? "lg:col-span-2" : ""
+                    }`}
                 >
                   {/* Background Image */}
                   <Image
@@ -285,7 +284,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 4. FEATURED ROOMS                                            */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#d9d9d9] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-14">
             <div>
@@ -377,7 +376,7 @@ export default function HomePage() {
           <div className="mt-12 text-center">
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-2.5 px-8 py-3.5 bg-[#d9d9d9] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors"
+              className="inline-flex items-center gap-2.5 px-8 py-3.5 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors"
             >
               <span>Explore Full Gallery (24+ Photos)</span>
               <ArrowRight className="w-4 h-4" />
@@ -389,7 +388,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 6. LOCATION & NEARBY ATTRACTIONS                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#d9d9d9] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Strategic Location"
@@ -409,15 +408,13 @@ export default function HomePage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Get Google Maps directions to ${att.name}`}
-                    className={`group p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${
-                      isFeatured ? "sm:col-span-2" : ""
-                    }`}
+                    className={`group p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${isFeatured ? "sm:col-span-2" : ""
+                      }`}
                   >
                     <div className={isFeatured ? "sm:flex sm:gap-5 sm:items-center" : ""}>
                       <div
-                        className={`relative aspect-[16/10] overflow-hidden rounded-[14px] bg-neutral-200 ${
-                          isFeatured ? "sm:w-1/2 sm:shrink-0 sm:mb-0 mb-3.5" : "mb-3.5"
-                        }`}
+                        className={`relative aspect-[16/10] overflow-hidden rounded-[14px] bg-neutral-200 ${isFeatured ? "sm:w-1/2 sm:shrink-0 sm:mb-0 mb-3.5" : "mb-3.5"
+                          }`}
                       >
                         <Image
                           src={att.image}
@@ -497,7 +494,7 @@ export default function HomePage() {
                   href={HOTEL_CONFIG.contact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-[#d9d9d9] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors rounded-lg"
+                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors rounded-lg"
                 >
                   <span>Open in Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -528,7 +525,7 @@ export default function HomePage() {
             {REVIEWS.map((review) => (
               <div
                 key={review.id}
-                className="bg-[#d9d9d9] p-6 sm:p-8 border border-neutral-200 rounded-[19px] overflow-hidden shadow-xs hover:shadow-md flex flex-col justify-between hover-lift transition-all duration-300"
+                className="bg-[#F0FFF0] p-6 sm:p-8 border border-neutral-200 rounded-[19px] overflow-hidden shadow-xs hover:shadow-md flex flex-col justify-between hover-lift transition-all duration-300"
               >
                 <div>
                   {/* Rating Stars */}
@@ -586,7 +583,7 @@ export default function HomePage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={() => openBooking()}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#d9d9d9] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-md group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-md group"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
               <span>Enquire on WhatsApp</span>

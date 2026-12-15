@@ -136,7 +136,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans bg-[#d9d9d9] text-neutral-900 min-h-screen flex flex-col antialiased">
+      <body className="font-sans bg-[#F0FFF0] text-neutral-900 min-h-screen flex flex-col antialiased">
         <BookingProvider>
           <Navigation />
           <main className="flex-1">{children}</main>

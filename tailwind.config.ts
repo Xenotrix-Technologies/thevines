@@ -10,7 +10,7 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          white: "#d9d9d9",
+          white: "#F0FFF0",
           light: "#F7F7F7",
           border: "#EAEAEA",
           subtle: "#D9D9D9",
