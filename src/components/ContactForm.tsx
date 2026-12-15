@@ -78,38 +78,38 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="bg-[#F0FFF0] border border-neutral-200 p-6 sm:p-10 shadow-xs">
+    <div className="bg-[#FFFFFF] border border-[#D5E8D5] p-6 sm:p-10 shadow-xs">
       <div className="mb-6">
-        <span className="text-[11px] uppercase tracking-widest text-neutral-400 font-medium block">
+        <span className="text-[11px] uppercase tracking-widest text-[#285C40] font-medium block">
           Send An Enquiry
         </span>
-        <h3 className="text-xl sm:text-2xl font-serif text-neutral-950 mt-1">
+        <h3 className="text-xl sm:text-2xl font-serif text-[#173D2B] mt-1">
           How May We Assist You?
         </h3>
-        <p className="text-xs text-neutral-500 mt-1">
+        <p className="text-xs text-[#26332B] mt-1">
           Fill out the details below. Our hospitality desk will respond within a few hours.
         </p>
       </div>
 
       {status === "success" ? (
-        <div className="p-6 bg-neutral-50 border border-neutral-200 space-y-4 animate-in fade-in duration-300">
-          <div className="flex items-center gap-3 text-neutral-900">
-            <CheckCircle2 className="w-5 h-5 text-neutral-900" />
+        <div className="p-6 bg-[#F0FFF0] border border-[#D5E8D5] space-y-4 animate-in fade-in duration-300">
+          <div className="flex items-center gap-3 text-[#173D2B]">
+            <CheckCircle2 className="w-5 h-5 text-[#285C40]" />
             <h4 className="font-serif text-lg">Message Delivered Successfully</h4>
           </div>
-          <p className="text-xs text-neutral-600 leading-relaxed">
+          <p className="text-xs text-[#26332B] leading-relaxed">
             {successMessage || "Thank you for contacting THE VINES ROOMS. We have logged your request and our management will contact you shortly."}
           </p>
           {referenceId && (
-            <p className="text-[11px] font-mono text-neutral-500">
-              Reference: <span className="font-bold text-neutral-800">{referenceId}</span>
+            <p className="text-[11px] font-mono text-[#285C40]">
+              Reference: <span className="font-bold text-[#173D2B]">{referenceId}</span>
             </p>
           )}
 
           <div className="pt-4 flex flex-col sm:flex-row gap-3">
             <button
               onClick={() => setStatus("idle")}
-              className="px-5 py-2.5 text-xs uppercase tracking-wider border border-neutral-300 text-neutral-800 hover:bg-neutral-100 transition-colors"
+              className="px-5 py-2.5 text-xs uppercase tracking-wider bg-[#285C40] border border-[#285C40] text-[#FFFFFF] hover:bg-[#173D2B] transition-colors"
             >
               Send Another Enquiry
             </button>
@@ -119,7 +119,7 @@ export default function ContactForm() {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2.5 text-xs uppercase tracking-wider bg-[#383838] text-white font-medium hover:bg-[#484848] transition-colors flex items-center justify-center gap-2"
+              className="px-5 py-2.5 text-xs uppercase tracking-wider bg-[#173D2B] text-[#FFFFFF] font-medium hover:bg-[#285C40] transition-colors flex items-center justify-center gap-2"
             >
               <span>Instant Follow-Up on WhatsApp</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -137,11 +137,11 @@ export default function ContactForm() {
 
           {/* Full Name */}
           <div>
-            <label className="block text-xs uppercase tracking-wider font-medium text-neutral-700 mb-1">
+            <label className="block text-xs uppercase tracking-wider font-medium text-[#173D2B] mb-1">
               Full Name <span className="text-red-500">*</span>
             </label>
             <div className="relative">
-              <User className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
+              <User className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#285C40]" />
               <input
                 type="text"
                 name="name"
@@ -151,8 +151,8 @@ export default function ContactForm() {
                   if (errors.name) setErrors((prev) => ({ ...prev, name: "" }));
                 }}
                 placeholder="Your Name"
-                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
-                  errors.name ? "border-red-400 bg-red-50/20" : "border-neutral-200"
+                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-[#F0FFF0] text-[#26332B] border transition-colors focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173D2B] ${
+                  errors.name ? "border-red-400 bg-red-50/20" : "border-[#D5E8D5]"
                 }`}
               />
             </div>
@@ -162,11 +162,11 @@ export default function ContactForm() {
           {/* Email & Phone Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs uppercase tracking-wider font-medium text-neutral-700 mb-1">
+              <label className="block text-xs uppercase tracking-wider font-medium text-[#173D2B] mb-1">
                 Email Address <span className="text-red-500">*</span>
               </label>
               <div className="relative">
-                <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
+                <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#285C40]" />
                 <input
                   type="email"
                   name="email"
@@ -176,8 +176,8 @@ export default function ContactForm() {
                     if (errors.email) setErrors((prev) => ({ ...prev, email: "" }));
                   }}
                   placeholder="name@example.com"
-                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
-                    errors.email ? "border-red-400 bg-red-50/20" : "border-neutral-200"
+                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-[#F0FFF0] text-[#26332B] border transition-colors focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173D2B] ${
+                    errors.email ? "border-red-400 bg-red-50/20" : "border-[#D5E8D5]"
                   }`}
                 />
               </div>
@@ -185,11 +185,11 @@ export default function ContactForm() {
             </div>
 
             <div>
-              <label className="block text-xs uppercase tracking-wider font-medium text-neutral-700 mb-1">
+              <label className="block text-xs uppercase tracking-wider font-medium text-[#173D2B] mb-1">
                 Phone Number <span className="text-red-500">*</span>
               </label>
               <div className="relative">
-                <Phone className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
+                <Phone className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#285C40]" />
                 <input
                   type="tel"
                   name="phone"
@@ -199,8 +199,8 @@ export default function ContactForm() {
                     if (errors.phone) setErrors((prev) => ({ ...prev, phone: "" }));
                   }}
                   placeholder="+91 79944 31227"
-                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
-                    errors.phone ? "border-red-400 bg-red-50/20" : "border-neutral-200"
+                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-[#F0FFF0] text-[#26332B] border transition-colors focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173D2B] ${
+                    errors.phone ? "border-red-400 bg-red-50/20" : "border-[#D5E8D5]"
                   }`}
                 />
               </div>
@@ -210,11 +210,11 @@ export default function ContactForm() {
 
           {/* Message */}
           <div>
-            <label className="block text-xs uppercase tracking-wider font-medium text-neutral-700 mb-1">
+            <label className="block text-xs uppercase tracking-wider font-medium text-[#173D2B] mb-1">
               Message / Inquiries <span className="text-red-500">*</span>
             </label>
             <div className="relative">
-              <MessageSquare className="absolute left-3.5 top-3 w-4 h-4 text-neutral-400" />
+              <MessageSquare className="absolute left-3.5 top-3 w-4 h-4 text-[#285C40]" />
               <textarea
                 name="message"
                 rows={4}
@@ -224,8 +224,8 @@ export default function ContactForm() {
                   if (errors.message) setErrors((prev) => ({ ...prev, message: "" }));
                 }}
                 placeholder="Tell us about your planned arrival, questions regarding amenities, or special requests..."
-                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 resize-none ${
-                  errors.message ? "border-red-400 bg-red-50/20" : "border-neutral-200"
+                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-[#F0FFF0] text-[#26332B] border transition-colors focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173D2B] resize-none ${
+                  errors.message ? "border-red-400 bg-red-50/20" : "border-[#D5E8D5]"
                 }`}
               />
             </div>
@@ -237,11 +237,11 @@ export default function ContactForm() {
             <button
               type="submit"
               disabled={status === "submitting"}
-              className="w-full flex items-center justify-center gap-2.5 px-6 py-3.5 bg-[#383838] text-white text-xs uppercase tracking-widest font-medium hover:bg-[#484848] transition-colors disabled:opacity-60"
+              className="w-full flex items-center justify-center gap-2.5 px-6 py-3.5 bg-[#173D2B] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#285C40] transition-colors disabled:opacity-60"
             >
               {status === "submitting" ? (
                 <>
-                  <span className="w-3.5 h-3.5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                  <span className="w-3.5 h-3.5 border-2 border-[#FFFFFF] border-t-transparent rounded-full animate-spin" />
                   <span>Submitting Message...</span>
                 </>
               ) : (

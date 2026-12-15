@@ -69,11 +69,11 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
     return (
       <div
         id={room.id}
-        className="scroll-mt-24 bg-[#F0FFF0] border border-neutral-200 rounded-[19px] overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+        className="scroll-mt-24 bg-[#FFFFFF] border border-[#D5E8D5] rounded-[19px] overflow-hidden shadow-sm hover:shadow-md transition-shadow"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
           {/* Main Room Photos Slider (7 cols) */}
-          <div className="lg:col-span-7 relative bg-[#383838] group min-h-[360px] sm:min-h-[460px]">
+          <div className="lg:col-span-7 relative bg-[#173D2B] group min-h-[360px] sm:min-h-[460px]">
             <Image
               src={room.images[activeImageIndex]?.url || room.coverImage}
               alt={room.images[activeImageIndex]?.alt || room.name}
@@ -111,7 +111,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
                         setActiveImageIndex(idx);
                       }}
                       className={`h-1.5 rounded-full transition-all ${
-                        activeImageIndex === idx ? "w-5 bg-[#F0FFF0]" : "w-1.5 bg-white/50"
+                        activeImageIndex === idx ? "w-5 bg-[#C5A572]" : "w-1.5 bg-[#FFFFFF]/60"
                       }`}
                       aria-label={`Jump to image ${idx + 1}`}
                     />
@@ -129,33 +129,33 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
           </div>
 
           {/* Room Details Column (5 cols) */}
-          <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-neutral-200">
+          <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-[#D5E8D5]">
             <div>
-              <div className="flex items-center justify-between text-xs text-neutral-500 uppercase tracking-widest pb-2 border-b border-neutral-100">
+              <div className="flex items-center justify-between text-xs text-[#285C40] uppercase tracking-widest pb-2 border-b border-[#D5E8D5]">
                 <span>{room.bedType}</span>
-                <span className="font-semibold text-neutral-900">{room.occupancy}</span>
+                <span className="font-semibold text-[#173D2B]">{room.occupancy}</span>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-serif text-neutral-950 mt-4">
+              <h3 className="text-2xl sm:text-3xl font-serif text-[#173D2B] mt-4">
                 {room.name}
               </h3>
-              <p className="text-sm text-neutral-500 tracking-wide mt-1">
+              <p className="text-sm text-[#285C40] tracking-wide mt-1">
                 {room.tagline}
               </p>
 
-              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed mt-4">
+              <p className="text-sm sm:text-base text-[#26332B] leading-relaxed mt-4">
                 {room.description}
               </p>
 
               {/* Room highlights */}
               <div className="mt-6">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-neutral-900 block mb-2">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#173D2B] block mb-2">
                   Key Inclusions
                 </span>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-neutral-700">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-[#26332B]">
                   {room.highlights.map((h, i) => (
                     <li key={i} className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-neutral-900" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#285C40]" />
                       <span>{h}</span>
                     </li>
                   ))}
@@ -163,17 +163,17 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
               </div>
 
               {/* Full Amenities Grid */}
-              <div className="mt-6 pt-5 border-t border-neutral-100">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-neutral-900 block mb-3">
+              <div className="mt-6 pt-5 border-t border-[#D5E8D5]">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#173D2B] block mb-3">
                   In-Room Amenities
                 </span>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                   {room.amenities.map((a, i) => (
                     <div
                       key={i}
-                      className="flex items-center gap-2 p-2 bg-neutral-50 border border-neutral-100 text-[11px] text-neutral-700"
+                      className="flex items-center gap-2 p-2 bg-[#F0FFF0] border border-[#D5E8D5] text-[11px] text-[#26332B]"
                     >
-                      <span className="text-neutral-500">{renderAmenityIcon(a.icon)}</span>
+                      <span className="text-[#285C40]">{renderAmenityIcon(a.icon)}</span>
                       <span className="truncate">{a.name}</span>
                     </div>
                   ))}
@@ -182,13 +182,13 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
             </div>
 
             {/* Price Note & Actions */}
-            <div className="mt-8 pt-6 border-t border-neutral-200">
+            <div className="mt-8 pt-6 border-t border-[#D5E8D5]">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <span className="text-[10px] uppercase tracking-wider text-neutral-400 block">
+                  <span className="text-[10px] uppercase tracking-wider text-[#285C40] block">
                     Direct Tariff
                   </span>
-                  <span className="text-sm font-medium text-neutral-900">
+                  <span className="text-sm font-medium text-[#173D2B]">
                     {room.pricePlaceholder || "Available on enquiry"}
                   </span>
                 </div>
@@ -196,7 +196,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
                 <div className="flex items-center gap-2.5">
                   <button
                     onClick={() => openBooking(room.name)}
-                    className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#383838] text-white text-xs uppercase tracking-widest font-medium hover:bg-[#484848] transition-colors shadow-sm group"
+                    className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#173D2B] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#285C40] transition-colors shadow-sm group"
                   >
                     <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
                     <span>Enquire on WhatsApp</span>
@@ -212,9 +212,9 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
 
   // Grid layout (for Homepage Featured Rooms)
   return (
-    <article className="group bg-[#F0FFF0] border border-neutral-200 rounded-[19px] overflow-hidden flex flex-col justify-between hover-lift">
+    <article className="group bg-[#FFFFFF] border border-[#D5E8D5] rounded-[19px] overflow-hidden flex flex-col justify-between hover-lift">
       {/* Room Image */}
-      <div className="relative aspect-[16/10] overflow-hidden bg-[#383838]">
+      <div className="relative aspect-[16/10] overflow-hidden bg-[#173D2B]">
         <Image
           src={room.coverImage}
           alt={room.name}
@@ -225,38 +225,38 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
 
         {/* Occupancy pill */}
-        <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-xs px-2.5 py-1 text-[10px] uppercase tracking-widest font-medium text-neutral-900 border border-neutral-100">
+        <div className="absolute top-3 left-3 bg-[#FFFFFF]/95 backdrop-blur-xs px-2.5 py-1 text-[10px] uppercase tracking-widest font-medium text-[#173D2B] border border-[#D5E8D5]">
           {room.occupancy}
         </div>
 
         {/* Room name on image */}
         <div className="absolute bottom-3 left-4 right-4">
-          <span className="text-[10px] uppercase tracking-widest text-neutral-300 block">
+          <span className="text-[10px] uppercase tracking-widest text-[#D5E8D5] block">
             {room.bedType}
           </span>
-          <h3 className="text-xl font-serif text-white tracking-wide">{room.name}</h3>
+          <h3 className="text-xl font-serif text-[#FFFFFF] tracking-wide">{room.name}</h3>
         </div>
       </div>
 
       {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between">
         <div>
-          <p className="text-sm text-neutral-600 line-clamp-2 leading-relaxed mb-4">
+          <p className="text-sm text-[#26332B] line-clamp-2 leading-relaxed mb-4">
             {room.description}
           </p>
 
           {/* Key Facilities icons */}
-          <div className="space-y-1.5 py-3 border-y border-neutral-100">
-            <span className="text-[10px] uppercase tracking-wider text-neutral-400 block mb-1">
+          <div className="space-y-1.5 py-3 border-y border-[#D5E8D5]">
+            <span className="text-[10px] uppercase tracking-wider text-[#285C40] block mb-1">
               Key Facilities
             </span>
             <div className="flex flex-wrap gap-2">
               {room.highlights.slice(0, 3).map((h, i) => (
                 <span
                   key={i}
-                  className="inline-flex items-center gap-1.5 text-[11px] text-neutral-700 bg-neutral-50 px-2 py-1 border border-neutral-100"
+                  className="inline-flex items-center gap-1.5 text-[11px] text-[#26332B] bg-[#F0FFF0] px-2 py-1 border border-[#D5E8D5]"
                 >
-                  <Check className="w-3 h-3 text-neutral-500" />
+                  <Check className="w-3 h-3 text-[#285C40]" />
                   <span>{h}</span>
                 </span>
               ))}
@@ -268,14 +268,14 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
         <div className="mt-6 pt-2 grid grid-cols-2 gap-2">
           <Link
             href={`/rooms#${room.id}`}
-            className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider text-neutral-900 border border-neutral-300 hover:border-neutral-900 hover:bg-neutral-50 transition-colors text-center font-medium"
+            className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider bg-[#285C40] text-[#FFFFFF] border border-[#285C40] hover:bg-[#173D2B] transition-colors text-center font-medium"
           >
             <span>View Details</span>
             <ArrowRight className="w-3 h-3" />
           </Link>
           <button
             onClick={() => openBooking(room.name)}
-            className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider bg-[#383838] text-white hover:bg-[#484848] transition-colors text-center font-medium shadow-xs group"
+            className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider bg-[#173D2B] text-[#FFFFFF] hover:bg-[#285C40] transition-colors text-center font-medium shadow-xs group"
           >
             <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366] group-hover:scale-110 transition-transform" />
             <span>Book Room</span>

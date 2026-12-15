@@ -73,7 +73,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 1. HERO SECTION                                              */}
       {/* ============================================================ */}
-      <section className="relative min-h-[92vh] sm:min-h-screen flex items-center justify-center bg-[#383838] text-white overflow-hidden">
+      <section className="relative min-h-[92vh] sm:min-h-screen flex items-center justify-center bg-[#173D2B] text-[#FFFFFF] overflow-hidden">
         {/* Immersive background photograph with parallax feel */}
         <div className="absolute inset-0 z-0">
           <Image
@@ -85,27 +85,27 @@ export default function HomePage() {
             className="object-cover object-center scale-105 animate-pulse duration-[12000ms] opacity-60"
           />
           {/* Subtle gradient vignette */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#383838] via-[#383838]/70 to-[#383838]/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#173D2B] via-[#173D2B]/70 to-[#173D2B]/30" />
         </div>
 
         {/* Hero Content */}
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center flex flex-col items-center">
           {/* Overline branding */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 border border-white/20 bg-white/5 backdrop-blur-sm mb-6 text-neutral-300">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 border border-[#C5A572]/40 bg-[#FFFFFF]/5 backdrop-blur-sm mb-6 text-[#F0FFF0]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#C5A572]" />
             <span className="text-[10px] sm:text-xs uppercase tracking-[0.28em] font-medium">
               Thiruvilwamala, Kerala · Opposite Punarjani Gardens
             </span>
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-white max-w-4xl leading-[1.12]">
+          <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#FFFFFF] max-w-4xl leading-[1.12]">
             A Calm Stay. <br />
-            <span className="italic font-light text-neutral-300">A Better Experience.</span>
+            <span className="italic font-light text-[#D5E8D5]">A Better Experience.</span>
           </h1>
 
           {/* Property Intro */}
-          <p className="mt-6 text-base sm:text-lg text-neutral-300 max-w-2xl font-light leading-relaxed">
+          <p className="mt-6 text-base sm:text-lg text-[#F0FFF0] max-w-2xl font-light leading-relaxed">
             Welcome to <strong>THE VINES ROOMS</strong>, a peaceful and comfortable hospitality retreat nestled in
             Thiruvilwamala, Kerala. Designed for short visits, pilgrim journeys, and extended relaxation with
             air-conditioned rooms and authentic care.
@@ -115,7 +115,7 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
             <Link
               href="/rooms"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-lg hover:shadow-xl"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#173D2B] border border-[#C5A572]/60 text-[#FFFFFF] text-xs uppercase tracking-widest font-semibold hover:bg-[#285C40] transition-all shadow-lg hover:shadow-xl"
             >
               <span>Explore Rooms</span>
               <ArrowRight className="w-4 h-4" />
@@ -123,7 +123,7 @@ export default function HomePage() {
 
             <button
               onClick={() => openBooking()}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-white/40 text-white text-xs uppercase tracking-widest font-medium hover:bg-white/10 transition-colors backdrop-blur-xs group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#285C40] border border-[#FFFFFF]/30 text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#173D2B] transition-colors backdrop-blur-xs group"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
               <span>Enquire on WhatsApp</span>
@@ -131,11 +131,11 @@ export default function HomePage() {
           </div>
 
           {/* Quick Stats Bar in Hero */}
-          <div className="mt-16 pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-12 w-full max-w-3xl text-center">
+          <div className="mt-16 pt-8 border-t border-[#FFFFFF]/15 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-12 w-full max-w-3xl text-center">
             {HOTEL_CONFIG.stats.map((s, i) => (
               <div key={i} className="flex flex-col">
-                <span className="text-lg sm:text-2xl font-serif font-medium text-white">{s.value}</span>
-                <span className="text-[10px] sm:text-xs uppercase tracking-wider text-neutral-400 mt-1">
+                <span className="text-lg sm:text-2xl font-serif font-medium text-[#FFFFFF]">{s.value}</span>
+                <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#D5E8D5] mt-1">
                   {s.label}
                 </span>
               </div>
@@ -144,21 +144,21 @@ export default function HomePage() {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center text-neutral-400 text-[10px] uppercase tracking-widest gap-2">
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center text-[#D5E8D5] text-[10px] uppercase tracking-widest gap-2">
           <span>Scroll to Discover</span>
-          <div className="w-[1px] h-6 bg-white/30 animate-pulse" />
+          <div className="w-[1px] h-6 bg-[#C5A572]/70 animate-pulse" />
         </div>
       </section>
 
       {/* ============================================================ */}
       {/* 2. ABOUT PREVIEW                                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-[#D5E8D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Visuals Layout (6 cols) */}
             <div className="lg:col-span-6 relative">
-              <div className="relative aspect-[4/3] w-full bg-neutral-100 overflow-hidden border border-neutral-200 shadow-md">
+              <div className="relative aspect-[4/3] w-full bg-[#D5E8D5] overflow-hidden border border-[#D5E8D5] shadow-md">
                 <Image
                   src="/images/rooms/01JQDD89CKAFP6D3JZSNDECK4A.jpeg"
                   alt="The Vines Rooms Courtyard and Garden Path"
@@ -169,7 +169,7 @@ export default function HomePage() {
               </div>
 
               {/* Inset Secondary Image */}
-              <div className="hidden sm:block absolute -bottom-8 -right-8 w-1/2 aspect-[4/3] bg-neutral-200 border-4 border-white shadow-xl overflow-hidden">
+              <div className="hidden sm:block absolute -bottom-8 -right-8 w-1/2 aspect-[4/3] bg-[#D5E8D5] border-4 border-[#FFFFFF] shadow-xl overflow-hidden">
                 <Image
                   src="/images/rooms/01JQDD9YE366SE95M9DB6RJBZH.jpeg"
                   alt="The Vines Rooms Architecture and Green Surroundings"
@@ -182,20 +182,20 @@ export default function HomePage() {
 
             {/* Narrative (6 cols) */}
             <div className="lg:col-span-6 space-y-6">
-              <span className="text-[11px] uppercase tracking-[0.25em] text-neutral-500 font-semibold block">
+              <span className="text-[11px] uppercase tracking-[0.25em] text-[#285C40] font-semibold block">
                 Homely Comfort in Thiruvilwamala
               </span>
 
-              <h2 className="text-3xl sm:text-4xl font-serif text-neutral-950 tracking-tight leading-snug">
+              <h2 className="text-3xl sm:text-4xl font-serif text-[#173D2B] tracking-tight leading-snug">
                 A Peaceful Kerala Retreat Near Punarjani Gardens
               </h2>
 
-              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
+              <p className="text-sm sm:text-base text-[#26332B] leading-relaxed">
                 Set in the scenic historic town of Thiruvilwamala, Kerala, <strong>THE VINES ROOMS</strong> offers a
                 peaceful, homely atmosphere right opposite the 2nd Gate of Punarjani Gardens.
               </p>
 
-              <p className="text-sm sm:text-base text-neutral-600 leading-relaxed">
+              <p className="text-sm sm:text-base text-[#26332B] leading-relaxed">
                 Whether you are visiting for spiritual darshan at the revered Pambady Ivormadom Krishna Temple, exploring the
                 famous Kuthampully Handloom Village, attending a family gathering, or enjoying a quiet getaway, our
                 property is equipped with air conditioning, high-speed Wi-Fi, 24-hour security, and attentive service
@@ -205,14 +205,14 @@ export default function HomePage() {
               <div className="pt-4 flex flex-col sm:flex-row gap-4 sm:items-center">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-neutral-950 border-b-2 border-neutral-950 pb-1 hover:text-neutral-600 transition-colors"
+                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-[#173D2B] border-b-2 border-[#C5A572] pb-1 hover:text-[#285C40] transition-colors"
                 >
                   <span>Learn More About The Vines</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
 
-                <div className="text-xs text-neutral-500 flex items-center gap-2">
-                  <MapPin className="w-3.5 h-3.5 text-neutral-900" />
+                <div className="text-xs text-[#26332B] flex items-center gap-2">
+                  <MapPin className="w-3.5 h-3.5 text-[#285C40]" />
                   <span>Opp: 2nd Gate, Punarjani Gardens</span>
                 </div>
               </div>
@@ -224,7 +224,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 3. HOTEL HIGHLIGHTS / FACILITIES                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-neutral-50 border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#D5E8D5] border-b border-[#D5E8D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Hospitality Amenities"
@@ -240,7 +240,7 @@ export default function HomePage() {
               return (
                 <div
                   key={idx}
-                  className={`group relative min-h-[270px] bg-neutral-900 p-7 border border-neutral-200/80 rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between ${isPairedLastRow ? "lg:col-span-2" : ""
+                  className={`group relative min-h-[270px] bg-[#173D2B] p-7 border border-[#D5E8D5] rounded-[19px] overflow-hidden shadow-md hover:shadow-xl hover-lift transition-all duration-300 flex flex-col justify-between ${isPairedLastRow ? "lg:col-span-2" : ""
                     }`}
                 >
                   {/* Background Image */}
@@ -284,17 +284,17 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 4. FEATURED ROOMS                                            */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-[#D5E8D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-14">
             <div>
-              <span className="text-[11px] uppercase tracking-[0.25em] text-neutral-500 font-semibold block mb-2">
+              <span className="text-[11px] uppercase tracking-[0.25em] text-[#285C40] font-semibold block mb-2">
                 Accommodations
               </span>
-              <h2 className="text-3xl sm:text-4xl font-serif text-neutral-950 tracking-tight">
+              <h2 className="text-3xl sm:text-4xl font-serif text-[#173D2B] tracking-tight">
                 Featured Room Categories
               </h2>
-              <p className="mt-2 text-sm sm:text-base text-neutral-600 max-w-xl">
+              <p className="mt-2 text-sm sm:text-base text-[#26332B] max-w-xl">
                 Choose between our well-appointed room categories, tailored for couples, solo travelers, and larger
                 families.
               </p>
@@ -302,7 +302,7 @@ export default function HomePage() {
 
             <Link
               href="/rooms"
-              className="mt-6 md:mt-0 inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-neutral-900 hover:text-neutral-600 transition-colors"
+              className="mt-6 md:mt-0 inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-[#173D2B] hover:text-[#285C40] transition-colors"
             >
               <span>View All 3 Categories</span>
               <ArrowRight className="w-4 h-4" />
@@ -316,9 +316,9 @@ export default function HomePage() {
           </div>
 
           {/* Policy notes banner */}
-          <div className="mt-12 p-6 bg-neutral-50 border border-neutral-200 rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-600">
+          <div className="mt-12 p-6 bg-[#FFFFFF] border border-[#D5E8D5] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#26332B]">
             <div className="flex items-center gap-4">
-              <Clock className="w-5 h-5 text-neutral-900 flex-shrink-0" />
+              <Clock className="w-5 h-5 text-[#285C40] flex-shrink-0" />
               <span>
                 Standard Check-in: <strong>12:00 PM</strong> · Standard Check-out: <strong>11:00 AM</strong>.
                 Early check-in subject to room availability upon WhatsApp enquiry.
@@ -326,7 +326,7 @@ export default function HomePage() {
             </div>
             <button
               onClick={() => openBooking()}
-              className="text-neutral-950 font-semibold underline underline-offset-4 whitespace-nowrap hover:text-neutral-600"
+              className="text-[#173D2B] font-semibold underline underline-offset-4 whitespace-nowrap hover:text-[#285C40]"
             >
               Check Availability →
             </button>
@@ -337,7 +337,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 5. GALLERY PREVIEW                                           */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#383838] text-white">
+      <section className="py-20 sm:py-28 bg-[#173D2B] text-[#FFFFFF]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Visual Gallery"
@@ -352,7 +352,7 @@ export default function HomePage() {
               <Link
                 key={item.id}
                 href="/gallery"
-                className="group relative overflow-hidden bg-[#2d2d2d] border border-[#4a4a4a] rounded-[19px] aspect-[4/3] shadow-md hover:shadow-2xl hover:shadow-black/50 hover:-translate-y-1.5 transition-all duration-300"
+                className="group relative overflow-hidden bg-[#285C40]/40 border border-[#285C40] rounded-[19px] aspect-[4/3] shadow-md hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1.5 transition-all duration-300"
               >
                 <Image
                   src={item.image}
@@ -361,11 +361,11 @@ export default function HomePage() {
                   sizes="(max-width: 768px) 50vw, 25vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
-                  <span className="text-[10px] uppercase tracking-widest text-neutral-300">
+                <div className="absolute inset-0 bg-[#173D2B]/65 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                  <span className="text-[10px] uppercase tracking-widest text-[#C5A572]">
                     {item.category}
                   </span>
-                  <p className="text-xs font-serif text-white font-medium truncate mt-0.5">
+                  <p className="text-xs font-serif text-[#FFFFFF] font-medium truncate mt-0.5">
                     {item.title}
                   </p>
                 </div>
@@ -376,7 +376,7 @@ export default function HomePage() {
           <div className="mt-12 text-center">
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-2.5 px-8 py-3.5 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors"
+              className="inline-flex items-center gap-2.5 px-8 py-3.5 bg-[#FFFFFF] text-[#173D2B] text-xs uppercase tracking-widest font-semibold hover:bg-[#D5E8D5] transition-colors"
             >
               <span>Explore Full Gallery (24+ Photos)</span>
               <ArrowRight className="w-4 h-4" />
@@ -388,7 +388,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 6. LOCATION & NEARBY ATTRACTIONS                             */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-[#D5E8D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Strategic Location"
@@ -408,12 +408,12 @@ export default function HomePage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Get Google Maps directions to ${att.name}`}
-                    className={`group p-5 bg-neutral-50 border border-neutral-200 rounded-[19px] overflow-hidden hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${isFeatured ? "sm:col-span-2" : ""
+                    className={`group p-5 bg-[#FFFFFF] border border-[#D5E8D5] rounded-[19px] overflow-hidden hover:border-[#285C40] hover:shadow-md transition-all flex flex-col justify-between cursor-pointer ${isFeatured ? "sm:col-span-2" : ""
                       }`}
                   >
                     <div className={isFeatured ? "sm:flex sm:gap-5 sm:items-center" : ""}>
                       <div
-                        className={`relative aspect-[16/10] overflow-hidden rounded-[14px] bg-neutral-200 ${isFeatured ? "sm:w-1/2 sm:shrink-0 sm:mb-0 mb-3.5" : "mb-3.5"
+                        className={`relative aspect-[16/10] overflow-hidden rounded-[14px] bg-[#D5E8D5] ${isFeatured ? "sm:w-1/2 sm:shrink-0 sm:mb-0 mb-3.5" : "mb-3.5"
                           }`}
                       >
                         <Image
@@ -426,18 +426,18 @@ export default function HomePage() {
                       </div>
                       <div className={isFeatured ? "sm:flex-1" : ""}>
                         <div className="flex items-center justify-between gap-2">
-                          <span className="text-[10px] uppercase tracking-wider text-neutral-500 font-semibold block">
+                          <span className="text-[10px] uppercase tracking-wider text-[#285C40] font-semibold block">
                             {att.distanceOrType}
                           </span>
-                          <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-neutral-500 group-hover:text-neutral-900 font-medium transition-colors">
+                          <span className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#285C40] group-hover:text-[#173D2B] font-medium transition-colors">
                             <span>Directions</span>
                             <ExternalLink className="w-3 h-3" />
                           </span>
                         </div>
-                        <h3 className="text-base sm:text-sm font-serif font-medium text-neutral-900 mt-1 group-hover:underline underline-offset-4">
+                        <h3 className="text-base sm:text-sm font-serif font-medium text-[#173D2B] mt-1 group-hover:underline underline-offset-4">
                           {att.name}
                         </h3>
-                        <p className="text-sm text-neutral-600 mt-1.5 leading-relaxed">
+                        <p className="text-sm text-[#26332B] mt-1.5 leading-relaxed">
                           {att.description}
                         </p>
                       </div>
@@ -448,19 +448,19 @@ export default function HomePage() {
             </div>
 
             {/* Location & Map Card (5 cols) */}
-            <div className="lg:col-span-5 bg-[#383838] text-white p-6 sm:p-8 border border-[#4a4a4a] rounded-[19px] overflow-hidden shadow-md space-y-6 lg:sticky lg:top-28">
+            <div className="lg:col-span-5 bg-[#173D2B] text-[#FFFFFF] p-6 sm:p-8 border border-[#285C40] rounded-[19px] overflow-hidden shadow-md space-y-6 lg:sticky lg:top-28">
               <div>
-                <span className="text-[10px] uppercase tracking-widest text-neutral-300 block font-medium">
+                <span className="text-[10px] uppercase tracking-widest text-[#C5A572] block font-medium">
                   Property Address
                 </span>
-                <h3 className="text-xl font-serif text-white mt-1">THE VINES ROOMS</h3>
-                <p className="text-sm text-neutral-200 mt-2 leading-relaxed">
+                <h3 className="text-xl font-serif text-[#FFFFFF] mt-1">THE VINES ROOMS</h3>
+                <p className="text-sm text-[#F0FFF0] mt-2 leading-relaxed">
                   {HOTEL_CONFIG.contact.address}
                 </p>
               </div>
 
               {/* Embedded Interactive Map */}
-              <div className="relative w-full aspect-[4/3] bg-[#2d2d2d] overflow-hidden rounded-[14px] border border-[#4a4a4a]">
+              <div className="relative w-full aspect-[4/3] bg-[#285C40] overflow-hidden rounded-[14px] border border-[#285C40]">
                 <iframe
                   title="The Vines Rooms Location Map"
                   src={HOTEL_CONFIG.contact.googleMapsEmbed}
@@ -474,16 +474,16 @@ export default function HomePage() {
                 />
               </div>
 
-              <div className="space-y-3 pt-2 text-xs text-neutral-200">
-                <div className="flex items-center justify-between pb-2 border-b border-[#4a4a4a]">
-                  <span className="text-neutral-300">Primary Contact:</span>
-                  <a href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`} className="text-white hover:underline">
+              <div className="space-y-3 pt-2 text-xs text-[#F0FFF0]">
+                <div className="flex items-center justify-between pb-2 border-b border-[#285C40]">
+                  <span className="text-[#D5E8D5]">Primary Contact:</span>
+                  <a href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`} className="text-[#FFFFFF] hover:underline">
                     {HOTEL_CONFIG.contact.primaryPhone}
                   </a>
                 </div>
-                <div className="flex items-center justify-between pb-2 border-b border-[#4a4a4a]">
-                  <span className="text-neutral-300">Email:</span>
-                  <a href={`mailto:${HOTEL_CONFIG.contact.email}`} className="text-white hover:underline">
+                <div className="flex items-center justify-between pb-2 border-b border-[#285C40]">
+                  <span className="text-[#D5E8D5]">Email:</span>
+                  <a href={`mailto:${HOTEL_CONFIG.contact.email}`} className="text-[#FFFFFF] hover:underline">
                     {HOTEL_CONFIG.contact.email}
                   </a>
                 </div>
@@ -494,7 +494,7 @@ export default function HomePage() {
                   href={HOTEL_CONFIG.contact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors rounded-lg"
+                  className="flex-1 flex items-center justify-center gap-2 py-3 bg-[#FFFFFF] text-[#173D2B] text-xs uppercase tracking-widest font-semibold hover:bg-[#D5E8D5] transition-colors rounded-lg"
                 >
                   <span>Open in Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -513,7 +513,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 7. GUEST EXPERIENCE / TESTIMONIALS                           */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-28 bg-neutral-50 border-b border-neutral-200">
+      <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-[#D5E8D5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Verified Guest Feedback"
@@ -525,29 +525,29 @@ export default function HomePage() {
             {REVIEWS.map((review) => (
               <div
                 key={review.id}
-                className="bg-[#F0FFF0] p-6 sm:p-8 border border-neutral-200 rounded-[19px] overflow-hidden shadow-xs hover:shadow-md flex flex-col justify-between hover-lift transition-all duration-300"
+                className="bg-[#FFFFFF] p-6 sm:p-8 border border-[#D5E8D5] rounded-[19px] overflow-hidden shadow-xs hover:shadow-md flex flex-col justify-between hover-lift transition-all duration-300"
               >
                 <div>
                   {/* Rating Stars */}
-                  <div className="flex items-center gap-1 text-neutral-900 mb-4" aria-label="5 out of 5 stars">
+                  <div className="flex items-center gap-1 text-[#C5A572] mb-4" aria-label="5 out of 5 stars">
                     {[...Array(review.rating)].map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-neutral-900 text-neutral-900" />
+                      <Star key={i} className="w-3.5 h-3.5 fill-[#C5A572] text-[#C5A572]" />
                     ))}
                   </div>
 
-                  <p className="text-sm sm:text-base text-neutral-700 italic leading-relaxed">
+                  <p className="text-sm sm:text-base text-[#26332B] italic leading-relaxed">
                     &ldquo;{review.quote}&rdquo;
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-neutral-100 flex items-center justify-between">
+                <div className="mt-6 pt-4 border-t border-[#D5E8D5] flex items-center justify-between">
                   <div>
-                    <h4 className="text-xs font-semibold text-neutral-900 font-serif">
+                    <h4 className="text-xs font-semibold text-[#173D2B] font-serif">
                       {review.name}
                     </h4>
-                    <span className="text-[10px] text-neutral-400 block">{review.date}</span>
+                    <span className="text-[10px] text-[#285C40] block">{review.date}</span>
                   </div>
-                  <span className="text-[10px] uppercase tracking-wider text-neutral-500 font-medium">
+                  <span className="text-[10px] uppercase tracking-wider text-[#285C40] font-medium">
                     Google Review
                   </span>
                 </div>
@@ -565,17 +565,17 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/* 9. FINAL CALL TO ACTION                                      */}
       {/* ============================================================ */}
-      <section className="py-20 sm:py-24 bg-[#383838] text-white relative overflow-hidden">
+      <section className="py-20 sm:py-24 bg-[#173D2B] text-[#FFFFFF] relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-          <span className="text-[11px] uppercase tracking-[0.3em] text-neutral-300 font-medium block mb-3">
+          <span className="text-[11px] uppercase tracking-[0.3em] text-[#C5A572] font-medium block mb-3">
             Reserve Your Visit
           </span>
 
-          <h2 className="text-3xl sm:text-5xl font-serif text-white tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-serif text-[#FFFFFF] tracking-tight">
             Your Comfortable Stay Starts Here.
           </h2>
 
-          <p className="mt-4 text-sm sm:text-base text-neutral-200 max-w-xl mx-auto font-light leading-relaxed">
+          <p className="mt-4 text-sm sm:text-base text-[#F0FFF0] max-w-xl mx-auto font-light leading-relaxed">
             Reach out through WhatsApp to check instant room availability, discuss custom check-in requirements, or
             secure your dates at The Vines Rooms.
           </p>
@@ -583,7 +583,7 @@ export default function HomePage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={() => openBooking()}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-all shadow-md group"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#FFFFFF] text-[#173D2B] text-xs uppercase tracking-widest font-semibold hover:bg-[#D5E8D5] transition-all shadow-md group"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
               <span>Enquire on WhatsApp</span>
@@ -591,14 +591,14 @@ export default function HomePage() {
 
             <a
               href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-[#555555] text-white text-xs uppercase tracking-widest font-medium hover:bg-[#484848] transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#285C40] border border-[#285C40] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#173D2B] hover:border-[#C5A572] transition-colors"
             >
-              <Phone className="w-4 h-4 text-neutral-300" />
+              <Phone className="w-4 h-4 text-[#C5A572]" />
               <span>Call +91 79944 31227</span>
             </a>
           </div>
 
-          <div className="mt-8 text-[11px] text-neutral-400">
+          <div className="mt-8 text-[11px] text-[#D5E8D5]">
             Opp: 2nd Gate, Punarjani Gardens, Highway, Pazhayannur, Thiruvilwamala, Kerala 680588
           </div>
         </div>

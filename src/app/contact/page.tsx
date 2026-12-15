@@ -19,9 +19,9 @@ import { getGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function ContactPage() {
   return (
-    <div className="pt-24 pb-20 bg-neutral-50 min-h-screen">
+    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
       {/* Page Header */}
-      <div className="bg-[#F0FFF0] border-b border-neutral-200 py-12">
+      <div className="bg-[#F0FFF0] border-b border-[#D5E8D5] py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Get in Touch"
@@ -36,29 +36,29 @@ export default function ContactPage() {
           {/* Contact Information & Map (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Quick Contact Card */}
-            <div className="bg-[#F0FFF0] border border-neutral-200 p-6 sm:p-8 shadow-xs space-y-6">
+            <div className="bg-[#FFFFFF] border border-[#D5E8D5] p-6 sm:p-8 shadow-xs space-y-6">
               <div>
-                <span className="text-[10px] uppercase tracking-widest text-neutral-400 font-medium block">
+                <span className="text-[10px] uppercase tracking-widest text-[#285C40] font-medium block">
                   Property Location
                 </span>
-                <h3 className="text-xl font-serif text-neutral-900 mt-1">THE VINES ROOMS</h3>
-                <div className="flex items-start gap-3 mt-3 text-sm text-neutral-600 leading-relaxed">
-                  <MapPin className="w-4 h-4 text-neutral-900 flex-shrink-0 mt-0.5" />
+                <h3 className="text-xl font-serif text-[#173D2B] mt-1">THE VINES ROOMS</h3>
+                <div className="flex items-start gap-3 mt-3 text-sm text-[#26332B] leading-relaxed">
+                  <MapPin className="w-4 h-4 text-[#285C40] flex-shrink-0 mt-0.5" />
                   <span>{HOTEL_CONFIG.contact.address}</span>
                 </div>
               </div>
 
               {/* Direct Communication Channels */}
-              <div className="pt-4 border-t border-neutral-100 space-y-3.5 text-sm text-neutral-700">
+              <div className="pt-4 border-t border-[#D5E8D5] space-y-3.5 text-sm text-[#26332B]">
                 <div className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-neutral-900 flex-shrink-0" />
+                  <Phone className="w-4 h-4 text-[#285C40] flex-shrink-0" />
                   <div>
-                    <span className="text-[10px] uppercase tracking-wider text-neutral-400 block">
+                    <span className="text-[10px] uppercase tracking-wider text-[#285C40] block">
                       Primary Phone
                     </span>
                     <a
                       href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`}
-                      className="font-medium hover:text-black hover:underline"
+                      className="font-medium text-[#173D2B] hover:text-[#285C40] hover:underline"
                     >
                       {HOTEL_CONFIG.contact.primaryPhone}
                     </a>
@@ -66,14 +66,14 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-neutral-900 flex-shrink-0" />
+                  <Phone className="w-4 h-4 text-[#285C40] flex-shrink-0" />
                   <div>
-                    <span className="text-[10px] uppercase tracking-wider text-neutral-400 block">
+                    <span className="text-[10px] uppercase tracking-wider text-[#285C40] block">
                       Secondary Phone
                     </span>
                     <a
                       href={`tel:${HOTEL_CONFIG.contact.secondaryPhoneRaw}`}
-                      className="font-medium hover:text-black hover:underline"
+                      className="font-medium text-[#173D2B] hover:text-[#285C40] hover:underline"
                     >
                       {HOTEL_CONFIG.contact.secondaryPhone}
                     </a>
@@ -81,14 +81,14 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-neutral-900 flex-shrink-0" />
+                  <Mail className="w-4 h-4 text-[#285C40] flex-shrink-0" />
                   <div>
-                    <span className="text-[10px] uppercase tracking-wider text-neutral-400 block">
+                    <span className="text-[10px] uppercase tracking-wider text-[#285C40] block">
                       Official Email
                     </span>
                     <a
                       href={`mailto:${HOTEL_CONFIG.contact.email}`}
-                      className="font-medium hover:text-black hover:underline"
+                      className="font-medium text-[#173D2B] hover:text-[#285C40] hover:underline"
                     >
                       {HOTEL_CONFIG.contact.email}
                     </a>
@@ -96,9 +96,9 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <Clock className="w-4 h-4 text-neutral-900 flex-shrink-0" />
+                  <Clock className="w-4 h-4 text-[#285C40] flex-shrink-0" />
                   <div>
-                    <span className="text-[10px] uppercase tracking-wider text-neutral-400 block">
+                    <span className="text-[10px] uppercase tracking-wider text-[#285C40] block">
                       Check-in & Check-out
                     </span>
                     <span>Check-in: {HOTEL_CONFIG.policies.checkIn} · Check-out: {HOTEL_CONFIG.policies.checkOut}</span>
@@ -107,12 +107,12 @@ export default function ContactPage() {
               </div>
 
               {/* Direct Buttons */}
-              <div className="pt-4 border-t border-neutral-100 flex flex-col sm:flex-row gap-3">
+              <div className="pt-4 border-t border-[#D5E8D5] flex flex-col sm:flex-row gap-3">
                 <a
                   href={getGeneralWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 bg-[#383838] text-white text-xs uppercase tracking-widest font-medium hover:bg-[#484848] transition-colors shadow-xs group"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 bg-[#173D2B] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#285C40] transition-colors shadow-xs group"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
                   <span>WhatsApp Desk</span>
@@ -122,7 +122,7 @@ export default function ContactPage() {
                   href={HOTEL_CONFIG.contact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 border border-neutral-300 text-neutral-900 text-xs uppercase tracking-widest font-medium hover:bg-neutral-50 transition-colors"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 bg-[#285C40] border border-[#285C40] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#173D2B] transition-colors"
                 >
                   <span>Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -131,7 +131,7 @@ export default function ContactPage() {
             </div>
 
             {/* Embedded Google Map */}
-            <div className="bg-[#F0FFF0] border border-neutral-200 p-2 shadow-xs">
+            <div className="bg-[#FFFFFF] border border-[#D5E8D5] p-2 shadow-xs">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <iframe
                   title="The Vines Rooms Google Map"
@@ -150,7 +150,7 @@ export default function ContactPage() {
                   href={HOTEL_CONFIG.contact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-neutral-600 hover:text-black font-medium underline underline-offset-4"
+                  className="text-xs text-[#173D2B] hover:text-[#285C40] font-medium underline underline-offset-4"
                 >
                   Click to open navigation in Google Maps app →
                 </a>
@@ -163,12 +163,12 @@ export default function ContactPage() {
             <ContactForm />
 
             {/* Travel Directions Note */}
-            <div className="mt-8 p-6 bg-[#F0FFF0] border border-neutral-200">
-              <div className="flex items-center gap-2.5 mb-3 text-neutral-900">
-                <NavigationIcon className="w-4 h-4 text-neutral-900" />
+            <div className="mt-8 p-6 bg-[#FFFFFF] border border-[#D5E8D5]">
+              <div className="flex items-center gap-2.5 mb-3 text-[#173D2B]">
+                <NavigationIcon className="w-4 h-4 text-[#285C40]" />
                 <h4 className="font-serif text-base font-medium">Getting to The Vines Rooms</h4>
               </div>
-              <ul className="text-sm text-neutral-600 space-y-2.5 leading-relaxed">
+              <ul className="text-sm text-[#26332B] space-y-2.5 leading-relaxed">
                 <li>
                   • <strong>By Road:</strong> Situated along the Pazhayannur - Thiruvilwamala Highway, directly facing
                   the 2nd Entrance Gate of Punarjani Gardens. Ample on-site car and bus parking available.

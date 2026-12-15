@@ -29,7 +29,7 @@ export default function GalleryPage() {
   return (
     <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
       {/* Gallery Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-neutral-200">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-[#D5E8D5]">
         <SectionHeading
           badge="Property & Surroundings"
           title="The Vines Visual Showcase"
@@ -47,8 +47,8 @@ export default function GalleryPage() {
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
                 className={`px-5 py-2.5 text-xs uppercase tracking-widest transition-all ${isActive
-                  ? "bg-[#383838] text-white font-semibold shadow-xs"
-                  : "bg-neutral-50 text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 border border-neutral-200"
+                  ? "bg-[#173D2B] text-[#FFFFFF] font-semibold shadow-xs"
+                  : "bg-[#FFFFFF] text-[#173D2B] hover:bg-[#285C40] hover:text-[#FFFFFF] border border-[#D5E8D5]"
                   }`}
               >
                 <span>{cat}</span>
@@ -66,7 +66,7 @@ export default function GalleryPage() {
             <div
               key={item.id}
               onClick={() => openLightboxAtIndex(index)}
-              className="group relative bg-[#383838] border border-neutral-200/90 rounded-[19px] overflow-hidden cursor-pointer shadow-md hover:shadow-2xl hover:shadow-black/30 hover:-translate-y-1.5 transition-all duration-300"
+              className="group relative bg-[#173D2B] border border-[#D5E8D5] rounded-[19px] overflow-hidden cursor-pointer shadow-md hover:shadow-2xl hover:shadow-[#173D2B]/30 hover:-translate-y-1.5 transition-all duration-300"
             >
               {/* Image container */}
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[19px]">
@@ -82,22 +82,22 @@ export default function GalleryPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-40 group-hover:opacity-80 transition-opacity" />
 
                 {/* Category tag */}
-                <div className="absolute top-3.5 left-3.5 bg-white/90 backdrop-blur-xs px-2.5 py-1 text-[10px] uppercase tracking-widest font-medium text-neutral-900 border border-neutral-200 rounded-md">
+                <div className="absolute top-3.5 left-3.5 bg-[#FFFFFF]/90 backdrop-blur-xs px-2.5 py-1 text-[10px] uppercase tracking-widest font-medium text-[#173D2B] border border-[#D5E8D5] rounded-md">
                   {item.category}
                 </div>
 
                 {/* View Icon */}
-                <div className="absolute top-3.5 right-3.5 w-8 h-8 flex items-center justify-center bg-black/60 text-white rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="absolute top-3.5 right-3.5 w-8 h-8 flex items-center justify-center bg-[#173D2B]/75 text-[#FFFFFF] rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
                   <Maximize2 className="w-4 h-4" />
                 </div>
 
                 {/* Caption / Title */}
                 <div className="absolute bottom-3 left-4 right-4">
-                  <h3 className="text-sm font-serif text-white font-medium truncate">
+                  <h3 className="text-sm font-serif text-[#FFFFFF] font-medium truncate">
                     {item.title}
                   </h3>
                   {item.description && (
-                    <p className="text-[11px] text-neutral-300 line-clamp-1 mt-0.5 opacity-90">
+                    <p className="text-[11px] text-[#F0FFF0]/90 line-clamp-1 mt-0.5 opacity-90">
                       {item.description}
                     </p>
                   )}
@@ -108,15 +108,15 @@ export default function GalleryPage() {
         </div>
 
         {/* Bottom Booking Banner */}
-        <div className="mt-16 p-8 bg-neutral-50 border border-neutral-200 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-16 p-8 bg-[#D5E8D5] border border-[#D5E8D5] flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <span className="text-[10px] uppercase tracking-widest text-neutral-500 font-semibold block">
+            <span className="text-[10px] uppercase tracking-widest text-[#285C40] font-semibold block">
               Experience It In Person
             </span>
-            <h3 className="text-xl sm:text-2xl font-serif text-neutral-950 mt-1">
+            <h3 className="text-xl sm:text-2xl font-serif text-[#173D2B] mt-1">
               Like What You See? Reserve Your Room Today.
             </h3>
-            <p className="text-sm text-neutral-600 mt-1">
+            <p className="text-sm text-[#26332B] mt-1">
               WhatsApp our desk for current seasonal tariffs, group stays, and immediate booking enquiries.
             </p>
           </div>
@@ -124,7 +124,7 @@ export default function GalleryPage() {
           <div className="flex gap-3 w-full md:w-auto">
             <button
               onClick={() => openBooking()}
-              className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#383838] text-white text-xs uppercase tracking-widest font-semibold hover:bg-[#484848] transition-colors group"
+              className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#173D2B] text-[#FFFFFF] text-xs uppercase tracking-widest font-semibold hover:bg-[#285C40] transition-colors group"
             >
               <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
               <span>Enquire on WhatsApp</span>

@@ -8,16 +8,16 @@ import { getGeneralWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function Footer() {
   return (
-    <footer className="bg-neutral-950 text-white border-t border-neutral-800">
+    <footer className="bg-[#173D2B] text-[#FFFFFF] border-t border-[#285C40]">
       {/* Top Banner / Callout */}
-      <div className="border-b border-neutral-900 py-10 bg-neutral-900/40">
+      <div className="border-b border-[#285C40] py-10 bg-[#285C40]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
-              <span className="text-[10px] uppercase tracking-widest text-neutral-400 font-medium block">
+              <span className="text-[10px] uppercase tracking-widest text-[#C5A572] font-medium block">
                 Hospitality in Thiruvilwamala
               </span>
-              <h3 className="text-xl sm:text-2xl font-serif text-white mt-1">
+              <h3 className="text-xl sm:text-2xl font-serif text-[#FFFFFF] mt-1">
                 Plan Your Peaceful Stay Near Punarjani Gardens
               </h3>
             </div>
@@ -26,14 +26,14 @@ export default function Footer() {
                 href={getGeneralWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors group"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#FFFFFF] text-[#173D2B] text-xs uppercase tracking-widest font-semibold hover:bg-[#F0FFF0] transition-colors group"
               >
                 <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
                 <span>WhatsApp Desk</span>
               </a>
               <a
                 href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`}
-                className="inline-flex items-center gap-2 px-6 py-3 border border-neutral-700 text-white text-xs uppercase tracking-widest font-medium hover:bg-neutral-900 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#285C40] border border-[#C5A572]/40 text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#285C40]/80 transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 <span>Call Directly</span>
@@ -49,7 +49,7 @@ export default function Footer() {
           {/* Brand Intro */}
           <div className="space-y-4">
             <Link href="/" className="inline-flex items-center gap-3.5 group">
-              <div className="relative w-14 h-14 rounded-full overflow-hidden bg-black border border-neutral-800 flex-shrink-0">
+              <div className="relative w-14 h-14 rounded-full overflow-hidden bg-[#173D2B] border border-[#C5A572]/50 flex-shrink-0">
                 <Image
                   src="/images/logo.png"
                   alt="THE VINES ROOMS Official Logo"
@@ -59,25 +59,25 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <span className="font-serif tracking-widest text-2xl font-semibold uppercase text-white block group-hover:text-neutral-200 transition-colors">
+                <span className="font-serif tracking-widest text-2xl font-semibold uppercase text-[#FFFFFF] block group-hover:text-[#F0FFF0] transition-colors">
                   THE VINES
                 </span>
-                <span className="text-[10px] tracking-[0.3em] uppercase text-neutral-400 block -mt-0.5">
+                <span className="text-[10px] tracking-[0.3em] uppercase text-[#C5A572] block -mt-0.5">
                   ROOMS · THIRUVILWAMALA
                 </span>
               </div>
             </Link>
-            <p className="text-sm text-neutral-400 leading-relaxed">
+            <p className="text-sm text-[#F0FFF0]/90 leading-relaxed">
               A serene and private accommodation in Thiruvilwamala, Kerala. Designed to provide a comfortable,
               homely experience with air-conditioned rooms, modern amenities, and genuine Kerala hospitality.
             </p>
-            <div className="pt-2 text-sm sm:text-xs text-neutral-400 space-y-1">
+            <div className="pt-2 text-sm sm:text-xs text-[#D5E8D5] space-y-1">
               <div className="flex items-center gap-2">
-                <Clock className="w-3.5 h-3.5 text-neutral-500" />
+                <Clock className="w-3.5 h-3.5 text-[#C5A572]" />
                 <span>Check-in: <strong>{HOTEL_CONFIG.policies.checkIn}</strong></span>
               </div>
               <div className="flex items-center gap-2">
-                <Clock className="w-3.5 h-3.5 text-neutral-500" />
+                <Clock className="w-3.5 h-3.5 text-[#C5A572]" />
                 <span>Check-out: <strong>{HOTEL_CONFIG.policies.checkOut}</strong></span>
               </div>
             </div>
@@ -85,38 +85,38 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-widest text-white mb-4 pb-2 border-b border-neutral-800">
+            <h4 className="text-xs font-semibold uppercase tracking-widest text-[#FFFFFF] mb-4 pb-2 border-b border-[#285C40]">
               Quick Navigation
             </h4>
-            <ul className="space-y-2.5 text-xs text-neutral-400">
+            <ul className="space-y-2.5 text-xs text-[#F0FFF0]/90">
               <li>
-                <Link href="/" className="hover:text-white transition-colors flex items-center justify-between">
+                <Link href="/" className="hover:text-[#C5A572] transition-colors flex items-center justify-between">
                   <span>Home</span>
-                  <ArrowUpRight className="w-3 h-3 text-neutral-600" />
+                  <ArrowUpRight className="w-3 h-3 text-[#C5A572]" />
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-white transition-colors flex items-center justify-between">
+                <Link href="/gallery" className="hover:text-[#C5A572] transition-colors flex items-center justify-between">
                   <span>Gallery</span>
-                  <ArrowUpRight className="w-3 h-3 text-neutral-600" />
+                  <ArrowUpRight className="w-3 h-3 text-[#C5A572]" />
                 </Link>
               </li>
               <li>
-                <Link href="/rooms" className="hover:text-white transition-colors flex items-center justify-between">
+                <Link href="/rooms" className="hover:text-[#C5A572] transition-colors flex items-center justify-between">
                   <span>Rooms & Suites</span>
-                  <ArrowUpRight className="w-3 h-3 text-neutral-600" />
+                  <ArrowUpRight className="w-3 h-3 text-[#C5A572]" />
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-white transition-colors flex items-center justify-between">
+                <Link href="/about" className="hover:text-[#C5A572] transition-colors flex items-center justify-between">
                   <span>About Us</span>
-                  <ArrowUpRight className="w-3 h-3 text-neutral-600" />
+                  <ArrowUpRight className="w-3 h-3 text-[#C5A572]" />
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-white transition-colors flex items-center justify-between">
+                <Link href="/contact" className="hover:text-[#C5A572] transition-colors flex items-center justify-between">
                   <span>Contact Us</span>
-                  <ArrowUpRight className="w-3 h-3 text-neutral-600" />
+                  <ArrowUpRight className="w-3 h-3 text-[#C5A572]" />
                 </Link>
               </li>
             </ul>
@@ -124,26 +124,26 @@ export default function Footer() {
 
           {/* Room Categories */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-widest text-white mb-4 pb-2 border-b border-neutral-800">
+            <h4 className="text-xs font-semibold uppercase tracking-widest text-[#FFFFFF] mb-4 pb-2 border-b border-[#285C40]">
               Accommodations
             </h4>
-            <ul className="space-y-3 text-xs text-neutral-400">
+            <ul className="space-y-3 text-xs text-[#D5E8D5]">
               <li>
-                <Link href="/rooms#standard-double" className="hover:text-white transition-colors block">
-                  <span className="text-neutral-200 block font-medium">Standard Double Room</span>
-                  <span className="text-[11px] text-neutral-500">AC, Attached Bath, Wi-Fi, Double Bed</span>
+                <Link href="/rooms#standard-double" className="hover:text-[#FFFFFF] transition-colors block">
+                  <span className="text-[#FFFFFF] block font-medium">Standard Double Room</span>
+                  <span className="text-[11px] text-[#D5E8D5]/80">AC, Attached Bath, Wi-Fi, Double Bed</span>
                 </Link>
               </li>
               <li>
-                <Link href="/rooms#premium-room" className="hover:text-white transition-colors block">
-                  <span className="text-neutral-200 block font-medium">Premium Room</span>
-                  <span className="text-[11px] text-neutral-500">Open Balcony, Electric Kettle, AC</span>
+                <Link href="/rooms#premium-room" className="hover:text-[#FFFFFF] transition-colors block">
+                  <span className="text-[#FFFFFF] block font-medium">Premium Room</span>
+                  <span className="text-[11px] text-[#D5E8D5]/80">Open Balcony, Electric Kettle, AC</span>
                 </Link>
               </li>
               <li>
-                <Link href="/rooms#executive-room" className="hover:text-white transition-colors block">
-                  <span className="text-neutral-200 block font-medium">Executive Room</span>
-                  <span className="text-[11px] text-neutral-500">Up to 6 Guests, Android TV, Family Suite</span>
+                <Link href="/rooms#executive-room" className="hover:text-[#FFFFFF] transition-colors block">
+                  <span className="text-[#FFFFFF] block font-medium">Executive Room</span>
+                  <span className="text-[11px] text-[#D5E8D5]/80">Up to 6 Guests, Android TV, Family Suite</span>
                 </Link>
               </li>
             </ul>
@@ -151,31 +151,31 @@ export default function Footer() {
 
           {/* Contact Details */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-widest text-white mb-4 pb-2 border-b border-neutral-800">
+            <h4 className="text-xs font-semibold uppercase tracking-widest text-[#FFFFFF] mb-4 pb-2 border-b border-[#285C40]">
               Contact & Location
             </h4>
-            <address className="not-italic text-xs text-neutral-400 space-y-3">
+            <address className="not-italic text-xs text-[#F0FFF0]/90 space-y-3">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-neutral-500 flex-shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#C5A572] flex-shrink-0 mt-0.5" />
                 <span className="leading-relaxed">
                   {HOTEL_CONFIG.contact.address}
                 </span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-neutral-500 flex-shrink-0" />
+                <Phone className="w-4 h-4 text-[#C5A572] flex-shrink-0" />
                 <div className="space-x-2">
-                  <a href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`} className="hover:text-white">
+                  <a href={`tel:${HOTEL_CONFIG.contact.primaryPhoneRaw}`} className="hover:text-[#C5A572]">
                     {HOTEL_CONFIG.contact.primaryPhone}
                   </a>
                   <span>/</span>
-                  <a href={`tel:${HOTEL_CONFIG.contact.secondaryPhoneRaw}`} className="hover:text-white">
+                  <a href={`tel:${HOTEL_CONFIG.contact.secondaryPhoneRaw}`} className="hover:text-[#C5A572]">
                     {HOTEL_CONFIG.contact.secondaryPhone}
                   </a>
                 </div>
               </div>
               <div className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-neutral-500 flex-shrink-0" />
-                <a href={`mailto:${HOTEL_CONFIG.contact.email}`} className="hover:text-white">
+                <Mail className="w-4 h-4 text-[#C5A572] flex-shrink-0" />
+                <a href={`mailto:${HOTEL_CONFIG.contact.email}`} className="hover:text-[#C5A572]">
                   {HOTEL_CONFIG.contact.email}
                 </a>
               </div>
@@ -184,7 +184,7 @@ export default function Footer() {
                   href={HOTEL_CONFIG.contact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs text-neutral-300 hover:text-white underline underline-offset-4"
+                  className="inline-flex items-center gap-1.5 text-xs text-[#C5A572] hover:text-[#FFFFFF] underline underline-offset-4"
                 >
                   <span>Open in Google Maps</span>
                   <ExternalLink className="w-3 h-3" />
@@ -195,9 +195,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-16 pt-8 border-t border-neutral-900 flex flex-col sm:flex-row items-center justify-between text-[11px] text-neutral-500 gap-4">
+        <div className="mt-16 pt-8 border-t border-[#285C40] flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#D5E8D5] gap-4">
           <p>© {new Date().getFullYear()} THE VINES ROOMS. All rights reserved.</p>
-          <p className="tracking-wide">
+          <p className="tracking-wide text-[#C5A572]">
             Thiruvilwamala · Thrissur District · Kerala, India
           </p>
         </div>

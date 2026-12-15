@@ -5,11 +5,15 @@
 @layer base {
   :root {
     --bg-primary: #F0FFF0;
-    --bg-secondary: #F7F7F7;
-    --border-light: #EAEAEA;
-    --text-primary: #0A0A0A;
-    --text-muted: #666666;
-    --text-subtle: #999999;
+    --bg-secondary: #D5E8D5;
+    --surface-white: #FFFFFF;
+    --border-light: #D5E8D5;
+    --brand-forest: #173D2B;
+    --brand-botanical: #285C40;
+    --brand-gold: #C5A572;
+    --text-primary: #26332B;
+    --text-muted: #285C40;
+    --text-subtle: #C5A572;
   }
 
   html {
@@ -17,11 +21,11 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #F0FFF0;
-    color: #0A0A0A;
+    color: #26332B;
   }
 
   ::selection {
-    background-color: #0A0A0A;
+    background-color: #173D2B;
     color: #FFFFFF;
   }
 }
@@ -33,16 +37,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F7F7F7;
+  background: #F0FFF0;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #D9D9D9;
+  background: #D5E8D5;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #999999;
+  background: #285C40;
 }
 
 /* Editorial line-clamp and utility classes */
@@ -58,9 +62,9 @@
   aspect-ratio: 3 / 4;
 }
 
-/* Glass and subtle monochrome borders */
+/* Glass and subtle sage borders */
 .border-subtle {
-  border-color: #EAEAEA;
+  border-color: #D5E8D5;
 }
 
 .subtle-shadow {

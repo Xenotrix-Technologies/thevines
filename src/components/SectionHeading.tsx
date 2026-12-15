@@ -29,7 +29,7 @@ export default function SectionHeading({
       {badge && (
         <span
           className={`text-[11px] font-semibold uppercase tracking-[0.25em] mb-2.5 block ${
-            light ? "text-neutral-400" : "text-neutral-500"
+            light ? "text-[#C5A572]" : "text-[#285C40]"
           }`}
         >
           {badge}
@@ -37,7 +37,7 @@ export default function SectionHeading({
       )}
       <h2
         className={`text-2xl sm:text-3xl md:text-4xl font-serif font-normal tracking-tight ${
-          light ? "text-white" : "text-neutral-950"
+          light ? "text-[#FFFFFF]" : "text-[#173D2B]"
         }`}
       >
         {title}
@@ -45,15 +45,15 @@ export default function SectionHeading({
       {subtitle && (
         <p
           className={`mt-3.5 text-base sm:text-lg leading-relaxed ${
-            light ? "text-neutral-300" : "text-neutral-600"
+            light ? "text-[#F0FFF0]" : "text-[#26332B]"
           }`}
         >
           {subtitle}
         </p>
       )}
       <div
-        className={`w-12 h-[1px] mt-6 ${
-          light ? "bg-neutral-700" : "bg-neutral-300"
+        className={`w-12 h-[2px] mt-6 ${
+          light ? "bg-[#C5A572]" : "bg-[#C5A572]"
         } ${align === "center" ? "mx-auto" : ""}`}
       />
     </div>
