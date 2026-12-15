@@ -69,7 +69,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
   };
 
   return (
-    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
+    <div className="pt-24 pb-20 bg-[#d9d9d9] min-h-screen">
       {/* Breadcrumbs */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 text-xs text-neutral-500 flex items-center gap-2 border-b border-neutral-100">
         <Link href="/" className="hover:text-neutral-900 transition-colors">
@@ -134,11 +134,10 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
                   <button
                     key={idx}
                     onClick={() => setActiveImageIndex(idx)}
-                    className={`relative aspect-[4/3] overflow-hidden border-2 transition-all ${
-                      activeImageIndex === idx
-                        ? "border-neutral-950 opacity-100 scale-102"
-                        : "border-transparent opacity-60 hover:opacity-100"
-                    }`}
+                    className={`relative aspect-[4/3] overflow-hidden border-2 transition-all ${activeImageIndex === idx
+                      ? "border-neutral-950 opacity-100 scale-102"
+                      : "border-transparent opacity-60 hover:opacity-100"
+                      }`}
                   >
                     <Image src={img.url} alt={img.alt} fill sizes="15vw" className="object-cover" />
                   </button>
@@ -248,7 +247,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
                 <Link
                   key={rel.id}
                   href={`/rooms/${rel.slug}`}
-                  className="group bg-[#F0FFF0] border border-neutral-200 overflow-hidden hover-lift"
+                  className="group bg-[#d9d9d9] border border-neutral-200 overflow-hidden hover-lift"
                 >
                   <div className="relative aspect-[16/10] bg-neutral-900 overflow-hidden">
                     <Image

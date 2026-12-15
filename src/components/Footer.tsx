@@ -26,7 +26,7 @@ export default function Footer() {
                 href={getGeneralWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#F0FFF0] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors group"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#d9d9d9] text-neutral-950 text-xs uppercase tracking-widest font-semibold hover:bg-neutral-200 transition-colors group"
               >
                 <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
                 <span>WhatsApp Desk</span>

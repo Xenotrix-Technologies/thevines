@@ -78,7 +78,7 @@ export default function ContactForm() {
   };
 
   return (
-    <div className="bg-[#F0FFF0] border border-neutral-200 p-6 sm:p-10 shadow-xs">
+    <div className="bg-[#d9d9d9] border border-neutral-200 p-6 sm:p-10 shadow-xs">
       <div className="mb-6">
         <span className="text-[11px] uppercase tracking-widest text-neutral-400 font-medium block">
           Send An Enquiry
@@ -151,7 +151,7 @@ export default function ContactForm() {
                   if (errors.name) setErrors((prev) => ({ ...prev, name: "" }));
                 }}
                 placeholder="Your Name"
-                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                   errors.name ? "border-red-400 bg-red-50/20" : "border-neutral-200"
                 }`}
               />
@@ -176,7 +176,7 @@ export default function ContactForm() {
                     if (errors.email) setErrors((prev) => ({ ...prev, email: "" }));
                   }}
                   placeholder="name@example.com"
-                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                     errors.email ? "border-red-400 bg-red-50/20" : "border-neutral-200"
                   }`}
                 />
@@ -199,7 +199,7 @@ export default function ContactForm() {
                     if (errors.phone) setErrors((prev) => ({ ...prev, phone: "" }));
                   }}
                   placeholder="+91 79944 31227"
-                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                  className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                     errors.phone ? "border-red-400 bg-red-50/20" : "border-neutral-200"
                   }`}
                 />
@@ -224,7 +224,7 @@ export default function ContactForm() {
                   if (errors.message) setErrors((prev) => ({ ...prev, message: "" }));
                 }}
                 placeholder="Tell us about your planned arrival, questions regarding amenities, or special requests..."
-                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 resize-none ${
+                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 resize-none ${
                   errors.message ? "border-red-400 bg-red-50/20" : "border-neutral-200"
                 }`}
               />

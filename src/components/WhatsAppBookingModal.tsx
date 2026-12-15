@@ -126,7 +126,7 @@ export default function WhatsAppBookingModal() {
       <div className="absolute inset-0" onClick={closeBooking} />
 
       {/* Modal Card */}
-      <div className="relative w-full max-w-xl max-h-[92vh] overflow-y-auto bg-[#F0FFF0] rounded-none border border-neutral-200 shadow-2xl z-10">
+      <div className="relative w-full max-w-xl max-h-[92vh] overflow-y-auto bg-[#d9d9d9] rounded-none border border-neutral-200 shadow-2xl z-10">
         {/* Top Header */}
         <div className="flex items-center justify-between p-6 border-b border-neutral-100 bg-neutral-50/50">
           <div>
@@ -173,7 +173,7 @@ export default function WhatsAppBookingModal() {
                   if (errors.guestName) setErrors((prev) => ({ ...prev, guestName: "" }));
                 }}
                 placeholder="Enter your full name"
-                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                className={`w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                   errors.guestName ? "border-red-400 bg-red-50/30" : "border-neutral-200"
                 }`}
               />
@@ -194,7 +194,7 @@ export default function WhatsAppBookingModal() {
                   setRoomType(e.target.value);
                   if (errors.roomType) setErrors((prev) => ({ ...prev, roomType: "" }));
                 }}
-                className={`w-full pl-10 pr-8 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 appearance-none cursor-pointer ${
+                className={`w-full pl-10 pr-8 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 appearance-none cursor-pointer ${
                   errors.roomType ? "border-red-400" : "border-neutral-200"
                 }`}
               >
@@ -227,7 +227,7 @@ export default function WhatsAppBookingModal() {
                     setCheckIn(e.target.value);
                     if (errors.checkIn) setErrors((prev) => ({ ...prev, checkIn: "" }));
                   }}
-                  className={`w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                  className={`w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                     errors.checkIn ? "border-red-400" : "border-neutral-200"
                   }`}
                 />
@@ -249,7 +249,7 @@ export default function WhatsAppBookingModal() {
                     setCheckOut(e.target.value);
                     if (errors.checkOut) setErrors((prev) => ({ ...prev, checkOut: "" }));
                   }}
-                  className={`w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 ${
+                  className={`w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border rounded-none transition-colors focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 ${
                     errors.checkOut ? "border-red-400" : "border-neutral-200"
                   }`}
                 />
@@ -272,7 +272,7 @@ export default function WhatsAppBookingModal() {
                   max="12"
                   value={guests}
                   onChange={(e) => setGuests(parseInt(e.target.value) || 1)}
-                  className="w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900"
+                  className="w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900"
                 />
               </div>
             </div>
@@ -289,7 +289,7 @@ export default function WhatsAppBookingModal() {
                   max="7"
                   value={rooms}
                   onChange={(e) => setRooms(parseInt(e.target.value) || 1)}
-                  className="w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900"
+                  className="w-full pl-10 pr-3 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900"
                 />
               </div>
             </div>
@@ -307,7 +307,7 @@ export default function WhatsAppBookingModal() {
                 value={additionalRequirements}
                 onChange={(e) => setAdditionalRequirements(e.target.value)}
                 placeholder="e.g. Early check-in request, extra mattress, ground floor preference..."
-                className="w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#F0FFF0] focus:outline-none focus:border-neutral-900 resize-none"
+                className="w-full pl-10 pr-4 py-2.5 text-sm bg-neutral-50 border border-neutral-200 rounded-none focus:bg-[#d9d9d9] focus:outline-none focus:border-neutral-900 resize-none"
               />
             </div>
           </div>

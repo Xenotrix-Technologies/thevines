@@ -3,7 +3,7 @@ import { ArrowLeft, Home, BedDouble } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <div className="min-h-[80vh] flex items-center justify-center bg-[#F0FFF0] px-4 py-24">
+    <div className="min-h-[80vh] flex items-center justify-center bg-[#d9d9d9] px-4 py-24">
       <div className="max-w-md w-full text-center space-y-6">
         <span className="text-[11px] uppercase tracking-[0.3em] font-mono text-neutral-400 block">
           404 · Page Not Found

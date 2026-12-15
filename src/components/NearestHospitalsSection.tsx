@@ -44,7 +44,7 @@ export default function NearestHospitalsSection() {
                 <CardWrapper
                   key={facility.id}
                   {...linkProps}
-                  className="group bg-[#F0FFF0] p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer"
+                  className="group bg-[#d9d9d9] p-6 border border-neutral-200 rounded-[19px] shadow-xs hover:border-neutral-400 hover:shadow-md transition-all flex flex-col justify-between cursor-pointer"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-4">
@@ -105,7 +105,7 @@ export default function NearestHospitalsSection() {
             })}
           </div>
         ) : (
-          <div className="max-w-2xl mx-auto bg-[#F0FFF0] p-8 border border-dashed border-neutral-300 rounded-[19px] text-center space-y-3">
+          <div className="max-w-2xl mx-auto bg-[#d9d9d9] p-8 border border-dashed border-neutral-300 rounded-[19px] text-center space-y-3">
             <div className="w-11 h-11 mx-auto flex items-center justify-center bg-neutral-100 border border-neutral-200 rounded-[12px] text-neutral-700">
               <Hospital className="w-5 h-5" />
             </div>

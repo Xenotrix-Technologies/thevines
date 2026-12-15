@@ -21,7 +21,7 @@ export default function AboutPage() {
   const { openBooking } = useBooking();
 
   return (
-    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
+    <div className="pt-24 pb-20 bg-[#d9d9d9] min-h-screen">
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-14 border-b border-neutral-200">
         <SectionHeading
@@ -125,7 +125,7 @@ export default function AboutPage() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-[#F0FFF0] p-8 border border-neutral-200 shadow-xs space-y-4">
+            <div className="bg-[#d9d9d9] p-8 border border-neutral-200 shadow-xs space-y-4">
               <div className="w-12 h-12 flex items-center justify-center bg-neutral-100 border border-neutral-200 text-neutral-900">
                 <ShieldCheck className="w-6 h-6" />
               </div>
@@ -136,7 +136,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-[#F0FFF0] p-8 border border-neutral-200 shadow-xs space-y-4">
+            <div className="bg-[#d9d9d9] p-8 border border-neutral-200 shadow-xs space-y-4">
               <div className="w-12 h-12 flex items-center justify-center bg-neutral-100 border border-neutral-200 text-neutral-900">
                 <Sparkles className="w-6 h-6" />
               </div>
@@ -147,7 +147,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-[#F0FFF0] p-8 border border-neutral-200 shadow-xs space-y-4">
+            <div className="bg-[#d9d9d9] p-8 border border-neutral-200 shadow-xs space-y-4">
               <div className="w-12 h-12 flex items-center justify-center bg-neutral-100 border border-neutral-200 text-neutral-900">
                 <HeartHandshake className="w-6 h-6" />
               </div>
