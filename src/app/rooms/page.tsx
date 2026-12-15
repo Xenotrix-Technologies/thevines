@@ -19,7 +19,7 @@ export default function RoomsPage() {
   const { openBooking } = useBooking();
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
       {/* Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-neutral-200">
         <SectionHeading
@@ -58,7 +58,7 @@ export default function RoomsPage() {
             subtitle="Side-by-side comparison of amenities and capacity across our 3 room categories."
           />
 
-          <div className="overflow-x-auto border border-neutral-200 bg-white shadow-xs">
+          <div className="overflow-x-auto border border-neutral-200 bg-[#F0FFF0] shadow-xs">
             <table className="w-full text-left text-xs border-collapse">
               <thead>
                 <tr className="bg-[#383838] text-white">

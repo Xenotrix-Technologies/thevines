@@ -53,7 +53,7 @@ export default function Navigation() {
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
           isTransparent
             ? "bg-transparent text-white py-5"
-            : "bg-white text-neutral-900 py-3.5 border-b border-neutral-200/80 shadow-sm"
+            : "bg-[#F0FFF0] text-neutral-900 py-3.5 border-b border-neutral-200/80 shadow-sm"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -102,7 +102,7 @@ export default function Navigation() {
                     {isActive && (
                       <span
                         className={`absolute bottom-0 left-0 w-full h-[2px] ${
-                          isTransparent ? "bg-white" : "bg-neutral-900"
+                          isTransparent ? "bg-[#F0FFF0]" : "bg-neutral-900"
                         }`}
                       />
                     )}
@@ -127,7 +127,7 @@ export default function Navigation() {
                 onClick={() => openBooking()}
                 className={`inline-flex items-center gap-2 px-4 py-2 text-xs uppercase tracking-widest font-medium transition-all group ${
                   isTransparent
-                    ? "bg-white text-neutral-950 hover:bg-neutral-100"
+                    ? "bg-[#F0FFF0] text-neutral-950 hover:bg-neutral-100"
                     : "bg-[#383838] text-white hover:bg-[#484848]"
                 }`}
               >
@@ -141,7 +141,7 @@ export default function Navigation() {
               <button
                 onClick={() => openBooking()}
                 className={`px-3 py-1.5 text-[10px] uppercase tracking-wider font-semibold ${
-                  isTransparent ? "bg-white text-neutral-900" : "bg-[#383838] text-white"
+                  isTransparent ? "bg-[#F0FFF0] text-neutral-900" : "bg-[#383838] text-white"
                 }`}
               >
                 Book
@@ -163,7 +163,7 @@ export default function Navigation() {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="fixed inset-0 z-50 md:hidden bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
-          <div className="fixed inset-y-0 right-0 w-full max-w-xs bg-white text-neutral-900 shadow-2xl flex flex-col justify-between p-6">
+          <div className="fixed inset-y-0 right-0 w-full max-w-xs bg-[#F0FFF0] text-neutral-900 shadow-2xl flex flex-col justify-between p-6">
             <div>
               {/* Drawer Header */}
               <div className="flex items-center justify-between pb-6 border-b border-neutral-100">

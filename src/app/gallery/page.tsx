@@ -27,7 +27,7 @@ export default function GalleryPage() {
   };
 
   return (
-    <div className="pt-24 pb-20 bg-white min-h-screen">
+    <div className="pt-24 pb-20 bg-[#F0FFF0] min-h-screen">
       {/* Gallery Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-neutral-200">
         <SectionHeading

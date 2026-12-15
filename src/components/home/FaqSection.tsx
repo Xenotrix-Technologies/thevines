@@ -18,7 +18,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-white border-b border-neutral-200">
+    <section className="py-20 sm:py-28 bg-[#F0FFF0] border-b border-neutral-200">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Frequently Asked Questions"
@@ -34,7 +34,7 @@ export default function FaqSection() {
                 key={faq.id}
                 className={`border rounded-[19px] overflow-hidden transition-all duration-200 ${
                   isOpen
-                    ? "border-neutral-400 bg-white shadow-xs"
+                    ? "border-neutral-400 bg-[#F0FFF0] shadow-xs"
                     : "border-neutral-200 bg-neutral-50/50 hover:border-neutral-300"
                 }`}
               >
@@ -48,7 +48,7 @@ export default function FaqSection() {
                     {faq.question}
                   </span>
                   <span
-                    className={`w-8 h-8 flex items-center justify-center bg-white border border-neutral-200 text-neutral-700 rounded-full flex-shrink-0 transition-all duration-200 group-hover:border-neutral-400 group-hover:bg-neutral-50 ${
+                    className={`w-8 h-8 flex items-center justify-center bg-[#F0FFF0] border border-neutral-200 text-neutral-700 rounded-full flex-shrink-0 transition-all duration-200 group-hover:border-neutral-400 group-hover:bg-neutral-50 ${
                       isOpen ? "bg-neutral-900 text-white border-neutral-900" : ""
                     }`}
                   >
@@ -61,7 +61,7 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base text-neutral-600 leading-relaxed border-t border-neutral-100 bg-white animate-in fade-in duration-200">
+                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base text-neutral-600 leading-relaxed border-t border-neutral-100 bg-[#F0FFF0] animate-in fade-in duration-200">
                     <p>{faq.answer}</p>
                   </div>
                 )}
