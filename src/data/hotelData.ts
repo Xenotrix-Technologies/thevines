@@ -80,7 +80,10 @@ export const ROOMS: RoomType[] = [
       { name: "Free On-Site Parking", icon: "Car" },
       { name: "Daily Housekeeping", icon: "SprayCan" },
     ],
-    pricePlaceholder: "Direct tariff available upon enquiry",
+    price: 1750,
+    baseGuests: 2,
+    extraPersonPrice: 350,
+    pricePlaceholder: "₹1,750 / night (2 guests) · Extra person: ₹350",
   },
   {
     id: "premium-room",
@@ -157,7 +160,10 @@ export const ROOMS: RoomType[] = [
       { name: "Mineral Water", icon: "GlassWater" },
       { name: "Soap & Shampoo", icon: "Sparkles" },
     ],
-    pricePlaceholder: "Direct tariff available upon enquiry",
+    price: 2250,
+    baseGuests: 2,
+    extraPersonPrice: 350,
+    pricePlaceholder: "₹2,250 / night (2 guests) · Extra person: ₹350",
   },
   {
     id: "executive-room",
@@ -209,7 +215,10 @@ export const ROOMS: RoomType[] = [
       { name: "Free On-Site Parking", icon: "Car" },
       { name: "Daily Housekeeping", icon: "SprayCan" },
     ],
-    pricePlaceholder: "Direct tariff available upon enquiry",
+    price: 3000,
+    baseGuests: 4,
+    extraPersonPrice: 350,
+    pricePlaceholder: "₹3,000 / night (4 guests) · Extra person: ₹350",
   },
 ];
 

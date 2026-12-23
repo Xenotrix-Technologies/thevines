@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import { ROOMS, HOTEL_CONFIG } from "@/data/hotelData";
@@ -77,6 +77,24 @@ export default function RoomsPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#a6a6a6] text-[#424141]">
+                <tr>
+                  <td className="p-4 font-medium text-[#424141] bg-[#ebebeb]">Tariff / Night</td>
+                  <td className="p-4 text-center font-semibold text-[#424141]">
+                    ₹1,750 <span className="font-normal text-[#424141]/80">(2 guests)</span>
+                  </td>
+                  <td className="p-4 text-center bg-[#ebebeb]/60 font-semibold text-[#424141]">
+                    ₹2,250 <span className="font-normal text-[#424141]/80">(2 guests)</span>
+                  </td>
+                  <td className="p-4 text-center font-semibold text-[#424141]">
+                    ₹3,000 <span className="font-normal text-[#424141]/80">(4 guests)</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-4 font-medium text-[#424141] bg-[#ebebeb]">Extra Person</td>
+                  <td className="p-4 text-center">₹350</td>
+                  <td className="p-4 text-center bg-[#ebebeb]/60 font-medium">₹350</td>
+                  <td className="p-4 text-center">₹350</td>
+                </tr>
                 <tr>
                   <td className="p-4 font-medium text-[#424141] bg-[#ebebeb]">Maximum Occupancy</td>
                   <td className="p-4 text-center">3 Guests</td>

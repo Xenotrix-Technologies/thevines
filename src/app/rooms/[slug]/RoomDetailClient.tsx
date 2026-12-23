@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import Image from "next/image";
@@ -180,12 +180,30 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
 
             {/* Pricing note */}
             <div className="pt-4 border-t border-[#a6a6a6]">
-              <span className="text-[10px] uppercase tracking-wider text-[#424141] block">
+              <span className="text-[10px] uppercase tracking-wider text-[#424141] block mb-1">
                 Direct Hotel Tariff
               </span>
-              <span className="text-sm font-medium text-[#424141]">
-                {room.pricePlaceholder || "Direct tariff available upon enquiry"}
-              </span>
+              {room.price ? (
+                <div>
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="text-2xl font-serif font-semibold text-[#424141]">
+                      ₹{room.price.toLocaleString("en-IN")}
+                    </span>
+                    <span className="text-xs text-[#424141]">
+                      / night {room.baseGuests ? `(${room.baseGuests} guests)` : ""}
+                    </span>
+                  </div>
+                  {room.extraPersonPrice && (
+                    <span className="text-xs text-[#424141]/80 block mt-1">
+                      Extra person: ₹{room.extraPersonPrice.toLocaleString("en-IN")}
+                    </span>
+                  )}
+                </div>
+              ) : (
+                <span className="text-sm font-medium text-[#424141]">
+                  {room.pricePlaceholder || "Direct tariff available upon enquiry"}
+                </span>
+              )}
             </div>
 
             {/* Direct Booking CTA */}

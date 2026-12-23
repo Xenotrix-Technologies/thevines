@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import Image from "next/image";
@@ -188,9 +188,27 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
                   <span className="text-[10px] uppercase tracking-wider text-[#424141] block">
                     Direct Tariff
                   </span>
-                  <span className="text-sm font-medium text-[#424141]">
-                    {room.pricePlaceholder || "Available on enquiry"}
-                  </span>
+                  {room.price ? (
+                    <div>
+                      <div className="flex items-baseline gap-1.5">
+                        <span className="text-2xl font-serif font-semibold text-[#424141]">
+                          ₹{room.price.toLocaleString("en-IN")}
+                        </span>
+                        <span className="text-xs text-[#424141]">
+                          / night {room.baseGuests ? `(${room.baseGuests} guests)` : ""}
+                        </span>
+                      </div>
+                      {room.extraPersonPrice && (
+                        <span className="text-[11px] text-[#424141]/80 block mt-0.5">
+                          Extra person: ₹{room.extraPersonPrice.toLocaleString("en-IN")}
+                        </span>
+                      )}
+                    </div>
+                  ) : (
+                    <span className="text-sm font-medium text-[#424141]">
+                      {room.pricePlaceholder || "Available on enquiry"}
+                    </span>
+                  )}
                 </div>
 
                 <div className="flex items-center gap-2.5">
@@ -264,8 +282,27 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
           </div>
         </div>
 
+        {/* Price Summary */}
+        {room.price && (
+          <div className="mt-4 pt-3 border-t border-[#a6a6a6] flex items-baseline justify-between gap-2">
+            <div>
+              <span className="text-lg font-serif font-semibold text-[#424141]">
+                ₹{room.price.toLocaleString("en-IN")}
+              </span>
+              <span className="text-[11px] text-[#424141] ml-1">
+                / night {room.baseGuests ? `(${room.baseGuests} guests)` : ""}
+              </span>
+            </div>
+            {room.extraPersonPrice && (
+              <span className="text-[10px] text-[#424141] whitespace-nowrap">
+                Extra: ₹{room.extraPersonPrice.toLocaleString("en-IN")}
+              </span>
+            )}
+          </div>
+        )}
+
         {/* Card CTA Buttons */}
-        <div className="mt-6 pt-2 grid grid-cols-2 gap-2">
+        <div className={`${room.price ? "mt-3" : "mt-6 pt-2"} grid grid-cols-2 gap-2`}>
           <Link
             href={`/rooms#${room.id}`}
             className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider bg-[#424141] text-[#FFFFFF] border border-[#424141] hover:bg-[#000000] transition-colors text-center font-medium"

@@ -24,6 +24,9 @@ export interface RoomType {
   highlights: string[];
   amenities: AmenityItem[];
   pricePlaceholder?: string;
+  price?: number;
+  baseGuests?: number;
+  extraPersonPrice?: number;
 }
 
 export interface HotelHighlight {

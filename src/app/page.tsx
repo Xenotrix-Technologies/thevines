@@ -335,6 +335,44 @@ export default function HomePage() {
       </section>
 
       {/* ============================================================ */}
+      {/* 4B. WHY BOOK DIRECT WITH THE VINES?                          */}
+      {/* ============================================================ */}
+      <section className="py-20 sm:py-28 bg-[#ebebeb] border-b border-[#a6a6a6]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-[#FFFFFF] border border-[#a6a6a6] rounded-[19px] p-8 sm:p-12 md:p-16 shadow-xs">
+            <div className="max-w-3xl mx-auto text-center">
+              <SectionHeading
+                badge="Direct Booking Advantage"
+                title="Why Book Direct with The Vines?"
+                align="center"
+                className="mb-8 sm:mb-10"
+              />
+
+              <div className="space-y-5 text-sm sm:text-base text-[#424141] leading-relaxed">
+                <p>
+                  At The Vines, we believe a great stay should come with a great price. That&apos;s why we welcome
+                  guests through our direct booking channel rather than listing our property on third-party booking
+                  platforms. By eliminating third-party booking commissions, we can offer better value without
+                  compromising on comfort or quality.
+                </p>
+                <p>
+                  We also believe in transparent pricing. No peak-season surcharges, no off-season price changes,
+                  and no hidden seasonal rates. Our prices remain consistent throughout the year, 24 hours a day,
+                  365 days a year.
+                </p>
+              </div>
+
+              <div className="mt-10 pt-8 border-t border-[#a6a6a6]">
+                <p className="font-serif text-lg sm:text-xl md:text-2xl text-[#424141] font-medium tracking-tight">
+                  Best Stay. Better Price. No Seasonal Changes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
       {/* 5. GALLERY PREVIEW                                           */}
       {/* ============================================================ */}
       <section className="py-20 sm:py-28 bg-[#424141] text-[#FFFFFF]">
