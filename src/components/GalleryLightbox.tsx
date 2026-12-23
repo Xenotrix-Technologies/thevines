@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useCallback } from "react";
 import Image from "next/image";
@@ -48,25 +48,25 @@ export default function GalleryLightbox({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#173D2B]/95 backdrop-blur-md animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#424141]/95 backdrop-blur-md animate-in fade-in duration-200"
       role="dialog"
       aria-modal="true"
       aria-label="Image preview"
     >
       {/* Top Bar */}
-      <div className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between p-4 sm:p-6 text-[#FFFFFF] bg-gradient-to-b from-[#173D2B]/90 to-transparent">
+      <div className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between p-4 sm:p-6 text-[#FFFFFF] bg-gradient-to-b from-[#424141]/90 to-transparent">
         <div className="flex items-center gap-3">
-          <span className="text-[10px] uppercase tracking-widest px-2.5 py-1 bg-[#285C40]/80 backdrop-blur-sm border border-[#C5A572]/40 text-[#F0FFF0] font-medium">
+          <span className="text-[10px] uppercase tracking-widest px-2.5 py-1 bg-[#424141]/80 backdrop-blur-sm border border-[#bebebe]/40 text-[#bebebe] font-medium">
             {currentItem.category}
           </span>
-          <span className="text-xs text-[#D5E8D5] font-mono">
+          <span className="text-xs text-[#bebebe] font-mono">
             {currentIndex + 1} / {items.length}
           </span>
         </div>
 
         <button
           onClick={onClose}
-          className="p-2 text-[#D5E8D5] hover:text-[#FFFFFF] hover:bg-[#285C40] rounded-full transition-colors"
+          className="p-2 text-[#bebebe] hover:text-[#FFFFFF] hover:bg-[#2e2d2d] rounded-full transition-colors"
           aria-label="Close lightbox"
         >
           <X className="w-6 h-6" />
@@ -90,7 +90,7 @@ export default function GalleryLightbox({
       {/* Navigation Arrows */}
       <button
         onClick={handlePrev}
-        className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 p-3 text-[#FFFFFF] bg-[#173D2B]/70 hover:bg-[#285C40] border border-[#D5E8D5]/30 transition-colors z-20 focus:outline-none"
+        className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 p-3 text-[#FFFFFF] bg-[#424141]/70 hover:bg-[#2e2d2d] border border-[#a6a6a6]/30 transition-colors z-20 focus:outline-none"
         aria-label="Previous image"
       >
         <ChevronLeft className="w-6 h-6" />
@@ -98,17 +98,17 @@ export default function GalleryLightbox({
 
       <button
         onClick={handleNext}
-        className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 p-3 text-[#FFFFFF] bg-[#173D2B]/70 hover:bg-[#285C40] border border-[#D5E8D5]/30 transition-colors z-20 focus:outline-none"
+        className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 p-3 text-[#FFFFFF] bg-[#424141]/70 hover:bg-[#2e2d2d] border border-[#a6a6a6]/30 transition-colors z-20 focus:outline-none"
         aria-label="Next image"
       >
         <ChevronRight className="w-6 h-6" />
       </button>
 
       {/* Bottom Caption Bar */}
-      <div className="absolute bottom-0 left-0 right-0 z-20 p-4 sm:p-6 bg-gradient-to-t from-[#173D2B]/95 via-[#173D2B]/70 to-transparent text-center">
+      <div className="absolute bottom-0 left-0 right-0 z-20 p-4 sm:p-6 bg-gradient-to-t from-[#424141]/95 via-[#424141]/70 to-transparent text-center">
         <h3 className="text-sm sm:text-base font-serif text-[#FFFFFF]">{currentItem.title}</h3>
         {currentItem.description && (
-          <p className="text-xs text-[#D5E8D5] max-w-xl mx-auto mt-1 line-clamp-2">
+          <p className="text-xs text-[#bebebe] max-w-xl mx-auto mt-1 line-clamp-2">
             {currentItem.description}
           </p>
         )}

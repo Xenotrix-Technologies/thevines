@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import { FAQS } from "@/data/hotelData";
@@ -18,7 +18,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="py-20 sm:py-28 bg-[#D5E8D5] border-b border-[#D5E8D5]">
+    <section className="py-20 sm:py-28 bg-[#ebebeb] border-b border-[#a6a6a6]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Frequently Asked Questions"
@@ -34,8 +34,8 @@ export default function FaqSection() {
                 key={faq.id}
                 className={`border rounded-[19px] overflow-hidden transition-all duration-200 ${
                   isOpen
-                    ? "border-[#285C40] bg-[#FFFFFF] shadow-xs"
-                    : "border-[#D5E8D5] bg-[#FFFFFF]/90 hover:border-[#285C40]/60"
+                    ? "border-[#424141] bg-[#FFFFFF] shadow-xs"
+                    : "border-[#a6a6a6] bg-[#FFFFFF]/90 hover:border-[#424141]/60"
                 }`}
               >
                 <button
@@ -44,14 +44,14 @@ export default function FaqSection() {
                   className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer select-none group"
                   aria-expanded={isOpen}
                 >
-                  <span className="text-sm sm:text-base font-serif text-[#173D2B] font-medium group-hover:text-[#285C40] transition-colors">
+                  <span className="text-sm sm:text-base font-serif text-[#424141] font-medium group-hover:text-[#000000] transition-colors">
                     {faq.question}
                   </span>
                   <span
                     className={`w-8 h-8 flex items-center justify-center border rounded-full flex-shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#173D2B] text-[#FFFFFF] border-[#173D2B]"
-                        : "bg-[#F0FFF0] border-[#D5E8D5] text-[#173D2B] group-hover:border-[#285C40]"
+                        ? "bg-[#424141] text-[#FFFFFF] border-[#424141]"
+                        : "bg-[#ebebeb] border-[#a6a6a6] text-[#424141] group-hover:border-[#424141]"
                     }`}
                   >
                     {isOpen ? (
@@ -63,7 +63,7 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base text-[#26332B] leading-relaxed border-t border-[#D5E8D5] bg-[#FFFFFF] animate-in fade-in duration-200">
+                  <div className="px-5 sm:px-6 pb-6 pt-1 text-sm sm:text-base text-[#424141] leading-relaxed border-t border-[#a6a6a6] bg-[#FFFFFF] animate-in fade-in duration-200">
                     <p>{faq.answer}</p>
                   </div>
                 )}
@@ -73,12 +73,12 @@ export default function FaqSection() {
         </div>
 
         {/* WhatsApp Help Note */}
-        <div className="mt-10 p-6 bg-[#FFFFFF] border border-[#D5E8D5] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div className="mt-10 p-6 bg-[#FFFFFF] border border-[#a6a6a6] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
-            <h4 className="text-base sm:text-sm font-serif font-medium text-[#173D2B]">
+            <h4 className="text-base sm:text-sm font-serif font-medium text-[#424141]">
               Have a special request or unlisted question?
             </h4>
-            <p className="text-sm text-[#26332B] mt-1">
+            <p className="text-sm text-[#424141] mt-1">
               Our 24-hour hospitality team is available on WhatsApp to assist right away.
             </p>
           </div>
@@ -86,7 +86,7 @@ export default function FaqSection() {
             href={getGeneralWhatsAppUrl("I have a quick query before reserving a room.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#173D2B] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#285C40] transition-colors whitespace-nowrap group rounded-lg"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#424141] text-[#FFFFFF] text-xs uppercase tracking-widest font-medium hover:bg-[#2e2d2d] transition-colors whitespace-nowrap group rounded-lg"
           >
             <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366] group-hover:scale-110 transition-transform" />
             <span>Ask on WhatsApp</span>
