@@ -52,16 +52,19 @@ const renderAmenityIcon = (iconName: string) => {
 export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
   const { openBooking } = useBooking();
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const [preloadSlides, setPreloadSlides] = useState(false);
 
   const nextImage = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
+    setPreloadSlides(true);
     setActiveImageIndex((prev) => (prev + 1) % room.images.length);
   };
 
   const prevImage = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
+    setPreloadSlides(true);
     setActiveImageIndex((prev) => (prev - 1 + room.images.length) % room.images.length);
   };
 
@@ -73,24 +76,34 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
           {/* Main Room Photos Slider (7 cols) */}
-          <div className="lg:col-span-7 relative bg-[#424141] group min-h-[360px] sm:min-h-[460px] overflow-hidden select-none">
+          <div
+            onMouseEnter={() => setPreloadSlides(true)}
+            onTouchStart={() => setPreloadSlides(true)}
+            className="lg:col-span-7 relative bg-[#424141] group min-h-[360px] sm:min-h-[460px] overflow-hidden select-none"
+          >
             {room.images.length > 0 ? (
-              room.images.map((img, idx) => (
-                <Image
-                  key={img.url + idx}
-                  src={img.url}
-                  alt={img.alt || room.name}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 60vw"
-                  priority={idx === 0}
-                  loading={idx === 0 ? undefined : "eager"}
-                  className={`object-cover object-center transition-opacity duration-200 ${
-                    activeImageIndex === idx
-                      ? "opacity-100 z-[1]"
-                      : "opacity-0 z-0 pointer-events-none"
-                  }`}
-                />
-              ))
+              room.images.map((img, idx) => {
+                const isAdjacent =
+                  idx === (activeImageIndex + 1) % room.images.length ||
+                  idx === (activeImageIndex - 1 + room.images.length) % room.images.length;
+                const shouldLoadEager = idx === 0 || (preloadSlides && (idx === activeImageIndex || isAdjacent));
+                return (
+                  <Image
+                    key={img.url + idx}
+                    src={img.url}
+                    alt={img.alt || room.name}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    priority={idx === 0}
+                    loading={idx === 0 ? undefined : shouldLoadEager ? "eager" : "lazy"}
+                    className={`object-cover object-center transition-opacity duration-200 ${
+                      activeImageIndex === idx
+                        ? "opacity-100 z-[1]"
+                        : "opacity-0 z-0 pointer-events-none"
+                    }`}
+                  />
+                );
+              })
             ) : (
               <Image
                 src={room.coverImage}

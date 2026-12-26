@@ -7,6 +7,7 @@ interface SectionHeadingProps {
   align?: "left" | "center" | "right";
   className?: string;
   light?: boolean;
+  as?: "h1" | "h2";
 }
 
 export default function SectionHeading({
@@ -16,7 +17,9 @@ export default function SectionHeading({
   align = "center",
   className = "",
   light = false,
+  as = "h2",
 }: SectionHeadingProps) {
+  const HeadingTag = as;
   const alignmentClass =
     align === "center"
       ? "text-center items-center mx-auto"
@@ -35,13 +38,13 @@ export default function SectionHeading({
           {badge}
         </span>
       )}
-      <h2
+      <HeadingTag
         className={`text-2xl sm:text-3xl md:text-4xl font-serif font-normal tracking-tight ${
           light ? "text-[#FFFFFF]" : "text-[#424141]"
         }`}
       >
         {title}
-      </h2>
+      </HeadingTag>
       {subtitle && (
         <p
           className={`mt-3.5 text-base sm:text-lg leading-relaxed ${

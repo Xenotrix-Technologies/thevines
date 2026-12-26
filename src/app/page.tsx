@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Image from "next/image";
@@ -77,7 +77,7 @@ export default function HomePage() {
         {/* Immersive background photograph with parallax feel */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg"
+            src="/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg"
             alt="THE VINES ROOMS Property Exterior and Front Driveway"
             fill
             sizes="100vw"
@@ -160,7 +160,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative">
               <div className="relative aspect-[4/3] w-full bg-[#ebebeb] overflow-hidden border border-[#a6a6a6] shadow-md">
                 <Image
-                  src="/images/rooms/01JQDD89CKAFP6D3JZSNDECK4A.jpeg"
+                  src="/images/rooms/the-vines-rooms-courtyard-entrance.jpeg"
                   alt="The Vines Rooms Courtyard and Garden Path"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -171,7 +171,7 @@ export default function HomePage() {
               {/* Inset Secondary Image */}
               <div className="hidden sm:block absolute -bottom-8 -right-8 w-1/2 aspect-[4/3] bg-[#ebebeb] border-4 border-[#FFFFFF] shadow-xl overflow-hidden">
                 <Image
-                  src="/images/rooms/premium-room/01JQDD9YE366SE95M9DB6RJBZH.jpeg"
+                  src="/images/rooms/premium-room/premium-room-interior-view.jpeg"
                   alt="The Vines Rooms Architecture and Green Surroundings"
                   fill
                   sizes="25vw"
@@ -580,9 +580,9 @@ export default function HomePage() {
 
                 <div className="mt-6 pt-4 border-t border-[#a6a6a6] flex items-center justify-between">
                   <div>
-                    <h4 className="text-xs font-semibold text-[#424141] font-serif">
+                    <h3 className="text-xs font-semibold text-[#424141] font-serif">
                       {review.name}
-                    </h4>
+                    </h3>
                     <span className="text-[10px] text-[#424141] block">{review.date}</span>
                   </div>
                   <span className="text-[10px] uppercase tracking-wider text-[#424141] font-medium">

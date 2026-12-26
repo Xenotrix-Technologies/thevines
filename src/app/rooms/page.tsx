@@ -23,6 +23,7 @@ export default function RoomsPage() {
       {/* Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-[#a6a6a6]">
         <SectionHeading
+          as="h1"
           badge="Accommodations"
           title="Comfortable & Private Rooms"
           subtitle="Explore our thoughtfully designed room categories in Thiruvilwamala. Whether for an individual retreat, family pilgrimage, or leisure journey, find your ideal stay."

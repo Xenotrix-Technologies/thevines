@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Image from "next/image";
@@ -25,6 +25,7 @@ export default function AboutPage() {
       {/* Header Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-14 border-b border-[#a6a6a6]">
         <SectionHeading
+          as="h1"
           badge="Our Story & Philosophy"
           title="Hospitality Rooted in Calm & Privacy"
           subtitle="Discover THE VINES ROOMS — a comfortable, homely accommodation located in Thiruvilwamala, Kerala, offering a relaxed environment for mindful travelers."
@@ -38,8 +39,8 @@ export default function AboutPage() {
           <div className="lg:col-span-6 space-y-6">
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#424141] border border-[#a6a6a6] shadow-sm">
               <Image
-                src="/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg"
-                alt="The Vines Rooms Property Exterior"
+                src="/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg"
+                alt="THE VINES ROOMS exterior along Pazhayannur Highway, Thiruvilwamala"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -50,8 +51,8 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 gap-4">
               <div className="relative aspect-[4/3] overflow-hidden bg-[#ebebeb] border border-[#a6a6a6]">
                 <Image
-                  src="/images/rooms/01JQDD89CKAFP6D3JZSNDECK4A.jpeg"
-                  alt="Courtyard and walkway at The Vines Rooms"
+                  src="/images/rooms/the-vines-rooms-courtyard-entrance.jpeg"
+                  alt="Courtyard and entrance walkway at THE VINES ROOMS, Thiruvilwamala"
                   fill
                   sizes="25vw"
                   className="object-cover"
@@ -59,8 +60,8 @@ export default function AboutPage() {
               </div>
               <div className="relative aspect-[4/3] overflow-hidden bg-[#ebebeb] border border-[#a6a6a6]">
                 <Image
-                  src="/images/rooms/premium-room/01JR1015ZE6JG3WWQJQEXNBC3H.jpg"
-                  alt="Dine-in area at The Vines Rooms"
+                  src="/images/rooms/premium-room/premium-room-amenity-view.jpg"
+                  alt="In-house dine-in area at THE VINES ROOMS, Thiruvilwamala"
                   fill
                   sizes="25vw"
                   className="object-cover"
@@ -223,8 +224,8 @@ export default function AboutPage() {
 
           <div className="lg:col-span-6 relative aspect-[4/3] bg-[#424141] border border-[#a6a6a6] overflow-hidden shadow-sm">
             <Image
-              src="/images/rooms/01JR101HHBKAECA24EJTZA1XYW.jpg"
-              alt="Dining atmosphere and common lounge at The Vines Rooms"
+              src="/images/rooms/the-vines-rooms-dining-setup.jpg"
+              alt="Dining hall and common lounge at THE VINES ROOMS, Thiruvilwamala"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
