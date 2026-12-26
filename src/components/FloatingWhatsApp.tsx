@@ -59,13 +59,13 @@ export default function FloatingWhatsApp() {
       <div className="relative group">
         <button
           onClick={() => setShowTooltip((prev) => !prev)}
-          className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#424141] hover:bg-[#000000] text-[#FFFFFF] shadow-xl hover:shadow-2xl transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#bebebe] hover:scale-110 active:scale-95 border border-[#bebebe]/50"
+          className="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-[#FFFFFF] shadow-xl hover:shadow-2xl transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-[#25D366]/40 hover:scale-110 active:scale-95 border border-[#FFFFFF]/30"
           aria-label="Contact THE VINES ROOMS on WhatsApp"
         >
           {/* Active status pulse */}
           <span className="absolute -top-0.5 -right-0.5 flex h-3.5 w-3.5">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#bebebe] opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#ebebeb] border-2 border-[#424141]"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#FFFFFF] border-2 border-[#25D366]"></span>
           </span>
 
           <WhatsAppIcon className="w-7 h-7" variant="monochrome" color="#FFFFFF" />
