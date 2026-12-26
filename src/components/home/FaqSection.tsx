@@ -75,9 +75,9 @@ export default function FaqSection() {
         {/* WhatsApp Help Note */}
         <div className="mt-10 p-6 bg-[#FFFFFF] border border-[#a6a6a6] rounded-[19px] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
-            <h4 className="text-base sm:text-sm font-serif font-medium text-[#424141]">
+            <h3 className="text-base sm:text-sm font-serif font-medium text-[#424141]">
               Have a special request or unlisted question?
-            </h4>
+            </h3>
             <p className="text-sm text-[#424141] mt-1">
               Our 24-hour hospitality team is available on WhatsApp to assist right away.
             </p>

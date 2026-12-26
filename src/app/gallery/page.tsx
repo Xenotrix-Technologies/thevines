@@ -31,6 +31,7 @@ export default function GalleryPage() {
       {/* Gallery Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12 border-b border-[#a6a6a6]">
         <SectionHeading
+          as="h1"
           badge="Property & Surroundings"
           title="The Vines Visual Showcase"
           subtitle="Explore authentic photography of our hotel premises, comfortable guest suites, dining spaces, and scenic Kerala destinations."

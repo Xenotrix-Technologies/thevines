@@ -1,29 +1,33 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import WhatsAppBookingModal from "@/components/WhatsAppBookingModal";
 import { BookingProvider } from "@/components/BookingContext";
-import { HOTEL_CONFIG } from "@/data/hotelData";
+import AnalyticsTracker from "@/components/AnalyticsTracker";
+import { HOTEL_CONFIG, ROOMS } from "@/data/hotelData";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://thevinesrooms.com"),
   title: {
-    default: "THE VINES ROOMS | Premium Hotel in Thiruvilwamala, Kerala",
+    default: "Rooms in Thiruvilwamala & Pazhayannur | THE VINES ROOMS",
     template: "%s | THE VINES ROOMS",
   },
   description:
-    "A peaceful Kerala retreat opposite Punarjani Gardens 2nd Gate in Thiruvilwamala. Enjoy air-conditioned rooms, free Wi-Fi, 24/7 security, power backup, dine-in facility, and seamless WhatsApp booking.",
+    "AC rooms in Thiruvilwamala opposite Punarjani Gardens 2nd Gate on Pazhayannur Highway. Stay near Vilwadrinatha Temple. Wi-Fi, parking & WhatsApp booking.",
+  alternates: {
+    canonical: "https://thevinesrooms.com/",
+  },
   keywords: [
     "The Vines Rooms",
-    "Hotel in Thiruvilwamala",
-    "Punarjani Gardens Rooms",
-    "Pazhayannur Hotels",
-    "Thiruvilwamala Temple Accommodation",
-    "Rooms near Pambady Ivormadom Temple",
-    "Kuthampully Handloom Stay",
-    "Kerala Boutique Hotel",
+    "rooms in Thiruvilwamala",
+    "lodge in Thiruvilwamala",
+    "hotel in Pazhayannur",
+    "rooms near Punarjani Gardens",
+    "stay near Vilwadrinatha Temple",
+    "Pambady Ivormadom Temple accommodation",
+    "Kuthampully Handloom stay",
     "WhatsApp Hotel Booking Kerala",
   ],
   authors: [{ name: "THE VINES ROOMS" }],
@@ -35,17 +39,17 @@ export const metadata: Metadata = {
     telephone: true,
   },
   openGraph: {
-    title: "THE VINES ROOMS | Premium Stay in Thiruvilwamala, Kerala",
+    title: "Rooms in Thiruvilwamala & Pazhayannur | THE VINES ROOMS",
     description:
-      "A calm stay, a better experience. Discover comfortable, private rooms with AC, Wi-Fi, dine-in facilities, and verified hospitality in Thiruvilwamala near Punarjani Gardens.",
-    url: "https://thevinesrooms.com",
+      "AC rooms in Thiruvilwamala opposite Punarjani Gardens 2nd Gate on Pazhayannur Highway. Stay near Vilwadrinatha Temple. Wi-Fi, parking & WhatsApp booking.",
+    url: "https://thevinesrooms.com/",
     siteName: "THE VINES ROOMS",
     images: [
       {
-        url: "/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg",
+        url: "/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg",
         width: 1200,
         height: 800,
-        alt: "THE VINES ROOMS Property Facade and Entrance",
+        alt: "THE VINES ROOMS exterior facade opposite Punarjani Gardens, Thiruvilwamala",
       },
     ],
     locale: "en_IN",
@@ -53,9 +57,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "THE VINES ROOMS | Premium Hotel in Thiruvilwamala, Kerala",
-    description: "A calm stay, a better experience near Punarjani Gardens. Enquire via WhatsApp.",
-    images: ["/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg"],
+    title: "Rooms in Thiruvilwamala & Pazhayannur | THE VINES ROOMS",
+    description:
+      "AC rooms in Thiruvilwamala opposite Punarjani Gardens 2nd Gate. Stay near Vilwadrinatha Temple. Wi-Fi, parking & WhatsApp booking.",
+    images: ["/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg"],
   },
   robots: {
     index: true,
@@ -93,9 +98,30 @@ export default function RootLayout({
         "url": "https://thevinesrooms.com/",
         "description":
           "The Vines Rooms offers a peaceful and comfortable retreat in the heart of Kerala, located at Thiruvilwamala, near Punarjani Gardens. Featuring Standard Double, Premium, and Executive Rooms with modern amenities.",
-        "image": "/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg",
+        "image": [
+          "https://thevinesrooms.com/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg",
+          "https://thevinesrooms.com/images/rooms/standard-double-room/standard-double-room-bedroom.jpg",
+          "https://thevinesrooms.com/images/rooms/premium-room/premium-room-balcony-bedroom.jpg",
+          "https://thevinesrooms.com/images/rooms/executive-room/executive-room-family-suite.jpg",
+        ],
         "telephone": HOTEL_CONFIG.contact.primaryPhone,
         "email": HOTEL_CONFIG.contact.email,
+        "hasMap": HOTEL_CONFIG.contact.googleMapsUrl,
+        "sameAs": [HOTEL_CONFIG.contact.googleMapsUrl],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": HOTEL_CONFIG.contact.primaryPhone,
+            "contactType": "reservations",
+            "areaServed": "IN",
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": HOTEL_CONFIG.contact.secondaryPhone,
+            "contactType": "customer service",
+            "areaServed": "IN",
+          },
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": HOTEL_CONFIG.contact.address,
@@ -109,10 +135,28 @@ export default function RootLayout({
           "latitude": HOTEL_CONFIG.contact.geo.lat,
           "longitude": HOTEL_CONFIG.contact.geo.lng,
         },
+        "areaServed": ["Thiruvilwamala", "Pazhayannur", "Thrissur"],
         "checkinTime": HOTEL_CONFIG.policies.checkIn,
         "checkoutTime": HOTEL_CONFIG.policies.checkOut,
         "numberOfRooms": 7,
-        "priceRange": "$$",
+        "currenciesAccepted": "INR",
+        "priceRange": "₹1,750 - ₹3,000",
+        "containsPlace": ROOMS.map((room) => ({
+          "@type": "HotelRoom",
+          "name": room.name,
+          "description": room.description,
+          "url": `https://thevinesrooms.com/rooms/${room.slug}`,
+          "image": `https://thevinesrooms.com${room.coverImage}`,
+          "offers": room.price
+            ? {
+                "@type": "Offer",
+                "price": room.price,
+                "priceCurrency": "INR",
+                "availability": "https://schema.org/InStock",
+                "url": `https://thevinesrooms.com/rooms/${room.slug}`,
+              }
+            : undefined,
+        })),
         "amenityFeature": HOTEL_CONFIG.highlights.map((h) => ({
           "@type": "LocationFeatureSpecification",
           "name": h.title,
@@ -143,6 +187,7 @@ export default function RootLayout({
           <Footer />
           <FloatingWhatsApp />
           <WhatsAppBookingModal />
+          <AnalyticsTracker />
         </BookingProvider>
       </body>
     </html>

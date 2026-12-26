@@ -1,4 +1,4 @@
-import { HotelConfiguration } from "@/types/hotel.types";
+﻿import { HotelConfiguration } from "@/types/hotel.types";
 
 export const HOTEL_CONFIG: HotelConfiguration = {
   name: "THE VINES ROOMS",
@@ -44,31 +44,31 @@ export const HOTEL_CONFIG: HotelConfiguration = {
       title: "Air-Conditioned Rooms",
       description: "Individual climate control in all rooms for optimum comfort in Kerala's tropical climate.",
       icon: "Snowflake",
-      image: "/images/rooms/premium-room/01JQDD9YE366SE95M9DB6RJBZH.jpeg",
+      image: "/images/rooms/premium-room/premium-room-interior-view.jpeg",
     },
     {
       title: "High-Speed Free Wi-Fi",
       description: "Fast, dependable internet access across the property for work or leisure streaming.",
       icon: "Wifi",
-      image: "/images/rooms/premium-room/01JQDFSVW8SQ4P3VNSQWGNRQ0P.jpg",
+      image: "/images/rooms/premium-room/premium-room-kettle-station.jpg",
     },
     {
       title: "24-Hour Security",
       description: "Round-the-clock security and monitored premises ensuring complete peace of mind.",
       icon: "ShieldCheck",
-      image: "/images/rooms/01JR0ZYJQDJ10MB2WSFFNP4EFS.jpg",
+      image: "/images/rooms/the-vines-rooms-corridor.jpg",
     },
     {
       title: "Power Backup",
       description: "Continuous generator backup ensuring uninterrupted lighting and cooling.",
       icon: "Zap",
-      image: "/images/rooms/01JR0Z520PTM0FF5TE72P145EV.jpg",
+      image: "/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg",
     },
     {
       title: "Dedicated Housekeeping",
       description: "Daily room upkeep, pristine linens, and fresh sanitized amenities.",
       icon: "Sparkles",
-      image: "/images/rooms/standard-double-room/01JQDFKBAQTH4K4KEZMRB6EP53.jpg",
+      image: "/images/rooms/standard-double-room/standard-double-room-bathroom.jpg",
     },
     {
       title: "Free On-Site Parking",
@@ -80,13 +80,13 @@ export const HOTEL_CONFIG: HotelConfiguration = {
       title: "Dine-in Facility",
       description: "A comfortable, welcoming dining space providing delicious homestyle meals.",
       icon: "UtensilsCrossed",
-      image: "/images/rooms/premium-room/01JR0ZYMPQVT6VQ5VJAR84HG6X.jpg",
+      image: "/images/rooms/premium-room/premium-room-seating-dining.jpg",
     },
     {
       title: "Travel Amenities & Support",
       description: "Local guidance, travel assistance, and attentive concierge support.",
       icon: "Compass",
-      image: "/images/rooms/01JR0ZTK32EXSM8FX29A0HB15A.jpg",
+      image: "/images/rooms/the-vines-rooms-lounge-reception.jpg",
     },
     {
       title: "Waiting Lounge",
@@ -98,7 +98,7 @@ export const HOTEL_CONFIG: HotelConfiguration = {
       title: "Luggage Store Room",
       description: "Dedicated, secure luggage storage room for early check-in or post check-out convenience.",
       icon: "Briefcase",
-      image: "/images/rooms/standard-double-room/01JQDFK90A68M2KVJ68KNQX1FK.jpg",
+      image: "/images/rooms/standard-double-room/standard-double-room-wardrobe.jpg",
     },
   ],
 

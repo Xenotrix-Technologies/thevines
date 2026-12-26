@@ -24,6 +24,7 @@ export default function ContactPage() {
       <div className="bg-[#ebebeb] border-b border-[#a6a6a6] py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
+            as="h1"
             badge="Get in Touch"
             title="Contact THE VINES ROOMS"
             subtitle="Whether you have questions regarding room availability, location directions, special check-in arrangements, or group inquiries, our team is here to assist."
@@ -166,7 +167,7 @@ export default function ContactPage() {
             <div className="mt-8 p-6 bg-[#FFFFFF] border border-[#a6a6a6]">
               <div className="flex items-center gap-2.5 mb-3 text-[#424141]">
                 <NavigationIcon className="w-4 h-4 text-[#424141]" />
-                <h4 className="font-serif text-base font-medium">Getting to The Vines Rooms</h4>
+                <h3 className="font-serif text-base font-medium">Getting to The Vines Rooms</h3>
               </div>
               <ul className="text-sm text-[#424141] space-y-2.5 leading-relaxed">
                 <li>
