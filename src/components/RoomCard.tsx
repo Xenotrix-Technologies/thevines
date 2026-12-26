@@ -73,45 +73,68 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
           {/* Main Room Photos Slider (7 cols) */}
-          <div className="lg:col-span-7 relative bg-[#424141] group min-h-[360px] sm:min-h-[460px]">
-            <Image
-              src={room.images[activeImageIndex]?.url || room.coverImage}
-              alt={room.images[activeImageIndex]?.alt || room.name}
-              fill
-              sizes="(max-width: 1024px) 100vw, 60vw"
-              className="object-cover object-center transition-all duration-500"
-              priority={activeImageIndex === 0}
-            />
+          <div className="lg:col-span-7 relative bg-[#424141] group min-h-[360px] sm:min-h-[460px] overflow-hidden select-none">
+            {room.images.length > 0 ? (
+              room.images.map((img, idx) => (
+                <Image
+                  key={img.url + idx}
+                  src={img.url}
+                  alt={img.alt || room.name}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 60vw"
+                  priority={idx === 0}
+                  loading={idx === 0 ? undefined : "eager"}
+                  className={`object-cover object-center transition-opacity duration-200 ${
+                    activeImageIndex === idx
+                      ? "opacity-100 z-[1]"
+                      : "opacity-0 z-0 pointer-events-none"
+                  }`}
+                />
+              ))
+            ) : (
+              <Image
+                src={room.coverImage}
+                alt={room.name}
+                fill
+                sizes="(max-width: 1024px) 100vw, 60vw"
+                priority
+                className="object-cover object-center"
+              />
+            )}
 
             {/* Slider arrows */}
             {room.images.length > 1 && (
               <>
                 <button
+                  type="button"
                   onClick={prevImage}
-                  className="absolute left-3 top-1/2 -translate-y-1/2 p-2 bg-black/60 hover:bg-black text-white rounded-full opacity-80 group-hover:opacity-100 transition-opacity"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center bg-black/65 hover:bg-black active:scale-90 text-white rounded-full opacity-90 group-hover:opacity-100 transition-all duration-150 cursor-pointer shadow-md"
                   aria-label="Previous room photo"
                 >
-                  <ChevronLeft className="w-4 h-4" />
+                  <ChevronLeft className="w-5 h-5" />
                 </button>
                 <button
+                  type="button"
                   onClick={nextImage}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 p-2 bg-black/60 hover:bg-black text-white rounded-full opacity-80 group-hover:opacity-100 transition-opacity"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center bg-black/65 hover:bg-black active:scale-90 text-white rounded-full opacity-90 group-hover:opacity-100 transition-all duration-150 cursor-pointer shadow-md"
                   aria-label="Next room photo"
                 >
-                  <ChevronRight className="w-4 h-4" />
+                  <ChevronRight className="w-5 h-5" />
                 </button>
 
                 {/* Thumb dots */}
-                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-1.5 px-3 py-1.5 bg-black/50 backdrop-blur-sm rounded-full">
+                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 px-3 py-1.5 bg-black/55 backdrop-blur-sm rounded-full">
                   {room.images.map((_, idx) => (
                     <button
+                      type="button"
                       key={idx}
                       onClick={(e) => {
                         e.preventDefault();
+                        e.stopPropagation();
                         setActiveImageIndex(idx);
                       }}
-                      className={`h-1.5 rounded-full transition-all ${
-                        activeImageIndex === idx ? "w-5 bg-[#ebebeb]" : "w-1.5 bg-[#FFFFFF]/60"
+                      className={`h-2 rounded-full transition-all duration-150 cursor-pointer ${
+                        activeImageIndex === idx ? "w-5 bg-[#ebebeb]" : "w-2 bg-[#FFFFFF]/60 hover:bg-[#FFFFFF]"
                       }`}
                       aria-label={`Jump to image ${idx + 1}`}
                     />
@@ -122,7 +145,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
 
             {/* Image caption */}
             {room.images[activeImageIndex]?.caption && (
-              <div className="absolute top-4 left-4 right-4 text-xs text-white bg-black/60 backdrop-blur-sm px-3 py-1.5 inline-block max-w-max">
+              <div className="absolute top-4 left-4 right-4 z-10 pointer-events-none text-xs text-white bg-black/60 backdrop-blur-sm px-3 py-1.5 inline-block max-w-max">
                 {room.images[activeImageIndex].caption}
               </div>
             )}
@@ -139,23 +162,23 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
               <h3 className="text-2xl sm:text-3xl font-serif text-[#424141] mt-4">
                 {room.name}
               </h3>
-              <p className="text-sm text-[#424141] tracking-wide mt-1">
+              <p className="text-base text-[#424141] font-medium tracking-wide mt-1">
                 {room.tagline}
               </p>
 
-              <p className="text-sm sm:text-base text-[#424141] leading-relaxed mt-4">
+              <p className="text-base sm:text-[17px] text-[#424141] leading-relaxed mt-4 font-normal">
                 {room.description}
               </p>
 
               {/* Room highlights */}
               <div className="mt-6">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#424141] block mb-2">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#424141] block mb-2.5">
                   Key Inclusions
                 </span>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-[#424141]">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[15px] sm:text-sm text-[#424141]">
                   {room.highlights.map((h, i) => (
-                    <li key={i} className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#424141]" />
+                    <li key={i} className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#424141] flex-shrink-0 mt-2" />
                       <span>{h}</span>
                     </li>
                   ))}
@@ -164,17 +187,17 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
 
               {/* Full Amenities Grid */}
               <div className="mt-6 pt-5 border-t border-[#a6a6a6]">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#424141] block mb-3">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#424141] block mb-3">
                   In-Room Amenities
                 </span>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                   {room.amenities.map((a, i) => (
                     <div
                       key={i}
-                      className="flex items-center gap-2 p-2 bg-[#ebebeb] border border-[#a6a6a6] text-[11px] text-[#424141]"
+                      className="flex items-center gap-2 p-2.5 bg-[#ebebeb] border border-[#a6a6a6] text-xs sm:text-[13px] leading-snug text-[#424141]"
                     >
-                      <span className="text-[#424141]">{renderAmenityIcon(a.icon)}</span>
-                      <span className="truncate">{a.name}</span>
+                      <span className="text-[#424141] flex-shrink-0">{renderAmenityIcon(a.icon)}</span>
+                      <span>{a.name}</span>
                     </div>
                   ))}
                 </div>
@@ -185,7 +208,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
             <div className="mt-8 pt-6 border-t border-[#a6a6a6]">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                  <span className="text-[10px] uppercase tracking-wider text-[#424141] block">
+                  <span className="text-xs uppercase tracking-wider text-[#424141] block">
                     Direct Tariff
                   </span>
                   {room.price ? (
@@ -199,7 +222,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
                         </span>
                       </div>
                       {room.extraPersonPrice && (
-                        <span className="text-[11px] text-[#424141]/80 block mt-0.5">
+                        <span className="text-xs text-[#424141]/90 block mt-0.5">
                           Extra person: ₹{room.extraPersonPrice.toLocaleString("en-IN")}
                         </span>
                       )}
@@ -259,20 +282,20 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
       {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between">
         <div>
-          <p className="text-sm text-[#424141] line-clamp-2 leading-relaxed mb-4">
+          <p className="text-[15px] sm:text-sm text-[#424141] line-clamp-3 leading-relaxed mb-4">
             {room.description}
           </p>
 
           {/* Key Facilities icons */}
           <div className="space-y-1.5 py-3 border-y border-[#a6a6a6]">
-            <span className="text-[10px] uppercase tracking-wider text-[#424141] block mb-1">
+            <span className="text-xs uppercase tracking-wider text-[#424141] block mb-1">
               Key Facilities
             </span>
             <div className="flex flex-wrap gap-2">
               {room.highlights.slice(0, 3).map((h, i) => (
                 <span
                   key={i}
-                  className="inline-flex items-center gap-1.5 text-[11px] text-[#424141] bg-[#ebebeb] px-2 py-1 border border-[#a6a6a6]"
+                  className="inline-flex items-center gap-1.5 text-xs text-[#424141] bg-[#ebebeb] px-2.5 py-1 border border-[#a6a6a6]"
                 >
                   <Check className="w-3 h-3 text-[#424141]" />
                   <span>{h}</span>

@@ -171,7 +171,7 @@ export default function HomePage() {
               {/* Inset Secondary Image */}
               <div className="hidden sm:block absolute -bottom-8 -right-8 w-1/2 aspect-[4/3] bg-[#ebebeb] border-4 border-[#FFFFFF] shadow-xl overflow-hidden">
                 <Image
-                  src="/images/rooms/01JQDD9YE366SE95M9DB6RJBZH.jpeg"
+                  src="/images/rooms/premium-room/01JQDD9YE366SE95M9DB6RJBZH.jpeg"
                   alt="The Vines Rooms Architecture and Green Surroundings"
                   fill
                   sizes="25vw"

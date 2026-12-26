@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import Image from "next/image";
@@ -59,7 +59,7 @@ export default function AboutPage() {
               </div>
               <div className="relative aspect-[4/3] overflow-hidden bg-[#ebebeb] border border-[#a6a6a6]">
                 <Image
-                  src="/images/rooms/01JR1015ZE6JG3WWQJQEXNBC3H.jpg"
+                  src="/images/rooms/premium-room/01JR1015ZE6JG3WWQJQEXNBC3H.jpg"
                   alt="Dine-in area at The Vines Rooms"
                   fill
                   sizes="25vw"

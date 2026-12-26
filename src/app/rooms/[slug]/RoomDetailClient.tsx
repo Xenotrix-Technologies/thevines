@@ -89,29 +89,50 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
           {/* Photos & Thumbnails */}
           <div className="lg:col-span-7 space-y-4">
             {/* Main Stage */}
-            <div className="relative aspect-[16/10] bg-[#424141] overflow-hidden border border-[#a6a6a6] group">
-              <Image
-                src={room.images[activeImageIndex]?.url || room.coverImage}
-                alt={room.images[activeImageIndex]?.alt || room.name}
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 60vw"
-                className="object-cover transition-all duration-500"
-              />
+            <div className="relative aspect-[16/10] bg-[#424141] overflow-hidden border border-[#a6a6a6] group select-none">
+              {room.images.length > 0 ? (
+                room.images.map((img, idx) => (
+                  <Image
+                    key={img.url + idx}
+                    src={img.url}
+                    alt={img.alt || room.name}
+                    fill
+                    priority={idx === 0}
+                    loading={idx === 0 ? undefined : "eager"}
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    className={`object-cover transition-opacity duration-200 ${
+                      activeImageIndex === idx
+                        ? "opacity-100 z-[1]"
+                        : "opacity-0 z-0 pointer-events-none"
+                    }`}
+                  />
+                ))
+              ) : (
+                <Image
+                  src={room.coverImage}
+                  alt={room.name}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 60vw"
+                  className="object-cover"
+                />
+              )}
 
               {/* Slider Arrows */}
               {room.images.length > 1 && (
                 <>
                   <button
+                    type="button"
                     onClick={prevImage}
-                    className="absolute left-3 top-1/2 -translate-y-1/2 p-2.5 bg-black/60 hover:bg-black text-white rounded-full transition-opacity"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center bg-black/65 hover:bg-black active:scale-90 text-white rounded-full transition-all duration-150 cursor-pointer shadow-md"
                     aria-label="Previous photo"
                   >
                     <ChevronLeft className="w-5 h-5" />
                   </button>
                   <button
+                    type="button"
                     onClick={nextImage}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 p-2.5 bg-black/60 hover:bg-black text-white rounded-full transition-opacity"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 flex items-center justify-center bg-black/65 hover:bg-black active:scale-90 text-white rounded-full transition-all duration-150 cursor-pointer shadow-md"
                     aria-label="Next photo"
                   >
                     <ChevronRight className="w-5 h-5" />
@@ -121,7 +142,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
 
               {/* Image Caption */}
               {room.images[activeImageIndex]?.caption && (
-                <div className="absolute bottom-3 left-3 right-3 p-2 bg-black/70 backdrop-blur-xs text-xs text-white max-w-max">
+                <div className="absolute bottom-3 left-3 right-3 z-10 pointer-events-none p-2 bg-black/70 backdrop-blur-xs text-xs text-white max-w-max">
                   {room.images[activeImageIndex].caption}
                 </div>
               )}
