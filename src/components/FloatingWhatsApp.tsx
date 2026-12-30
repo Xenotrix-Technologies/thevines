@@ -46,9 +46,9 @@ export default function FloatingWhatsApp() {
               href={getGeneralWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 text-[11px] uppercase tracking-wider py-1.5 px-2.5 bg-[#424141] hover:bg-[#2e2d2d]/80 text-[#FFFFFF] font-medium text-center transition-colors flex items-center justify-center gap-1"
+              className="flex-1 text-[11px] uppercase tracking-wider py-1.5 px-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-[#FFFFFF] font-medium text-center transition-colors flex items-center justify-center gap-1"
             >
-              <WhatsAppIcon className="w-3 h-3 text-[#FFFFFF]" />
+              <WhatsAppIcon className="w-3 h-3" variant="monochrome" color="#FFFFFF" />
               <span>Chat Now</span>
             </a>
           </div>
