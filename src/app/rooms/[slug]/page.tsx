@@ -71,5 +71,86 @@ export default function IndividualRoomPage({ params }: RoomPageProps) {
   // Related rooms (excluding current)
   const relatedRooms = ROOMS.filter((r) => r.id !== room.id);
 
-  return <RoomDetailClient room={room} relatedRooms={relatedRooms} />;
+  const maxGuestsMatch = room.occupancy.match(/\d+/);
+  const maxGuests = maxGuestsMatch ? Number(maxGuestsMatch[0]) : undefined;
+
+  const roomSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://thevinesrooms.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Rooms",
+            item: "https://thevinesrooms.com/rooms",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: room.name,
+            item: `https://thevinesrooms.com/rooms/${room.slug}`,
+          },
+        ],
+      },
+      {
+        "@type": "HotelRoom",
+        name: `${room.name} — ${HOTEL_CONFIG.name}, Thiruvilwamala`,
+        description: room.description,
+        url: `https://thevinesrooms.com/rooms/${room.slug}`,
+        image: room.images.map((img) => `https://thevinesrooms.com${img.url}`),
+        bed: {
+          "@type": "BedDetails",
+          typeOfBed: room.bedType,
+        },
+        occupancy: maxGuests
+          ? {
+              "@type": "QuantitativeValue",
+              maxValue: maxGuests,
+              unitText: "guests",
+            }
+          : undefined,
+        amenityFeature: room.amenities.map((a) => ({
+          "@type": "LocationFeatureSpecification",
+          name: a.name,
+          value: true,
+        })),
+        containedInPlace: {
+          "@id": "https://thevinesrooms.com#hotel",
+        },
+        offers: room.price
+          ? {
+              "@type": "Offer",
+              price: room.price,
+              priceCurrency: "INR",
+              availability: "https://schema.org/InStock",
+              url: `https://thevinesrooms.com/rooms/${room.slug}`,
+              priceSpecification: {
+                "@type": "UnitPriceSpecification",
+                price: room.price,
+                priceCurrency: "INR",
+                unitText: "night",
+              },
+            }
+          : undefined,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(roomSchema) }}
+      />
+      <RoomDetailClient room={room} relatedRooms={relatedRooms} />
+    </>
+  );
 }

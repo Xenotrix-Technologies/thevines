@@ -78,7 +78,7 @@ export default function HomePage() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg"
-            alt="THE VINES ROOMS Property Exterior and Front Driveway"
+            alt="THE VINES ROOMS — AC rooms in Thiruvilwamala opposite Punarjani Gardens"
             fill
             sizes="100vw"
             priority
@@ -99,16 +99,18 @@ export default function HomePage() {
           </div>
 
           {/* Main Headline */}
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-serif font-normal tracking-tight text-[#FFFFFF] max-w-4xl leading-[1.12]">
-            A Calm Stay. <br />
-            <span className="italic font-light text-[#bebebe]">A Better Experience.</span>
+          <h1 className="text-3xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#FFFFFF] max-w-4xl leading-[1.15]">
+            Best Rooms in Thiruvilwamala
+            <span className="block italic font-light text-[#bebebe] text-2xl sm:text-4xl md:text-5xl mt-2">
+              A Calm Stay. A Better Experience.
+            </span>
           </h1>
 
           {/* Property Intro */}
           <p className="mt-6 text-base sm:text-lg text-[#bebebe] max-w-2xl font-light leading-relaxed">
-            Welcome to <strong>THE VINES ROOMS</strong>, a peaceful and comfortable hospitality retreat nestled in
-            Thiruvilwamala, Kerala. Designed for short visits, pilgrim journeys, and extended relaxation with
-            air-conditioned rooms and authentic care.
+            Welcome to <strong>THE VINES ROOMS</strong> — peaceful, clean air-conditioned rooms in
+            Thiruvilwamala, Kerala, just 3.2 km from Sree Vilwadrinatha Temple and right opposite Punarjani Gardens
+            2nd Gate. Designed for families, couples, and pilgrims with direct year-round rates from ₹1,750/night.
           </p>
 
           {/* CTAs */}
@@ -187,19 +189,21 @@ export default function HomePage() {
               </span>
 
               <h2 className="text-3xl sm:text-4xl font-serif text-[#424141] tracking-tight leading-snug">
-                A Peaceful Kerala Retreat Near Punarjani Gardens
+                Top-Rated Peaceful Stay Near Punarjani Gardens & Vilwadrinatha Temple
               </h2>
 
               <p className="text-sm sm:text-base text-[#424141] leading-relaxed">
-                Set in the scenic historic town of Thiruvilwamala, Kerala, <strong>THE VINES ROOMS</strong> offers a
-                peaceful, homely atmosphere right opposite the 2nd Gate of Punarjani Gardens.
+                Set in the scenic temple town of Thiruvilwamala along the Pazhayannur Highway,{" "}
+                <strong>THE VINES ROOMS</strong> offers a calm, spotless, and private stay directly opposite the
+                2nd Gate of Punarjani Gardens and just 7 minutes (3.2 km) from the revered{" "}
+                <strong>Sree Vilwadrinatha Temple</strong>.
               </p>
 
               <p className="text-sm sm:text-base text-[#424141] leading-relaxed">
-                Whether you are visiting for spiritual darshan at the revered Pambady Ivormadom Krishna Temple, exploring the
-                famous Kuthampully Handloom Village, attending a family gathering, or enjoying a quiet getaway, our
-                property is equipped with air conditioning, high-speed Wi-Fi, 24-hour security, and attentive service
-                to make your visit effortless.
+                Whether you are visiting for spiritual darshan at Sree Vilwadrinatha Temple or Pambady Ivormadom
+                Krishna Temple (4.9 km), enjoying the calm waters of Cheerakuzhy Dam (2.3 km), exploring Kuthampully
+                Handloom Village (5.9 km), or attending a family function, our AC rooms include high-speed Wi-Fi,
+                free on-site parking, 24-hour security, power backup, and attentive care.
               </p>
 
               <div className="pt-4 flex flex-col sm:flex-row gap-4 sm:items-center">
@@ -246,7 +250,7 @@ export default function HomePage() {
                   {/* Background Image */}
                   <Image
                     src={item.image}
-                    alt={item.title}
+                    alt={`${item.title} at THE VINES ROOMS, Thiruvilwamala`}
                     fill
                     sizes={
                       isPairedLastRow
@@ -364,7 +368,7 @@ export default function HomePage() {
 
               <div className="mt-10 pt-8 border-t border-[#a6a6a6]">
                 <p className="font-serif text-lg sm:text-xl md:text-2xl text-[#424141] font-medium tracking-tight">
-                  Best Stay. Better Price. No Seasonal Changes.
+                  Best Stay. Better Price. Starting at ₹1,750/night — No Seasonal Changes.
                 </p>
               </div>
             </div>

@@ -107,7 +107,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
             ) : (
               <Image
                 src={room.coverImage}
-                alt={room.name}
+                alt={`${room.name} - AC room at THE VINES ROOMS, Thiruvilwamala`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 60vw"
                 priority
@@ -173,7 +173,12 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
               </div>
 
               <h3 className="text-2xl sm:text-3xl font-serif text-[#424141] mt-4">
-                {room.name}
+                <Link
+                  href={`/rooms/${room.slug}`}
+                  className="hover:underline underline-offset-4 transition-colors"
+                >
+                  {room.name}
+                </Link>
               </h3>
               <p className="text-base text-[#424141] font-medium tracking-wide mt-1">
                 {room.tagline}
@@ -268,10 +273,14 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
   return (
     <article className="group bg-[#FFFFFF] border border-[#a6a6a6] rounded-[19px] overflow-hidden flex flex-col justify-between hover-lift">
       {/* Room Image */}
-      <div className="relative aspect-[16/10] overflow-hidden bg-[#424141]">
+      <Link
+        href={`/rooms/${room.slug}`}
+        className="relative aspect-[16/10] overflow-hidden bg-[#424141] block"
+        aria-label={`View ${room.name} details`}
+      >
         <Image
           src={room.coverImage}
-          alt={room.name}
+          alt={`${room.name} - AC room at THE VINES ROOMS, Thiruvilwamala`}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
           className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -290,7 +299,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
           </span>
           <h3 className="text-xl font-serif text-[#FFFFFF] tracking-wide">{room.name}</h3>
         </div>
-      </div>
+      </Link>
 
       {/* Content */}
       <div className="p-6 flex-1 flex flex-col justify-between">
@@ -340,7 +349,7 @@ export default function RoomCard({ room, layout = "grid" }: RoomCardProps) {
         {/* Card CTA Buttons */}
         <div className={`${room.price ? "mt-3" : "mt-6 pt-2"} grid grid-cols-2 gap-2`}>
           <Link
-            href={`/rooms#${room.id}`}
+            href={`/rooms/${room.slug}`}
             className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 text-xs uppercase tracking-wider bg-[#424141] text-[#FFFFFF] border border-[#424141] hover:bg-[#000000] transition-colors text-center font-medium"
           >
             <span>View Details</span>

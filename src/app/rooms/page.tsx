@@ -25,8 +25,8 @@ export default function RoomsPage() {
         <SectionHeading
           as="h1"
           badge="Accommodations"
-          title="Comfortable & Private Rooms"
-          subtitle="Explore our thoughtfully designed room categories in Thiruvilwamala. Whether for an individual retreat, family pilgrimage, or leisure journey, find your ideal stay."
+          title="AC Rooms & Tariff in Thiruvilwamala"
+          subtitle="Explore our thoughtfully designed room categories opposite Punarjani Gardens, 3.2 km from Sree Vilwadrinatha Temple. Transparent year-round rates starting at ₹1,750/night."
         />
 
         {/* Quick Room Jump Nav */}

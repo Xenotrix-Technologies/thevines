@@ -1,50 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thevinesrooms.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg</image:loc>
+      <image:title>THE VINES ROOMS — Best AC Rooms in Thiruvilwamala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://thevinesrooms.com/rooms</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/standard-double-room/standard-double-room-bedroom.jpg</image:loc>
+      <image:title>Standard Double Room in Thiruvilwamala</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/premium-room/premium-room-balcony-bedroom.jpg</image:loc>
+      <image:title>Premium Room with Balcony in Thiruvilwamala</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/executive-room/executive-room-family-suite.jpg</image:loc>
+      <image:title>Executive Family Room in Thiruvilwamala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://thevinesrooms.com/rooms/standard-double-room</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/standard-double-room/standard-double-room-bedroom.jpg</image:loc>
+      <image:title>Standard Double Room at THE VINES ROOMS, Thiruvilwamala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://thevinesrooms.com/rooms/premium-room</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/premium-room/premium-room-balcony-bedroom.jpg</image:loc>
+      <image:title>Premium Room with Balcony at THE VINES ROOMS, Thiruvilwamala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://thevinesrooms.com/rooms/executive-room</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://thevinesrooms.com/images/rooms/executive-room/executive-room-family-suite.jpg</image:loc>
+      <image:title>Executive Family Suite at THE VINES ROOMS, Thiruvilwamala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://thevinesrooms.com/gallery</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://thevinesrooms.com/about</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://thevinesrooms.com/contact</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

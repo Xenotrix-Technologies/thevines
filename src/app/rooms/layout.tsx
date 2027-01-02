@@ -1,16 +1,17 @@
 ﻿import type { Metadata } from "next";
+import { ROOMS } from "@/data/hotelData";
 
 export const metadata: Metadata = {
-  title: "Rooms & Tariff in Thiruvilwamala",
+  title: "Best Rooms & Tariff in Thiruvilwamala",
   description:
-    "Standard Double (₹1,750), Premium (₹2,250) & Executive Rooms (₹3,000) in Thiruvilwamala opposite Punarjani Gardens. AC, Wi-Fi, parking & WhatsApp booking.",
+    "Compare the best AC rooms in Thiruvilwamala: Standard Double (₹1,750), Premium Balcony (₹2,250) & Family Executive (₹3,000). Direct no-commission rates.",
   alternates: {
     canonical: "https://thevinesrooms.com/rooms",
   },
   openGraph: {
-    title: "Rooms & Tariff in Thiruvilwamala | THE VINES ROOMS",
+    title: "Best Rooms & Tariff in Thiruvilwamala | THE VINES ROOMS",
     description:
-      "Standard Double (₹1,750), Premium (₹2,250) & Executive Rooms (₹3,000) in Thiruvilwamala opposite Punarjani Gardens. AC, Wi-Fi, parking & WhatsApp booking.",
+      "Compare the best AC rooms in Thiruvilwamala: Standard Double (₹1,750), Premium Balcony (₹2,250) & Family Executive (₹3,000). Direct no-commission rates.",
     url: "https://thevinesrooms.com/rooms",
     images: [
       {
@@ -23,13 +24,54 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rooms & Tariff in Thiruvilwamala | THE VINES ROOMS",
+    title: "Best Rooms & Tariff in Thiruvilwamala | THE VINES ROOMS",
     description:
-      "Standard Double (₹1,750), Premium (₹2,250) & Executive Rooms (₹3,000) in Thiruvilwamala opposite Punarjani Gardens.",
+      "Standard Double (₹1,750), Premium Balcony (₹2,250) & Executive Family Rooms (₹3,000) in Thiruvilwamala opposite Punarjani Gardens.",
     images: ["/images/rooms/the-vines-rooms-thiruvilwamala-exterior.jpg"],
   },
 };
 
 export default function RoomsLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  const roomsSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://thevinesrooms.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Rooms",
+            item: "https://thevinesrooms.com/rooms",
+          },
+        ],
+      },
+      {
+        "@type": "ItemList",
+        name: "AC Rooms at THE VINES ROOMS, Thiruvilwamala",
+        itemListElement: ROOMS.map((room, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          url: `https://thevinesrooms.com/rooms/${room.slug}`,
+          name: `${room.name} in Thiruvilwamala`,
+        })),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(roomsSchema) }}
+      />
+      {children}
+    </>
+  );
 }

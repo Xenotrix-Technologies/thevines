@@ -129,19 +129,19 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3 text-xs text-[#bebebe]">
               <li>
-                <Link href="/rooms#standard-double" className="hover:text-[#ffffff] transition-colors block">
+                <Link href="/rooms/standard-double-room" className="hover:text-[#ffffff] transition-colors block">
                   <span className="text-[#ffffff] block font-medium">Standard Double Room</span>
                   <span className="text-[11px] text-[#bebebe]/80">AC, Attached Bath, Wi-Fi, Double Bed</span>
                 </Link>
               </li>
               <li>
-                <Link href="/rooms#premium-room" className="hover:text-[#ffffff] transition-colors block">
+                <Link href="/rooms/premium-room" className="hover:text-[#ffffff] transition-colors block">
                   <span className="text-[#ffffff] block font-medium">Premium Room</span>
                   <span className="text-[11px] text-[#bebebe]/80">Open Balcony, Electric Kettle, AC</span>
                 </Link>
               </li>
               <li>
-                <Link href="/rooms#executive-room" className="hover:text-[#ffffff] transition-colors block">
+                <Link href="/rooms/executive-room" className="hover:text-[#ffffff] transition-colors block">
                   <span className="text-[#ffffff] block font-medium">Executive Room</span>
                   <span className="text-[11px] text-[#bebebe]/80">Up to 6 Guests, Android TV, Family Suite</span>
                 </Link>

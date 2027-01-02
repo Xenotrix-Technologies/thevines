@@ -123,7 +123,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
               ) : (
                 <Image
                   src={room.coverImage}
-                  alt={room.name}
+                  alt={`${room.name} - AC room at THE VINES ROOMS, Thiruvilwamala`}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 60vw"
@@ -305,7 +305,7 @@ export default function RoomDetailClient({ room, relatedRooms }: RoomDetailClien
                   <div className="relative aspect-[16/10] bg-[#424141] overflow-hidden">
                     <Image
                       src={rel.coverImage}
-                      alt={rel.name}
+                      alt={`${rel.name} at THE VINES ROOMS, Thiruvilwamala`}
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"

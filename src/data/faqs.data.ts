@@ -31,5 +31,25 @@ export const FAQS: FaqItem[] = [
     question: "Are dining and homestyle meals available on-site?",
     answer: "Yes, our in-house Dine-In Facility provides a pleasant dining space where guests can enjoy fresh homestyle meals and hot beverages upon request.",
   },
+  {
+    id: "faq-7",
+    question: "Which are the best rooms in Thiruvilwamala for families and pilgrims?",
+    answer: "THE VINES ROOMS offers 3 well-maintained AC room categories in Thiruvilwamala: Standard Double Rooms (up to 3 guests, ideal for couples and solo travelers), Premium Rooms with private open balcony (up to 3 guests), and spacious Executive Rooms accommodating up to 6 guests for families and temple pilgrimage groups.",
+  },
+  {
+    id: "faq-8",
+    question: "What are the room tariffs at THE VINES ROOMS in Thiruvilwamala?",
+    answer: "Our direct year-round tariffs are fixed with zero seasonal surges or commission markups: Standard Double Room is ₹1,750/night (2 guests), Premium Room is ₹2,250/night (2 guests), and Executive Room is ₹3,000/night (4 guests). Extra person charges are ₹350 per guest.",
+  },
+  {
+    id: "faq-9",
+    question: "How far is THE VINES ROOMS from Sree Vilwadrinatha Temple and Punarjani Gardens?",
+    answer: "We are located directly opposite the 2nd Gate of Punarjani Gardens on Pazhayannur Highway, just 3.2 km (about a 7-minute drive) from Thiruvilwamala Sree Vilwadrinatha Temple, 2.3 km from Cheerakuzhy Dam, 4.9 km from Pambady Ivormadom Krishna Temple, and 5.9 km from Kuthampully Handloom Village.",
+  },
+  {
+    id: "faq-10",
+    question: "How far is THE VINES ROOMS from Ottapalam and Shoranur railway stations?",
+    answer: "Ottapalam Railway Station is approximately 14 km away and Shoranur Railway Junction is approximately 24 km away. Taxis and auto-rickshaws are readily available to reach our property in Thiruvilwamala.",
+  },
 ];
 
